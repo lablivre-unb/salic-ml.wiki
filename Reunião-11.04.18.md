@@ -5,13 +5,13 @@ A reunião de quarta-feira, dia 11 de abril de 2018, se passou no prédio do Min
 Entender o processo atual de admissão e prestação de contas do Salic.
 
 
-## Ciclo de um projeto no Salic
+## Fluxo de execução de projetos no Salic
 
-* 1o passo: admissão
+* **Primeiro passo**: admissão
 
 O proponente deve, iniciamente, cadastrar sua proposta no Salic. Tal proposta deve ter, entre uma série de documentos, o custo estimado para o projeto. A CNIC avaliará o orçamento da proposta e a aprovará, readequando o custo do projeto a um valor adequado.
 
-* 2o passo: acompanhamento (captação e execução)
+* **Segundo passo**: acompanhamento (captação e execução)
 
 Após aprovada a proposta, ela recebe um ID do PRONAC e se torna de fato um projeto. O proponente pode então iniciar seu processo de captação financeira para o projeto. O valor captado é depositado em sua conta de captação do projeto (conta do BB).
 
@@ -19,7 +19,7 @@ Após captado 10% do custo do projeto, o proponente pode iniciar sua execução 
 
 Durante a execução do projeto, o proponente pode realizar a prestação de contas via Salic, no entanto, o proponente pode realizar toda a comprovação em até 60 dias após o final da execução do projeto, salvo quando o projeto tem duração maior que um ano, neste caso, o proponente é obrigado a realizar prestações de conta anuais.
 
-* 3o passo: análise de resultados (prestação de contas)
+* **Terceiro passo**: análise de resultados (prestação de contas)
 
 A análise de resultados é dividida em duas partes: 1. análise de objeto e; 2. análise financeira.
 
@@ -27,7 +27,7 @@ A análise de objeto tem por objetivo verificar se o projeto executado seguiu o 
 
 A análise financeira tem por objetivo verificar se os custos do projeto estão de acordo com a planilha orçamentária vigente para o projeto.
 
-* 4o passo: tomada de contas
+* **Quarto passo**: tomada de contas
 
 O projeto só é finalizado após a correta prestação de contas do mesmo. Existem três principais causas de reprovação de um projeto:
   1. omissão de prestação de contas;
