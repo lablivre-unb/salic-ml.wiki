@@ -52,6 +52,8 @@ Início: após a finalização da etapa de execução (proponente + deadline de 
      1. validação do documento para o tipo de comprovação
      1. Verificar se há fornecedor recebe >50% do valor da mesma rubrica
 * Atualizar as rubricas de acordo com base no que foi captado
+* Encontrando problemas, são gerados diligências para o proponente justificar (o proponente tem 40 para responder). Volta ao inicio do processo
+* O projeto pode ser aprovado com advertências (ressalvas) - um proponente é autorizado a ter 3 projetos aprovados com ressalva. A partir do quarto, o proponente é penalizado com 1 ano sem poder submeter projetos
  
 ## Gargalos
 *
