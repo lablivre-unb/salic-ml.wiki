@@ -88,15 +88,15 @@ Categoria por valor:
 * B: <= 800 K (~500 itens)
 * C: > 800 k (~800 itens)
 
-# Hipóteses
+# Oportunidades de atuação
 
 1. Assistir a prestação de contas - Execução
-1. Identificar padrões na fase de prestação de contas - Execução
+1. Identificar padrões de prestação de contas na fase da Execução
 1. Template de qualidade - Admissibilidade
 1. Indice de adequação do projeto (saúde do projeto) - triagem + code climate
 1. Atacar o problema da irreversibilidade do projeto reprovado!
-1. Sistema de informação para quem está fazendo a análise financeira (SEFIC)
-1. Analise por CNJ da saude dos proponentes e fornecedores
+1. Sistema de informação para a análise financeira (SEFIC)
+1. Analise por CNPJ da saude dos proponentes e fornecedores
 
 
 # Dados/Features
@@ -105,7 +105,7 @@ Categoria por valor:
 * Planilha de Itens
 * Planilha orçamentária
 * Segmento do projeto
-*
+
 
 # Encaminhamentos
 * Pegar os 19 itens com a SEFIC
