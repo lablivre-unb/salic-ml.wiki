@@ -36,6 +36,11 @@ X tempos (meses, anos) - média de 12 à 24 meses
 * Não há
 
 # Análise de Objeto
+* Acessibilidade
+* Divulgação!
+* Ingressos!
+* Distribuição
+* Democratização da cultura
 
 # Análise Financeira
 Início: após a finalização da etapa de execução (proponente + deadline de tempo)
@@ -64,9 +69,8 @@ Início: após a finalização da etapa de execução (proponente + deadline de 
 * Conciliação financeira
 * Aplicação das regras (dependem de IN)
 * Foram levantados pela SEFIC as 19 maiores problemas ocorridos na análise financeira
-* Grande legado!
+* Grande quantidade de projetos legado!
 * Projetos parte no digital/papel
-* 
 
 ## Projeto
 
@@ -92,4 +96,16 @@ Categoria por valor:
 1. Indice de adequação do projeto (saúde do projeto) - triagem + code climate
 1. Atacar o problema da irreversibilidade do projeto reprovado!
 1. Sistema de informação para quem está fazendo a análise financeira (SEFIC)
-1. 
+1. Analise por CNJ da saude dos proponentes e fornecedores
+
+
+# Dados/Features
+* CNPJ/CPF dos proponentes
+* CNPJ/CPF dos fornecedores
+* Planilha de Itens
+* Planilha orçamentária
+* Segmento do projeto
+*
+
+# Encaminhamentos
+* Pegar os 19 itens com a SEFIC
