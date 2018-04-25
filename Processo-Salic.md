@@ -43,10 +43,20 @@ Início: após a finalização da etapa de execução (proponente + deadline de 
 ## Etapas
 * Distribuição dos projetos pela equioe
 * Análise da planilha orçamentária (por etapa do projeto ou tipo de curso) - 
+* Avalia tipo de custo/etapas corresponde ao limite de gastos aprovado 
+* Até 15% do projeto - custos administrativos ( e não pode gastar 50% no mesmo item)
+* Compara notas fiscais com a declaração do item do sistema - amostragem (sistema de recomendação) 
+* Checklist de avaliação 
+     1. comparação do valor declarado vs comprovação de nota
+     1. valor declarado com o debito no extrato
+     1. validação do documento para o tipo de comprovação
+     1. Verificar se há fornecedor recebe >50% do valor da mesma rubrica
+* Atualizar as rubricas de acordo com base no que foi captado
+ 
+## Gargalos
+*
 
 ## Projeto
-
-## Gargalo
 
 # Etapas/Tipos de custo do Projeto
 * Custos administrativos
