@@ -1,4 +1,4 @@
-# Admissibidade
+# 1. Admissibidade
 Tempo que dura a fase: 3 à 12 meses
 
 ## Etapas
@@ -18,7 +18,7 @@ Tempo que dura a fase: 3 à 12 meses
 * Análise Financeira
 * Tempo de parecer/aprovação
 
-# Execução/Captação
+# 1. Execução/Captação
 
 
  
