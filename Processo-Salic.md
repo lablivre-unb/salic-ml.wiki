@@ -90,12 +90,16 @@ Categoria por valor:
 
 # Oportunidades de atuação
 
-1. Assistir a prestação de contas - Execução
+1. Assistir a prestação de contas na fase de Execução - recomendações, notificações
+  1. 
 1. Identificar padrões de prestação de contas na fase da Execução
+  1. Demorando muito para prestar contas 
+  1. Recomendação de rubricas a partir de projetos passados bem sucedidos
+  1. 
 1. Template de qualidade - Admissibilidade
 1. Indice de adequação do projeto (saúde do projeto) - triagem + code climate
 1. Atacar o problema da irreversibilidade do projeto reprovado!
-1. Sistema de informação para a análise financeira (SEFIC)
+1. Sistema de indicadores para a análise financeira (SEFIC) - 
 1. Analise por CNPJ da saude dos proponentes e fornecedores
 
 
