@@ -19,6 +19,8 @@ Tempo que dura a fase: 3 à 12 meses
 * Tempo de parecer/aprovação
 
 # 2. Execução/Captação
+X tempos (meses, anos) - média de 12 à 24 meses
+
 ## Etapas
 * Execução após 10% de captação com dinheiro próprio
 * Execução após 20% de captação com o dinheiro captado
@@ -26,9 +28,33 @@ Tempo que dura a fase: 3 à 12 meses
 * A maioria dos projetos não consegue captar os 20%
 
 ## Projeto
-* 
+* Atualização orçamentária
+* Alteração dos prazos de captação e execução
+* ALteração do plano de distribuição
 
- 
+## Gargalos
+* Não há
+
+# Análise de Objeto
+
+# Análise Financeira
+Início: após a finalização da etapa de execução (proponente + deadline de tempo)
+
+## Etapas
+* Distribuição dos projetos pela equioe
+* Análise da planilha orçamentária (por etapa do projeto ou tipo de curso) - 
+
+## Projeto
+
+## Gargalo
+
+# Etapas/Tipos de custo do Projeto
+* Custos administrativos
+* Divulgação
+* Captação
+* Pré-produção
+* Produção
+
 # Planilha orçamentária
 
 Categoria por valor:
@@ -43,3 +69,5 @@ Categoria por valor:
 1. Template de qualidade - Admissibilidade
 1. Indice de adequação do projeto (saúde do projeto) - triagem + code climate
 1. Atacar o problema da irreversibilidade do projeto reprovado!
+1. Sistema de informação para quem está fazendo a análise financeira (SEFIC)
+1. 
