@@ -91,11 +91,14 @@ Categoria por valor:
 # Oportunidades de atuação
 
 1. Assistir a prestação de contas na fase de Execução - recomendações, notificações
-  1. 
+  *
 1. Identificar padrões de prestação de contas na fase da Execução
-  1. Demorando muito para prestar contas 
-  1. Recomendação de rubricas a partir de projetos passados bem sucedidos
-  1. 
+  * Demorando muito para prestar contas 
+  * Recomendação de rubricas a partir de projetos passados bem sucedidos - quando gastar
+  * Recomendação de como prestar contas
+  * Recomendação de como gastar
+  * Monitorar/alerta manejamento de rubricas/elementos
+  * Monitorar/alertar nas mudanças da planilha como um todo
 1. Template de qualidade - Admissibilidade
 1. Indice de adequação do projeto (saúde do projeto) - triagem + code climate
 1. Atacar o problema da irreversibilidade do projeto reprovado!
