@@ -103,14 +103,15 @@ Categoria por valor:
   * Identificar quais são os elementos do projeto que impactam mais a qualidade
   * Usar esses padrões para identificar a "saúde" (indice de qualidade) de um projeto qualquer
   * Usar esses padrões para fazer recomendações para projetos
-  * Encontrar definição de sucesso e qualidade de projeto cultural
+  * Encontrar definição de sucesso (projeto  executado e prestação de contas aprovada) e qualidade de projeto cultural (tempo gastos na prestação de contas, diligências, aumentos de prazo (?), alteração da planilha orçamentária - abrangencia da alteração da planilha, porcentagem do valor por rubrica-, devolução de valores, especificidades de acordo com o segmento, porte do projeto)
+ 
 4. Indice de adequação do projeto (saúde do projeto) - triagem + code climate
 5. Atacar o problema da irreversibilidade do projeto reprovado!
 6. Sistema de indicadores para a análise financeira (SEFIC)  
   * Ambiente de BI
   * Checklist da IN
   * Resumo do projeto solicitado vs Comprovado
-  * Recomendação de amostragem de notas
+  * Recomendação de amostragem de notas (?)
   * Identificar fraudes
 7. Identificar Fraudes
   * Analise por CNPJ da saude dos proponentes e fornecedores
