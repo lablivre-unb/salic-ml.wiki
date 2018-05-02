@@ -132,4 +132,11 @@ Categoria por valor:
 
 # Sistema de Recomendação
 
-## A
+## Admissibilidade (enquanto é proposta)
+* Planilha Orçamentária
+   * Recomendação de rubrica - adição/remoção de itens
+   * Recomendação financeira - (aumento/redução de valores)
+
+* Plano de distribuição
+   * Recomendação de datas (?)
+   * Recomendação de ingressos
