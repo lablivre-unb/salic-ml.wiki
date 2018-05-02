@@ -91,7 +91,6 @@ Categoria por valor:
 # Oportunidades de atuação
 
 1. Assistir a prestação de contas na fase de Execução - recomendações, notificações
-  * 
 2. Identificar padrões de prestação de contas na fase da Execução
   * Demorando muito para prestar contas 
   * Recomendação de rubricas a partir de projetos passados bem sucedidos - quando gastar
@@ -105,12 +104,18 @@ Categoria por valor:
   * Usar esses padrões para identificar a "saúde" (indice de qualidade) de um projeto qualquer
   * Usar esses padrões para fazer recomendações para projetos
   * Encontrar definição de sucesso e qualidade de projeto cultural
+
 4. Indice de adequação do projeto (saúde do projeto) - triagem + code climate
 5. Atacar o problema da irreversibilidade do projeto reprovado!
 6. Sistema de indicadores para a análise financeira (SEFIC) - 
-7. Analise por CNPJ da saude dos proponentes e fornecedores
-  
-8. Categorizar os gargalos, e relacionar os indicadores
+
+7. Identificar Fraudes
+  * Analise por CNPJ da saude dos proponentes e fornecedores
+  * Grafo de relação entre CNPJ proponentes/fornecedores
+  * Identificar ilegalidades 
+  * Identificar duplicações de projetos ilegais (executar dois ou mais projetos iguais ao mesmo tempo)
+  * Identificar anomalias
+  * Identificar notas fiscais iguais em projetos diferentes (fraude)
 
 # Dados/Features
 * CNPJ/CPF dos proponentes
