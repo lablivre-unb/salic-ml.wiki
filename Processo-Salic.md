@@ -1,4 +1,4 @@
-# 1. Admissibidade
+# 1. Admissibilidade
 Tempo que dura a fase: 3 à 12 meses
 
 ## Etapas
