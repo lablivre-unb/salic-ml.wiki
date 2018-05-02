@@ -91,20 +91,26 @@ Categoria por valor:
 # Oportunidades de atuação
 
 1. Assistir a prestação de contas na fase de Execução - recomendações, notificações
-  *
-1. Identificar padrões de prestação de contas na fase da Execução
+  * 
+2. Identificar padrões de prestação de contas na fase da Execução
   * Demorando muito para prestar contas 
   * Recomendação de rubricas a partir de projetos passados bem sucedidos - quando gastar
   * Recomendação de como prestar contas
   * Recomendação de como gastar
   * Monitorar/alerta manejamento de rubricas/elementos
   * Monitorar/alertar nas mudanças da planilha como um todo
-1. Template de qualidade - Admissibilidade
-1. Indice de adequação do projeto (saúde do projeto) - triagem + code climate
-1. Atacar o problema da irreversibilidade do projeto reprovado!
-1. Sistema de indicadores para a análise financeira (SEFIC) - 
-1. Analise por CNPJ da saude dos proponentes e fornecedores
-
+3. Template de qualidade - Admissibilidade  e demais fases
+  * Reconhecer padrões de projetos bem sucedidos (por etapas do projeto )
+  * Identificar quais são os elementos do projeto que impactam mais a qualidade
+  * Usar esses padrões para identificar a "saúde" (indice de qualidade) de um projeto qualquer
+  * Usar esses padrões para fazer recomendações para projetos
+  * Encontrar definição de sucesso e qualidade de projeto cultural
+4. Indice de adequação do projeto (saúde do projeto) - triagem + code climate
+5. Atacar o problema da irreversibilidade do projeto reprovado!
+6. Sistema de indicadores para a análise financeira (SEFIC) - 
+7. Analise por CNPJ da saude dos proponentes e fornecedores
+  
+8. Categorizar os gargalos, e relacionar os indicadores
 
 # Dados/Features
 * CNPJ/CPF dos proponentes
