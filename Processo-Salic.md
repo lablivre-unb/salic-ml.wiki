@@ -98,12 +98,12 @@ Categoria por valor:
   * Recomendação de como gastar
   * Monitorar/alerta manejamento de rubricas/elementos
   * Monitorar/alertar nas mudanças da planilha como um todo
-3. Template de qualidade - Admissibilidade  e demais fases
+3. Recomendações com base no template de qualidade - Admissibilidade  e demais fases
   * Reconhecer padrões de projetos bem sucedidos (por etapas do projeto )
   * Identificar quais são os elementos do projeto que impactam mais a qualidade
   * Usar esses padrões para identificar a "saúde" (indice de qualidade) de um projeto qualquer
+  * Encontrar definição de sucesso (projeto  executado e prestação de contas aprovada) e qualidade de projeto cultural (tempo gastos na prestação de contas, diligências, aumentos de prazo (?), alteração da planilha orçamentária - abrangencia da alteração da planilha, porcentagem do valor por rubrica-, devolução de valores, especificidades de acordo com o segmento, porte do projeto, sem fraude)
   * Usar esses padrões para fazer recomendações para projetos
-  * Encontrar definição de sucesso (projeto  executado e prestação de contas aprovada) e qualidade de projeto cultural (tempo gastos na prestação de contas, diligências, aumentos de prazo (?), alteração da planilha orçamentária - abrangencia da alteração da planilha, porcentagem do valor por rubrica-, devolução de valores, especificidades de acordo com o segmento, porte do projeto)
  
 4. Indice de adequação do projeto (saúde do projeto) - triagem + code climate
 5. Atacar o problema da irreversibilidade do projeto reprovado!
@@ -129,3 +129,7 @@ Categoria por valor:
 
 # Encaminhamentos
 * Pegar os 19 itens com a SEFIC
+
+# Sistema de Recomendação
+
+## A
