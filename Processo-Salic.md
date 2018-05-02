@@ -94,8 +94,6 @@ Categoria por valor:
 2. Identificar padrões de prestação de contas na fase da Execução
   * Demorando muito para prestar contas 
   * Recomendação de rubricas a partir de projetos passados bem sucedidos - quando gastar
-  * Recomendação de como prestar contas
-  * Recomendação de como gastar
   * Monitorar/alerta manejamento de rubricas/elementos
   * Monitorar/alertar nas mudanças da planilha como um todo
 3. Recomendações com base no template de qualidade - Admissibilidade  e demais fases
@@ -126,13 +124,16 @@ Categoria por valor:
 * Planilha orçamentária
 * Segmento do projeto
 
-
 # Encaminhamentos
 * Pegar os 19 itens com a SEFIC
 
 # Sistema de Recomendação
 
 ## Admissibilidade (enquanto é proposta)
+### Proposta
+Realizada enquanto proposta 
+Para: proponente
+
 * Planilha Orçamentária
    * Recomendação de rubrica - adição/remoção de itens
    * Recomendação financeira - (aumento/redução de valores)
@@ -140,3 +141,34 @@ Categoria por valor:
 * Plano de distribuição
    * Recomendação de datas (?)
    * Recomendação de ingressos
+* Equadramento
+
+### Projeto + CNINC/Vinculadas
+Para: MinC/Vinculadas
+Recomendação de parecer/diligência
+
+- Planilha orçamentária
+- Distribuição 
+- Equandramento
+
+## Execução
+Para: proponente
+### Captação
+
+
+### Execução
+- Prestação de contas (recomendação de quando prestar contas)
+- planilha orçamentária
+
+## Análise de Resultados
+### Objeto
+Para: SEFIC
+- Plano de distribuição
+
+### Financeira
+ Para: SEFIC
+- Planilha orçamentária
+- Parecer da saúde do projeto
+- Fraude
+
+### TCE
