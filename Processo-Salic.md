@@ -94,8 +94,6 @@ Categoria por valor:
 2. Identificar padrões de prestação de contas na fase da Execução
   * Demorando muito para prestar contas 
   * Recomendação de rubricas a partir de projetos passados bem sucedidos - quando gastar
-  * Monitorar/alerta manejamento de rubricas/elementos
-  * Monitorar/alertar nas mudanças da planilha como um todo
 3. Recomendações com base no template de qualidade - Admissibilidade  e demais fases
   * Reconhecer padrões de projetos bem sucedidos (por etapas do projeto )
   * Identificar quais são os elementos do projeto que impactam mais a qualidade
@@ -172,3 +170,4 @@ Para: SEFIC
 - Fraude
 
 ### TCE
+- Fraude
