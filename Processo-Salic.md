@@ -171,3 +171,9 @@ Para: SEFIC
 
 ### TCE
 - Fraude
+
+
+## Propostas
+1. Sistemas de recomendação de paracer para análise financeir 
+    1. Identificar a "melhor IN" para o projeto
+    1. Dar recomendações de diligencia com base na similaridade (relevancia das similaridades a definir)
