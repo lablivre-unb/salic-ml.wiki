@@ -1,8 +1,8 @@
 # Disponibilização centralizada de dados
-1 - O usuário envia uma query SQL para o servidor via POST e recebe um pandas DataFrame com o resultado da query
-2 - O usuário envia uma query SQL para o servidor via POST e recebe um csv com o resultado da query
-3 - O serviço se conecta diretamente ao banco de dados em produção
-4 - Autenticação
+1. O usuário envia uma query SQL para o servidor via POST e recebe um pandas DataFrame com o resultado da query
+2. O usuário envia uma query SQL para o servidor via POST e recebe um csv com o resultado da query
+3. O serviço se conecta diretamente ao banco de dados em produção
+4. Autenticação
      - Estudo sobre tecnologias (django, flask, python puro)
      - Implementação
              - Conexão com o SALIC DB
