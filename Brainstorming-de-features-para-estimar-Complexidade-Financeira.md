@@ -1,5 +1,7 @@
 Tem-se a seguinte pergunta: quais features (atributos/características) são relevantes ou influentes na complexidade financeira de um dado projeto cultural (no Salic)?
 
+**Resultado do brainstorming**:
+
 - [x] Total do número de itens
 - [x] Total do valor captado do projeto
 - [x] Total do valor comprovado do projeto
@@ -16,7 +18,7 @@ Tem-se a seguinte pergunta: quais features (atributos/características) são rel
 
 **Legenda**
 
-Após brainstorming e discussão cada feature foi considerada relevante ou irrelevante em relação a pergunta levantada
+Após brainstorming e discussão cada feature foi considerada relevante ou irrelevante em relação a pergunta levantada:
 
 - [x] Feature considerada relevante
 - [ ] Feature considerada irrelevante
