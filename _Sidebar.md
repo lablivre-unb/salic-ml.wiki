@@ -7,7 +7,8 @@
     - [2018.04.27: Possíveis melhorias para o Salic](Reunião-27.04.18)
     - [2018.05.04: Itens de pesquisa salic-ml](Reunião-04.05.18)
     - [2018.05.07: Planejamento salic-ml](Reunião-07.05.18)
-    - [2018.07.17: **Iniciação Fase 2**](2018.07.17-Revisão-e-Planejamento)
+    - [**2018.07.17: Iniciação Fase 2**](2018.07.17-Revisão-e-Planejamento)
 * **Estudos**
     - [Processo Salic](Processo-Salic)
-    - [Estratégias para disponibilizar grandes datasets para a comunidade](Obtendo-datasets)
+    - [Obtenção de dados do Salic](Obtendo-datasets)
+    - [Estratégias para disponibilizar grandes datasets para a comunidade](Estratégias-para-disponibilizar-grandes-datasets-para-a-comunidade)
