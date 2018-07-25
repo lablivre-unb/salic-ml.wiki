@@ -1,12 +1,12 @@
 Ao trabalhar com aprendizado de máquina, é inevitável a utilização de grandes quantidades de dados. Neste documento serão apresentadas as estratégias estudadas e a adotada para disponibilizar para a comunidade os dados utilizados durante as pesquisas realizadas neste repositório.
 
-O Salic é o sistema de acompanhamento de projetos culturais do Ministério da Cultura. Atualmente, tal sistema conta com mais de 1.5TB de dados. Muitos desses dados são vídeos e imagens e não serão utilizados nas pesquisas do salic-ml. Nossa expectativa é a utilização de algumas dezenas de GB de dados, retirados do banco de dados do Salic. Para encontrar a melhor estratégia para armazenar tais dados, foram estudadas as seguintes estratégias:
+O Salic é o sistema de acompanhamento de projetos culturais do Ministério da Cultura. Atualmente, tal sistema conta com mais de 1.5TB de dados. Muitos desses dados são vídeos e imagens e não serão utilizados nas pesquisas do salic-ml. A expectativa é a utilização de algumas dezenas de GB de dados, retirados do banco de dados do Salic. Para encontrar a melhor estratégia para armazenar tais dados, foram estudadas as seguintes estratégias:
 
 * Utilização do Git-LFS
 * Repositório Git para dados como submódulo do salic-ml
 * Repositório Git-LFS para dados como submódulo do salic-ml
 * Google Drive, Dropbox e similares
-* Servidor FTP
+* Servidor FTP local com acesso externo
 
 A estratégia adotada foi a utilização de um servidor FTP na infraestrutura local com acesso externo, devido a sua maior capacidade de armazenamento e facilidade de download dos dados. Abaixo são detalhadas as estratégias utilizadas.
 
@@ -28,4 +28,4 @@ Para simplificar a utilização dos arquivos de dados, foram estudadas plataform
 
 ### Servidor FTP
 
-Por fim, foi estudada e adotada a utilização de um servidor FTP na infraestrutura local com acesso externo. O servidor FTP conta com acesso de leitura para usuários anônimos e escrita para um usuário administrador. É possível baixar todos os dados ou arquivos individuais, além de não ter limitação para armazenamento. Para baixar todos os dados é preciso apenas executar o comando `make download`, para baixar um arquivo específico, basta executar `make download FILE`, onde `FILE` deve ser substituído pelo nome do arquivo desejado. Os arquivos são salvos na pasta `data` do repositório, local ignorado pelo Git.
+Por fim, foi estudada e adotada a utilização de um servidor FTP na infraestrutura local com acesso externo. O servidor FTP conta com acesso de leitura para usuários anônimos e escrita para um usuário administrador. É possível baixar todos os dados ou arquivos individuais, além de não ter limitação para armazenamento. Para baixar todos os dados é preciso apenas executar o comando `make download` e, para baixar um arquivo específico, basta executar `make download FILE`, onde `FILE` deve ser substituído pelo nome do arquivo desejado. Os arquivos são salvos na pasta `data` do repositório local ignorado pelo Git.
