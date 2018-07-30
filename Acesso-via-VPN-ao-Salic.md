@@ -1,6 +1,6 @@
 Baixe a imagem docker para fazer conexão via VPN
 ```
-$ docker pull edsonma/openconnect-globalprotect
+$ docker pull lappis/openconnect-globalprotect
 ```
 
 Defina as seguintes variáveis de ambiente no arquivo ~/.bashrc
@@ -14,7 +14,7 @@ export MINC_VPN_PASSWORD=[password]
 
 Crie o container com as credenciais de acesso ao MinC
 ```
-$ docker run -itd --privileged --cap-add=NET-ADMIN -p 9000:$MINC_SERVICE_PORT -e VPN_PASSWORD=$MINC_VPN_PASSWORD -e VPN_SERVER=$MINC_VPN_SERVER -e VPN_USER=$MINC_VPN_USER -e SERVICE_IP=$MINC_SERVICE_IP -e SERVICE_PORT=$MINC_SERVICE_PORT edsonma/openconnect-globalprotect
+$ docker run -itd --privileged --cap-add=NET-ADMIN -p 9000:$MINC_SERVICE_PORT -e VPN_PASSWORD=$MINC_VPN_PASSWORD -e VPN_SERVER=$MINC_VPN_SERVER -e VPN_USER=$MINC_VPN_USER -e SERVICE_IP=$MINC_SERVICE_IP -e SERVICE_PORT=$MINC_SERVICE_PORT lappis/openconnect-globalprotect
 ```
 
 Veja o id do container através do comando:
