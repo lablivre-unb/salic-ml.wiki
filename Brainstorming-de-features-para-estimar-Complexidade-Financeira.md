@@ -7,11 +7,11 @@ Tem-se a seguinte pergunta: quais features (atributos/características) são rel
 - [x] Total do valor comprovado do projeto
 - [x] Total do valor aprovado do projeto
 - [x] Número de comprovantes do projeto
-- [x] Porcentagem ou distribuição dos fornecedores do projeto em relação a fornecedores já conhecidos
-- [x] Porcentagem de itens acima da mediana histórica, média do desvio da mediana, ou o próprio vetor de diferença em relação a mediana
-- [x] Porcentagem de itens do projeto em relação a distribuição dos itens mais comuns para aquele segmento ou area
-- [x] Número de projetos já enviados por aquele proponente ou outros "escritor" da proposta
-- [x] Como a planilha, incluindo itens e preços, mudam ao longo do tempo em termos de rubrica ou outra categoria
+- [x] **1** Porcentagem de itens do projeto em relação a distribuição dos itens mais comuns para aquele segmento ou area
+- [x] **2** Número de projetos já enviados por aquele proponente ou outros "escritores" da proposta
+- [x] **3** Como a planilha, incluindo itens e preços, mudam ao longo do tempo em termos de rubrica ou outra categoria
+- [x] **4** Porcentagem ou distribuição dos fornecedores do projeto em relação a fornecedores já conhecidos
+- [x] **5** Porcentagem de itens acima da mediana histórica, média do desvio da mediana, ou o próprio vetor de diferença em relação a mediana
 - [ ] Item com maior custo na planilha orçamentária
 - [ ] Desvio de um item orçamentário do "custo real" de um item no mercado, consultado dados, por exemplo, do IBGE ou outras instituições.
 - [ ] Total do valor solicitado do projeto
