@@ -8,6 +8,7 @@
     - [2018.05.04: Itens de pesquisa salic-ml](Reunião-04.05.18)
     - [2018.05.07: Planejamento salic-ml](Reunião-07.05.18)
     - [**2018.07.17: Iniciação Fase 2**](2018.07.17-Revisão-e-Planejamento)
+    - [2018.07.18: Brainstorming de features](Brainstorming-de-features-para-estimar-Complexidade-Financeira)
 * **Estudos**
     - [Processo Salic](Processo-Salic)
     - [Obtenção de dados do Salic](Obtendo-datasets)
