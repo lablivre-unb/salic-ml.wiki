@@ -5,16 +5,16 @@ $ docker pull lappis/openconnect-globalprotect
 
 Defina as seguintes variáveis de ambiente no arquivo ~/.bashrc
 ```
-export MINC_VPN_SERVER=[server]
-export MINC_SERVICE_IP=[service_ip]
-export MINC_SERVICE_PORT=[service_port]
-export MINC_VPN_USER=[user]
-export MINC_VPN_PASSWORD=[password]
+export VPN_SERVER=[server]
+export SERVICE_IP=[service_ip]
+export SERVICE_PORT=[service_port]
+export VPN_USER=[user]
+export VPN_PASSWORD=[password]
 ```
 
 Crie o container com as credenciais de acesso ao MinC
 ```
-$ docker run -itd --privileged --cap-add=NET-ADMIN -p 9000:$MINC_SERVICE_PORT -e VPN_PASSWORD=$MINC_VPN_PASSWORD -e VPN_SERVER=$MINC_VPN_SERVER -e VPN_USER=$MINC_VPN_USER -e SERVICE_IP=$MINC_SERVICE_IP -e SERVICE_PORT=$MINC_SERVICE_PORT lappis/openconnect-globalprotect
+$ docker run -itd --privileged --cap-add=NET-ADMIN -p 9000:$SERVICE_PORT -e VPN_PASSWORD=$VPN_PASSWORD -e VPN_SERVER=$VPN_SERVER -e VPN_USER=$VPN_USER -e SERVICE_IP=$SERVICE_IP -e SERVICE_PORT=$SERVICE_PORT lappis/openconnect-globalprotect
 ```
 
 Veja o id do container através do comando:
