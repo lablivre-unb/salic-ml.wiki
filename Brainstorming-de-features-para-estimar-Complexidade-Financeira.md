@@ -2,7 +2,7 @@ Tem-se a seguinte pergunta: quais features (atributos/características) são rel
 
 **Resultado do brainstorming**:
 
-- [x] Total do número de itens
+- [x] [Total do número de itens](https://github.com/lappis-unb/salic-ml/issues/66)
 - [x] Total do valor captado do projeto
 - [x] Total do valor comprovado do projeto
 - [x] Total do valor aprovado do projeto
