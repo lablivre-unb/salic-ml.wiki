@@ -4,7 +4,7 @@ Tem-se a seguinte pergunta: quais features (atributos/características) são rel
 
 - [x] [Total do número de itens](https://github.com/lappis-unb/salic-ml/issues/66)
 - [x] [Total do valor captado do projeto](https://github.com/lappis-unb/salic-ml/issues/67)
-- [x] Total do valor comprovado do projeto
+- [x] [Total do valor comprovado do projeto](https://github.com/lappis-unb/salic-ml/issues/68)
 - [x] Total do valor aprovado do projeto
 - [x] Número de comprovantes do projeto
 - [x] [**1** Porcentagem de itens do projeto em relação a distribuição dos itens mais comuns para aquele segmento ou area](https://github.com/lappis-unb/salic-ml/issues/62)
