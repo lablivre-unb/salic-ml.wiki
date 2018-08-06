@@ -10,3 +10,6 @@ Cada indicador é gerado por um microsserviço, cada um desses microsserviços s
 
 #### API
 A API é responsável por receber uma requisição solicitando um indicador, então a API identifica qual microsserviço de machine learning possui o indicador solicitado e envia a requisição para esse microsserviço, o microsserviço retorna para a API o indicador e a API retorna o indicador para quem o solicitou.
+
+#### Ilustração dos Serviços
+![salic-ml](https://user-images.githubusercontent.com/3257415/43721483-485c22e2-9969-11e8-8f59-a6c0e3f16bf0.jpg)
