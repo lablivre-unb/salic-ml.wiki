@@ -2,5 +2,5 @@ O Salic-ML é uma API que apresenta os indicadores de qualidade dos projetos do 
 
 A figura a baixo apresenta o fluxo de dados entorno do Salic-ML, onde já se leva em consideração que outras aplicações podem usar o Salic-ML, como por exemplo, a aplicação de visualização de dados do Salic.
 
-![salic-ml](https://user-images.githubusercontent.com/3257415/43777434-3126ac8a-9a29-11e8-958c-9bc4d2becc3a.png)
+![salic-ml](https://user-images.githubusercontent.com/3257415/43781598-a4148230-9a33-11e8-90bf-43a4d42f85a0.png)
 
