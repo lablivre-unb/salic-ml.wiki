@@ -4,3 +4,4 @@ A figura a baixo apresenta o fluxo de dados entorno do Salic-ML, onde já se lev
 
 ![salic-ml](https://user-images.githubusercontent.com/3257415/43797439-c26e4728-9a5d-11e8-8ae1-680c2081b330.png)
 
+![salic-ml](https://user-images.githubusercontent.com/3257415/43797863-291aca7c-9a5f-11e8-907d-a6ed7301f4a2.png)
