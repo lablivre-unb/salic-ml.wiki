@@ -22,7 +22,7 @@ Como todo o produto será software livre e disponibilizado na plataforma [GitHub
 
 Ao início de cada entrega, as tarefas de todas as equipes são cadastradas no repositório `salic-ml` do GitHub como _issues_ e adicionadas à _milestone_ referente àquela entrega. À cada entrega é dado o nome de uma ponte famosa (Golden Bridge, JK Bridge, entre outras) para facilitar a associação da mesma às suas tarefas.
 
-Todas as _issues_ são adicionadas também ao _board_ "_Backlog_" do ZenHub. Durante a reunião de planejamento, as tarefas da _sprint_ são priorizadas, atribuídas aos membros do time e movidas para a aba "_Sprint Backlog_". Durante a _sprint_, as _issues_ em andamento são movidas para a aba "_Doing_". Após finalizadas, é aberto um _pull request_ e, assim que ele é revisado e aprovado, a _issue_ é movida para a aba "_Done_". Durante a reunião de revisão e retrospectiva, as _issues_ finalizadas são movidas para a aba _Closed_, o que encerra o ciclo de vida de uma tarefa.
+Todas as _issues_ são adicionadas também ao _board_ "_Backlog_" do ZenHub. Durante a reunião de planejamento, as tarefas da _sprint_ são priorizadas, atribuídas aos membros do time e movidas para a aba "_Sprint Backlog_". Durante a _sprint_, as _issues_ em andamento são movidas para a aba "_Doing_". Após finalizadas, é aberto um _pull request_ e, assim que ele é revisado e aprovado, a _issue_ é movida para a aba "_Done_". Durante a reunião de revisão e retrospectiva, as _issues_ finalizadas são movidas para a aba "_Closed_", o que encerra o ciclo de vida de uma tarefa.
 
 Todas as tarefas devem ter critérios de aceitação bem definidos em sua descrição. É comum para todas as tarefas que a documentação e a criação de testes automatizados sejam escritos como critério de aceitação.
 
