@@ -11,6 +11,6 @@
     - [2018.07.18: Brainstorming de features](Brainstorming-de-features-para-estimar-Complexidade-Financeira)
 * **Estudos**
     - [Processo Salic](Processo-Salic)
+    - [Acesso ao DB do Salic via VPN](Acesso-via-VPN)
     - [Obtenção de dados do Salic](Obtendo-datasets)
     - [Estratégias para disponibilizar grandes datasets para a comunidade](Estratégias-para-disponibilizar-grandes-datasets-para-a-comunidade)
-    - [Metodologia de Desenvolvimento](Metodologia-de-Desenvolvimento)
