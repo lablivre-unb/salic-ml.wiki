@@ -20,4 +20,4 @@
 - [Estratégias para disponibilizar grandes datasets para a comunidade](Estratégias-para-disponibilizar-grandes-datasets-para-a-comunidade)
 - [Dados sobre finanças dos projetos no Salic](Dados-sobre-finanças-dos-projetos-no-SALIC)
 - [Referências de Aprendizagem de Máquina](Referências-de-Aprendizagem-de-Máquina)
-- [Estudo de arquiteturas para projetos de ML](Desenvolvimento-Arquitetura-ML)
+- [Arquitetura ML](Desenvolvimento-Arquitetura-ML)
