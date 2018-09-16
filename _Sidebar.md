@@ -21,3 +21,4 @@
 - [Dados sobre finanças dos projetos no Salic](Dados-sobre-finanças-dos-projetos-no-SALIC)
 - [Referências de Aprendizagem de Máquina](Referências-de-Aprendizagem-de-Máquina)
 - [Arquitetura ML](Desenvolvimento-Arquitetura-ML)
+- [Arquitetura SALIC-ML Produto](Arquitetura-SALIC-ML-Produto)
