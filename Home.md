@@ -1,6 +1,12 @@
-O salic-ml é um projeto aberto que utiliza inteligência artificial para otimizar e automatizar o ciclo de vida de projetos culturais viabilizados pela [Lei Rouanet](http://rouanet.cultura.gov.br/) e acompanhados pelo sistema [Salic](http://salic.cultura.gov.br/).
+O salic-ml ([salic-ml.github.io](https://salic-ml.github.io/)) é um projeto aberto que utiliza _data science_ e inteligência artificial para  apoiar o acompanhamento e prestação de contas de projetos culturais viabilizados pela [Lei Rouanet](http://rouanet.cultura.gov.br/) (Lei Brasileira de fomento e incentivo à cultura) e acompanhados pelo sistema [Salic](http://salic.cultura.gov.br/).
 
-O projeto se iniciou em março de 2018, em uma parceria entre o [LAPPIS](https://fga.unb.br/lappis) e o [Ministério da Cultura](http://www.cultura.gov.br/) (MinC). A primeira fase do projeto teve foco no levantamento do ciclo de vida de projetos culturais e em seus principais pontos de melhoria. Em julho de 2018 foi iniciada a [Fase 2](2018.07.17-Revisão-e-Planejamento) do projeto e foram definidas as primeiras metas e entregas a curto e médio prazo.
+O projeto se iniciou em março de 2018, em uma parceria entre o [LAPPIS](https://fga.unb.br/lappis) e o [Ministério da Cultura](http://www.cultura.gov.br/) (MinC). A primeira fase do projeto teve foco no levantamento do ciclo de vida de projetos culturais e em seus principais pontos de melhoria. Em julho de 2018 foi iniciada a [Fase 2](https://github.com/lappis-unb/salic-ml/wiki/2018.07.17-Revisão-e-Planejamento) do projeto, quando foram definidas as primeiras metas e entregas de curto e médio prazo.
+
+Nesta Wiki serão apresentados detalhes de pesquisa, planejamento e guias de contribuição. Discussões e principais ideias podem ser encontradas na seção [Issues](https://github.com/lappis-unb/salic-ml/issues); e detalhes sobre os resultados preliminares e _datasets_ utilizados estão no _GitPage_ do projeto: [salic-ml.github.io](https://salic-ml.github.io/).
+
+
+Roadmap
+---
 
 A Fase 2 do projeto tem por objetivo implementar dois sistemas auxiliares para o Salic:
 
@@ -10,6 +16,10 @@ A Fase 2 do projeto tem por objetivo implementar dois sistemas auxiliares para o
 Tal fase teve início no dia 16 de julho de 2018 e tem duração de um ano. O trabalho dos próximos 12 meses da frente foi dividido em 7 entregas, a primeira e a última tem duração de um mês e as cinco intermediárias tem duração de dois meses.
 
 A frente tem como meta para a primeira entrega a implementação de um sistema de indicadores de complexidade de projetos culturais. Ao fim das primeiras 4 entregas, a meta do grupo é entregar todo o sistema de informações de projetos na etapa de análise de resultados, e a meta de toda a Fase 2 é entregar os dois sistemas listados acima (sistema de informações e sistema de recomendações).
+
+
+Metodologia
+---
 
 As entregas ainda foram divididas em _sprints_ de duas semanas e a frente se organizou em três equipes:
 1. Time de pesquisa e geração: responsável pelo estudo dos dados do Salic e geração de métricas e indicadores que possam ajudar os técnicos da Sefic (Secretaria de Fomento e Incentivo à Cultura) a analisar projetos culturais, por exemplo: métricas de nível de complexidade de projetos culturais, semelhança entre projetos culturais, entre outras. Repositório da equipe: [salic-ml](https://github.com/lappis-unb/salic-ml)
