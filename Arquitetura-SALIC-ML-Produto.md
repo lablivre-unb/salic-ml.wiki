@@ -3,7 +3,7 @@
 ## Histórico e Estudos
 Dada a arquitetura monolítica produzida na primeira etapa de desenvolvimento, temos o seguinte diagrama:
 
-![Arquitetura Monolítica]()
+![Arquitetura Monolítica](https://github.com/lappis-unb/salic-ml/blob/master/reports/figures/arq_monolitica.jpg?raw=true)
 
 O produto final, apesar de ser construído por três times diferentes (ml, backend e frontend), possui como saída apenas um serviço, chamado na imagem de "Product Stack". Os diferentes componentes são:
 
@@ -36,7 +36,7 @@ O primeiro passo foi desacoplar o backend do frontend. Tal transição incluiu m
 
 Nesta mudança arquitetural, mitigou-se alguns problemas de implementação que afetavam a performance, mas ainda existem pontos a serem corrigidos. A arquitetura resultante pode ser observada na imagem abaixo:
 
-![Frontend desacoplado]()
+![Frontend desacoplado](https://github.com/lappis-unb/salic-ml/blob/master/reports/figures/arq_front_separado.jpg?raw=true)
 
 
 ***
@@ -120,8 +120,10 @@ No contexto do SALIC-ML, temos planejado utilizar apenas um serviço para alimen
 ## Propostas de arquitetura
 Este espaço está reservado para a documentação das propostas de arquitetura do produto SALIC-ML:
 
+***
+
 ### 16/09/2018 - Versão 1 (Homologação)
-![Versão 1 (Homologação)]()
+![Versão 1 (Homologação)](https://github.com/lappis-unb/salic-ml/blob/master/reports/figures/arq_ml-as-service.jpg?raw=true)
 
 Serviços:
 - **Frontend**: Permite a visualização dos indicadores num browser
@@ -132,8 +134,10 @@ Serviços:
   - **SALIC-ML-DB**: Armazena dados de pré processamento (médias, desvios padrão, variâncias, etc)
 - **SALIC-DB**: Armazenamento dos dados brutos do MinC
 
+***
+
 ### 16/09/2018 - Versão 1 com processamento como serviço (Homologação)
-![Versão 1 (Homologação)]()
+![Versão 1 (Homologação)](https://github.com/lappis-unb/salic-ml/blob/master/reports/figures/arq_ml-as-service+pu.jpg?raw=true)
 
 Serviços:
 - **Frontend**: Permite a visualização dos indicadores num browser
@@ -145,8 +149,10 @@ Serviços:
 - **Processing Unit**: Realiza o pré processamento dos dados e alimenta o SALIC-ML-DB
 - **SALIC-DB**: Armazenamento dos dados brutos do MinC
 
+***
+
 ### 16/09/2018 - Versão 1 com processamento como serviço + Integração com SALIC-API (Homologação)
-![Versão 1 (Homologação)]()
+![Versão 1 (Homologação)](https://github.com/lappis-unb/salic-ml/blob/master/reports/figures/arq_ml-as-service+pu+salicapi.jpg?raw=true)
 
 Serviços:
 - **Frontend**: Permite a visualização dos indicadores num browser
@@ -158,8 +164,10 @@ Serviços:
 - **Processing Unit**: Realiza o pré processamento dos dados e alimenta o SALIC-ML-DB
 - **SALIC-API**: Realiza o fornecimento dos dados brutos do MinC
 
+***
+
 ### 16/09/2018 - Versão 1 com processamento como serviço + Integração com SALIC (Produto Final)
-![Versão 1 (Homologação)]()
+![Versão 1 (Homologação)](https://github.com/lappis-unb/salic-ml/blob/master/reports/figures/arq_ml-as-service+pu+salic.jpg?raw=true)
 
 Serviços:
 - **API Gateway**: Expõe os resultados dos indicadores para serviços externos
@@ -169,3 +177,5 @@ Serviços:
   - **SALIC-ML-DB**: Armazena dados de pré processamento (médias, desvios padrão, variâncias, etc)
 - **Processing Unit**: Realiza o pré processamento dos dados e alimenta o SALIC-ML-DB
 - **SALIC-API**: Realiza o fornecimento dos dados brutos do MinC e recebe os resultados do SALIC-ML
+
+***
