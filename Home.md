@@ -5,7 +5,7 @@ O projeto se iniciou em março de 2018, em uma parceria entre o [LAPPIS](https:/
 Nesta Wiki serão apresentados detalhes de pesquisa, planejamento e guias de contribuição. Discussões e principais ideias podem ser encontradas na seção [Issues](https://github.com/lappis-unb/salic-ml/issues); e detalhes sobre os resultados preliminares e _datasets_ utilizados estão no _GitPage_ do projeto: [salic-ml.github.io](https://salic-ml.github.io/).
 
 
-Roadmap
+Entregas
 ---
 
 A Fase 2 do projeto tem por objetivo implementar dois sistemas auxiliares para o Salic:
@@ -18,7 +18,7 @@ Tal fase teve início no dia 16 de julho de 2018 e tem duração de um ano. O tr
 A frente tem como meta para a primeira entrega a implementação de um sistema de indicadores de complexidade de projetos culturais. Ao fim das primeiras 4 entregas, a meta do grupo é entregar todo o sistema de informações de projetos na etapa de análise de resultados, e a meta de toda a Fase 2 é entregar os dois sistemas listados acima (sistema de informações e sistema de recomendações).
 
 
-Metodologia
+Desenvolvimento
 ---
 
 As entregas ainda foram divididas em _sprints_ de duas semanas e a frente se organizou em três equipes:
