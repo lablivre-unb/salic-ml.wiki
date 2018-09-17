@@ -33,41 +33,37 @@ as tarefas são menores e mais claras e objetivas.
 
 Reuniões
 ---
-* Quantas, quais, objetivo e duração
-
-Sugestões:
 0. Planejamento: uma por sprint (1h15m); levantamento e divisão de tarefas da sprint seguinte
 - Retrospectiva: uma por sprint (15m); espaço para discussões sobre o que cada integrante achou bom e ruim da sprint passada
 - Revisão: uma por sprint (30m); espaço para avaliar o que foi feito e o que não foi possível fazer durante a sprint passada
 - Sem stand-ups: com sprints semanais a necessidade de acompanhamento é reduzida, quando os membros encontram alguma dificuldade, eles procuram o scrum-master corrente
 
 
-Papéis: scrum master, P.O., maintainer...
+Papéis
 ---
 * Consultar demais frentes e criar sugestões de papéis
 * Sugerir responsabilidades, rotatividade e restrições de cada papel
 
 Sugestões:
 0. Scrum master: o facilitador da sprint
-* P.O.
+* Product Owner
+* Stakeholders
 * Maintainer
 * Time
 * Comunicação com os stakeholders
 
+
 Política de branches
 ---
-* GitWorkflow
-* Papéis de revisor, maintainer, feature dev
 * Definir exceções para correção de bugs
-https://nvie.com/posts/a-successful-git-branching-model/
-
-Git branching model: https://devguide.python.org/pullrequest/
+* [GitFlow](https://datasift.github.io/gitflow/IntroducingGitFlow.html)
+* [Python-dev model](https://devguide.python.org/pullrequest/)
 
 
 Horários e espaço físico da equipe
 ---
 * Atualizar planilha de horários
-* Reservar sala para reuniões
+* Reservar sala para reuniões?
 
 
 Ambiente de desenvolvimento
