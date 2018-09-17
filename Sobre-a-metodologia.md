@@ -7,15 +7,15 @@ Local da documentação
 * Sugerir e justificar local adequado para cada tipo de documentação
 
 Analisando os repositórios de pesquisa/produto utilizando ML citados acima, verificou-se quatro principais locais para a documentação:
-0. Wiki do repositório: documentação interna ou mais técnica, por exemplo, Termo de Abertura do Projeto (TAP), processo de homologação, estudos em geral, guia de contribuição na documentação e guias para o desenvolvedor (contribuição, code style, testes, documenting new features, ...).
+* Wiki do repositório: documentação interna ou mais técnica, por exemplo, Termo de Abertura do Projeto (TAP), processo de homologação, estudos em geral, guia de contribuição na documentação e guias para o desenvolvedor (contribuição, code style, testes, documenting new features, etc).
 * GitPage ou site do projeto: dar uma visão geral do produto, demonstrações, detalhes sobre datasets e sobre o time de desenvolvimento.
 * Pasta `docs` do repositório: armazenar arquivos do gitpage
 * Documentação externa: em projetos muito grandes, documentação de interface, finalidade e uso de cada funcionalidade e do projeto como um todo.
 
 Seguindo os padrões observados nos repositórios acima, é sugerido adotar para o salic-ml:
-0. README: intro, overview, installation, usage, contributing, license
-* GitPage: intro, overview, demo, details about datasets, team
-* Wiki: histórico de reuniões, estudos e documentação técnica
+- README: intro, overview, installation, usage, contributing, license
+- GitPage: intro, overview, demo, details about datasets, team
+- Wiki: histórico de reuniões, estudos e documentação técnica
 
 
 Entregas, milestones e ciclos de releases
@@ -24,7 +24,7 @@ Entregas, milestones e ciclos de releases
 * Sugerir e justificar tamanho das sprints e das milestones
 
 Sugestões:
-0. Sprints com duração de uma semana com início toda segunda. A diminuição da duração de 2 para 1 semana tem por objetivo o aumento da produtividade: com metas mais curtas,
+- Sprints com duração de uma semana com início toda segunda. A diminuição da duração de 2 para 1 semana tem por objetivo o aumento da produtividade: com metas mais curtas,
 as tarefas são menores e mais claras e objetivas.
 - Milestones usadas para entregas maiores, mas com redução de bimestral para mensal. As metas também seriam mais claras e objetivas.
 - Uma nova release do módulo a cada milestone. O maintainer atual deve passar tudo o que julgar necessário da `develop` para a `master` e criar a nova release do módulo com o seu respectivo changelog.
@@ -33,7 +33,7 @@ as tarefas são menores e mais claras e objetivas.
 
 Reuniões
 ---
-0. Planejamento: uma por sprint (1h15m); levantamento e divisão de tarefas da sprint seguinte
+- Planejamento: uma por sprint (1h15m); levantamento e divisão de tarefas da sprint seguinte
 - Retrospectiva: uma por sprint (15m); espaço para discussões sobre o que cada integrante achou bom e ruim da sprint passada
 - Revisão: uma por sprint (30m); espaço para avaliar o que foi feito e o que não foi possível fazer durante a sprint passada
 - Sem stand-ups: com sprints semanais a necessidade de acompanhamento é reduzida, quando os membros encontram alguma dificuldade, eles procuram o scrum-master corrente
@@ -45,12 +45,12 @@ Papéis
 * Sugerir responsabilidades, rotatividade e restrições de cada papel
 
 Sugestões:
-0. Scrum master: o facilitador da sprint
-* Product Owner
-* Stakeholders
-* Maintainer
-* Time
-* Comunicação com os stakeholders
+- Scrum master: o facilitador da sprint
+- Product Owner
+- Stakeholders
+- Maintainer
+- Time
+- Comunicação com os stakeholders
 
 
 Política de branches
