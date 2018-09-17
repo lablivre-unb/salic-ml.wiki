@@ -104,5 +104,68 @@ Utilizado em casos específicos, onde se enxerga a necessidade de se implementar
 ***
 
 No contexto do SALIC-ML, **pode ser interessante o uso de algum comunicador**, como o RabbitMQ, para a implementação de features como "pré calcular os indicadores dos projetos". Além disso, aumenta a escalabilidade da solução, já que é possível multiplicar o número de instâncias dos serviços de forma automatizada. A facilidade intrínseca dos brokers também é uma vantagem na implementação.
-## Propostas de arquitetura
 
+***
+
+### External API (Acesso externo aos dados produzidos)
+#### [API Gateway](https://microservices.io/patterns/apigateway.html)
+Apresenta um serviço chamado API Gateway que consome todos os demais e expõe os resultados de forma agrupada de forma generalizada para os clientes.
+#### [Backends for frontends](https://microservices.io/patterns/apigateway.html)
+Apresenta vários serviços que expõem os resultados para os clientes. Cada um destes serviços é feito especialmente para um tipo de cliente.
+
+***
+
+No contexto do SALIC-ML, temos planejado utilizar apenas um serviço para alimentar possíveis clientes externos. Portanto, **a abordagem ideal atual seria o uso de um API Gateway**. Talvez, por conta das adaptações feitas neste gateway para estar alinhado com o frontend de homologação, seja necessário criar outro serviço para atender às especificidades do SALIC-API. Dito isto, percebe-se que **a abordagem de API Gateway pode ser facilmente substituída pela Backends for frontends**
+
+## Propostas de arquitetura
+Este espaço está reservado para a documentação das propostas de arquitetura do produto SALIC-ML:
+
+### 16/09/2018 - Versão 1 (Homologação)
+![Versão 1 (Homologação)]()
+
+Serviços:
+- **Frontend**: Permite a visualização dos indicadores num browser
+- **API Gateway**: Expõe os resultados dos indicadores para serviços externos
+  - **API Gateway DB**: Armazena dados de homologação + cache dos indicadores
+- **RabbitMQ**: Gerencia a comunicação entre os serviços
+- **ML Indicator Provider**: Calcula os indicadores dos projetos
+  - **SALIC-ML-DB**: Armazena dados de pré processamento (médias, desvios padrão, variâncias, etc)
+- **SALIC-DB**: Armazenamento dos dados brutos do MinC
+
+### 16/09/2018 - Versão 1 com processamento como serviço (Homologação)
+![Versão 1 (Homologação)]()
+
+Serviços:
+- **Frontend**: Permite a visualização dos indicadores num browser
+- **API Gateway**: Expõe os resultados dos indicadores para serviços externos
+  - **API Gateway DB**: Armazena dados de homologação + cache dos indicadores
+- **RabbitMQ**: Gerencia a comunicação entre os serviços
+- **ML Indicator Provider**: Calcula os indicadores dos projetos
+  - **SALIC-ML-DB**: Armazena dados de pré processamento (médias, desvios padrão, variâncias, etc)
+- **Processing Unit**: Realiza o pré processamento dos dados e alimenta o SALIC-ML-DB
+- **SALIC-DB**: Armazenamento dos dados brutos do MinC
+
+### 16/09/2018 - Versão 1 com processamento como serviço + Integração com SALIC-API (Homologação)
+![Versão 1 (Homologação)]()
+
+Serviços:
+- **Frontend**: Permite a visualização dos indicadores num browser
+- **API Gateway**: Expõe os resultados dos indicadores para serviços externos
+  - **API Gateway DB**: Armazena dados de homologação + cache dos indicadores
+- **RabbitMQ**: Gerencia a comunicação entre os serviços
+- **ML Indicator Provider**: Calcula os indicadores dos projetos
+  - **SALIC-ML-DB**: Armazena dados de pré processamento (médias, desvios padrão, variâncias, etc)
+- **Processing Unit**: Realiza o pré processamento dos dados e alimenta o SALIC-ML-DB
+- **SALIC-API**: Realiza o fornecimento dos dados brutos do MinC
+
+### 16/09/2018 - Versão 1 com processamento como serviço + Integração com SALIC (Produto Final)
+![Versão 1 (Homologação)]()
+
+Serviços:
+- **API Gateway**: Expõe os resultados dos indicadores para serviços externos
+  - **API Gateway DB**: Armazena dados de homologação + cache dos indicadores
+- **RabbitMQ**: Gerencia a comunicação entre os serviços
+- **ML Indicator Provider**: Calcula os indicadores dos projetos
+  - **SALIC-ML-DB**: Armazena dados de pré processamento (médias, desvios padrão, variâncias, etc)
+- **Processing Unit**: Realiza o pré processamento dos dados e alimenta o SALIC-ML-DB
+- **SALIC-API**: Realiza o fornecimento dos dados brutos do MinC e recebe os resultados do SALIC-ML
