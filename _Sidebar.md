@@ -22,3 +22,6 @@
 - [Referências de Aprendizagem de Máquina](Referências-de-Aprendizagem-de-Máquina)
 - [Arquitetura ML](Desenvolvimento-Arquitetura-ML)
 - [Arquitetura SALIC-ML Produto](Arquitetura-SALIC-ML-Produto)
+
+**Material**
+- [Template de Change Log](Template-de-Change-Log)
