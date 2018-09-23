@@ -3,11 +3,13 @@
 
 Prezados,
 
-com base nas oportunidades de melhora, implementamos as seguintes modificações ao nosso serviço:
+com base nas oportunidades de melhoria e evolução do produto SALIC-ML, implementamos as seguintes alterações no nosso serviço:
 
 - Modificação 1
 - Modificação 2
 - Modificação 3
+
+Tais modificações já estão disponíveis para acesso e validação.
 
 Até o momento, temos mapeadas as seguintes modificações:
 
