@@ -21,3 +21,9 @@ Aproveito para lembrá-los da importância do feedback dos usuários para manter
 
 Atenciosamente,
 Victor Moura
+
+### Stakeholders
+
+### Frequências
+
+### 
