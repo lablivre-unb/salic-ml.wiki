@@ -10,8 +10,34 @@ A principal classe da aplicação é: Projetos. Na qual, como observado na image
 
 Atributos necessários:
 ```json
-pronac: "string => Pronac do projeto",
-        name: "string => Nome do projeto",
-        analist: "string => Nome do analista responsável por analisar o projeto",
-        indicators: ["Lista de objetos => Contém todos os indicadores da complexidade do projeto"]
+{
+   "pronac": "string -> Pronac do projeto",
+   "name": "string -> Nome do projeto",
+   "analist": "string -> Nome do analista responsável por analisar o projeto",
+   "indicators": ["Lista de objetos de indicadores -> Contém todos os indicadores da complexidade do projeto"]
+}
+```
+
+## Indicador
+
+Atributos necessários:
+```json
+{
+    "name": "string -> Nome da complexidade com espaços separados por '_' e sem acentos especias. Ex: complexidade_financeira",
+    "value": "string -> Valor do indicador ",
+    "metrics": ["Lista de objetos das métricas -> Contém todas as métricas do indicador"]
+}
+```
+
+
+## Métrica
+Nas métricas os atributos são variáveis. Porém há uma quantidade de 
+
+Atributos necessários:
+```json
+{
+    "name": "string -> Nome da complexidade com espaços separados por '_' e sem acentos especias. Ex: complexidade_financeira",
+    "value": "string -> Valor do indicador ",
+    "metrics": ["Lista de objetos das métricas -> Contém todas as métricas do indicador"]
+}
 ```
