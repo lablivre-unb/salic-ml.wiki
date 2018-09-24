@@ -1,5 +1,5 @@
-# Plano de Comunicação
-### Template de Email
+
+# Template de Email
 
 Prezados,
 
@@ -22,8 +22,8 @@ Aproveito para lembrá-los da importância do feedback dos usuários para manter
 Atenciosamente,
 Victor Moura
 
-### Stakeholders
+# Stakeholders
 
-### Frequências
+# Frequências
 
-### 
+
