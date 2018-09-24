@@ -1,5 +1,5 @@
 # Template de Change Log
-### Email
+### Template de Email
 
 Prezados,
 
