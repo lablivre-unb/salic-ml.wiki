@@ -1,4 +1,4 @@
-# Template de Change Log
+# Plano de Comunicação
 ### Template de Email
 
 Prezados,
