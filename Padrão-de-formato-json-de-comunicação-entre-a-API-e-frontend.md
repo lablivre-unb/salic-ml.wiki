@@ -1,1 +1,9 @@
-# Padrao
+# Introdução
+
+(colocar um paragrafo) Este documento tem como objetivo definir o formato padrão da comunicação entre a API integração e frontend do salic ml. Para a comunicação entre as aplicações está sendo utilizado a linguagem de descrição: Json. Neste documento, será especificado como deverá ser o formato json necessário para que determinadas informações contidas na API sejam renderizadas no frontend corretamente.
+
+(colocar um paragrafo) O frontend, compreende cinco principais classes: Projetos, Indicadores, Métricas e Usuários e Feedback. (Fazer um diagrama que representa a relação entre Projetos, indicadores e métricas)
+
+# Classes
+## Projetos
+A principal classe da aplicação é: Projetos. Na qual, como observado na imagem acima as classes de indicadores e métricas são dependentes da mesma. 
