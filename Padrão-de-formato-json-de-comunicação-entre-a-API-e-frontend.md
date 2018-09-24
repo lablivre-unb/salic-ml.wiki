@@ -31,13 +31,17 @@ Atributos necessários:
 
 
 ## Métrica
-Nas métricas os atributos são variáveis. Porém há uma quantidade de 
+Nas métricas os atributos são variáveis. Porém, há atributos que toda métrica deve ter são estes:   
 
 Atributos necessários:
 ```json
 {
-    "name": "string -> Nome da complexidade com espaços separados por '_' e sem acentos especias. Ex: complexidade_financeira",
-    "value": "string -> Valor do indicador ",
-    "metrics": ["Lista de objetos das métricas -> Contém todas as métricas do indicador"]
-}
+    "name": "string -> Nome da métrica com os espaços preenchidos por '_' e sem acentuações especiais",
+    "name_title": "string -> Nome da métrica com acentos e espaços",
+    "value": "string -> Valor da métrica formatada. Ex: R$ 10.00 || 55%",
+    "value_is_valid": "boolean -> Indica se valor da métrica é válido. Caso seja inválido a mesma estará indisponível no frontend!", 
+    "helper_text": "string -> Texto que explica o objetivo da métrica",
+    "outlier_check": "string => Metric-good || Metric-bad",
+    "type": "string => items-list || providers-list || bar || proponents-list",
+    "reason": "string => Texto justificando o dado explicando por que foi categorizado como outlier ou não. Caso não se aplique a métrica deve se retornar uma string vazia: ''. "}
 ```
