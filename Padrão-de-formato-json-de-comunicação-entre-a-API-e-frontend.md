@@ -6,4 +6,12 @@
 
 # Classes
 ## Projetos
-A principal classe da aplicação é: Projetos. Na qual, como observado na imagem acima as classes de indicadores e métricas são dependentes da mesma. 
+A principal classe da aplicação é: Projetos. Na qual, como observado na imagem acima as classes de indicadores e métricas são dependentes da mesma.
+
+Atributos necessários:
+```json
+pronac: "string => Pronac do projeto",
+        name: "string => Nome do projeto",
+        analist: "string => Nome do analista responsável por analisar o projeto",
+        indicators: ["Lista de objetos => Contém todos os indicadores da complexidade do projeto"]
+```
