@@ -19,6 +19,9 @@
 | 1410801 | 24 | 40% |
 | 1410754 | 24 | 81% |
 
-Dos **15** projetos com o maior número de diligencias, **4** foram considerados como tendo um baixo nível de complexidade.
+Dos **15** projetos com o maior número de diligencias, **4** foram considerados como tendo um baixo nível de complexidade pelo SALIC-ML. Ou seja, cerca de **25%** dos projetos com alta complexidade  foram avaliados de forma totalmente incorreta pelo sistema.
+Percebe-se, portanto, que apesar de demonstrar resultados interessantes, o sistema está em um estado inicial e precisa ser evoluido.
+
 
 ### Projetos denunciados pela mídia por corrupção.
+
