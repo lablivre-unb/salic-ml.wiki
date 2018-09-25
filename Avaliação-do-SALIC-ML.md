@@ -20,8 +20,20 @@
 | 1410754 | 24 | 81% |
 
 Dos **15** projetos com o maior número de diligencias, **4** foram considerados como tendo um baixo nível de complexidade pelo SALIC-ML. Ou seja, cerca de **25%** dos projetos com alta complexidade  foram avaliados de forma totalmente incorreta pelo sistema.
+
 Percebe-se, portanto, que apesar de demonstrar resultados interessantes, o sistema está em um estado inicial e precisa ser evoluido.
 
 
 ### Projetos denunciados pela mídia por corrupção.
 
+Projetos que tiveram problemas que, inclusive, viraram notícia:
+
+NOME DO PROJETO: Minha Cidade
+PRONAC: 152405
+NOTA DO SALIC-ML: **0%**
+
+NOME DO PROJETO: Caminhos Sinfônicos
+PRONAC: 153640
+NOTA DO SALIC-ML: **0%**
+
+Fonte: [https://oglobo.globo.com/brasil/mpf-denuncia-32-pessoas-por-fraudes-na-lei-rouanet-para-pagar-festas-1-22035178](https://oglobo.globo.com/brasil/mpf-denuncia-32-pessoas-por-fraudes-na-lei-rouanet-para-pagar-festas-1-22035178)
