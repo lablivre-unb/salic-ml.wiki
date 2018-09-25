@@ -28,12 +28,12 @@ Percebe-se, portanto, que apesar de demonstrar resultados interessantes, o siste
 
 Projetos que tiveram problemas que, inclusive, viraram notícia:
 
-NOME DO PROJETO: Minha Cidade
-PRONAC: 152405
-NOTA DO SALIC-ML: **0%**
+> NOME DO PROJETO: Minha Cidade
+> PRONAC: 152405
+> NOTA DO SALIC-ML: **0%**
 
-NOME DO PROJETO: Caminhos Sinfônicos
-PRONAC: 153640
-NOTA DO SALIC-ML: **0%**
+`NOME DO PROJETO: Caminhos Sinfônicos`
+`PRONAC: 153640`
+`NOTA DO SALIC-ML: **0%**`
 
 Fonte: [https://oglobo.globo.com/brasil/mpf-denuncia-32-pessoas-por-fraudes-na-lei-rouanet-para-pagar-festas-1-22035178](https://oglobo.globo.com/brasil/mpf-denuncia-32-pessoas-por-fraudes-na-lei-rouanet-para-pagar-festas-1-22035178)
