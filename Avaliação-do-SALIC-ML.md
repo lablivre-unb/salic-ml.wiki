@@ -14,5 +14,11 @@
 | 148668 | 27 | 60% |
 | **129913** | **27** | **0%**|
 | **138279** | **27** | **0%** |
+| 136927 | 25 | 60% |
+| 1410605 | 25 | 60% |
+| 1410801 | 24 | 40% |
+| 1410754 | 24 | 81% |
+
+Dos **15** projetos com o maior número de diligencias, **4** foram considerados como tendo um baixo nível de complexidade.
 
 ### Projetos denunciados pela mídia por corrupção.
