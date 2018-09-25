@@ -1,3 +1,5 @@
+Avaliação do sistema SALIC-ML.
+
 ### Projetos com maior número de diligencias.
 
 
@@ -28,11 +30,11 @@ Percebe-se, portanto, que apesar de demonstrar resultados interessantes, o siste
 
 Projetos que tiveram problemas que, inclusive, viraram notícia:
 
-    NOME DO PROJETO: Minha Cidade
+    * NOME DO PROJETO: Minha Cidade
     PRONAC: 152405
     NOTA DO SALIC-ML: **0%**
 
-    NOME DO PROJETO: Caminhos Sinfônicos
+    * NOME DO PROJETO: Caminhos Sinfônicos
     PRONAC: 153640
     NOTA DO SALIC-ML: **0%**
 
