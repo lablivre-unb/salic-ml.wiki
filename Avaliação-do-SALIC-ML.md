@@ -1,7 +1,6 @@
-Avaliação do sistema SALIC-ML.
+Avaliação do sistema SALIC-ML a fim de avaliar a sua acurácia na detecção de projetos problemáticos.
 
-### Projetos com maior número de diligencias.
-
+### Projetos com maior número de diligências avaliados pelo MINC até o momento.
 
 | PRONAC  | NUMERO DE DILIGENCIAS | AVALIAÇÃO SALIC ML |
 | ------- |:---------------------:| ------------------:|
