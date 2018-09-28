@@ -139,5 +139,3 @@ Desta forma um exemplo completo da métrica Projetos do mesmo proponente é:
     ]
 }
 ```
-
-
