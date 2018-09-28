@@ -23,26 +23,50 @@ Atributos necessários:
 Atributos necessários:
 ```json
 {
-    "name": "string -> Nome da complexidade com espaços separados por '_' e sem acentos especias. Ex: complexidade_financeira",
+    "indicator_id": "string -> Identificador da complexidade. Ex: 1234",
     "value": "string -> Valor do indicador ",
-    "metrics": ["Lista de objetos das métricas -> Contém todas as métricas do indicador"]
+    "metrics": {"Objeto de objetos das métricas -> Contém todas as métricas do referente indicador."}
 }
 ```
 
 
 ## Métrica
-Nas métricas os atributos são variáveis. Porém, há atributos que toda métrica deve ter são estes:   
+Nas métricas os atributos são variáveis. Porém, há um conjunto de atributos que todas as métrica compartilham. São estes:   
 
 Atributos necessários:
 ```json
 {
-    "name": "string -> Nome da métrica com os espaços preenchidos por '_' e sem acentuações especiais",
-    "name_title": "string -> Nome da métrica com acentos e espaços",
-    "value": "string -> Valor da métrica formatada. Ex: R$ 10.00 || 55%",
+    "metric_id": "String => Identificador da métrica é atributo necessário para fazer o rastreamento de que determinado feedback corresponde a qual métrica",
+    "value": "string -> Valor da métrica tanto double quanto int",
     "value_is_valid": "boolean -> Indica se valor da métrica é válido. Caso seja inválido a mesma estará indisponível no frontend.", 
-    "helper_text": "string -> Texto que explica o objetivo da métrica",
-    "outlier_check": "string => Metric-good || Metric-bad",
-    "type": "string => items-list || providers-list || bar || proponents-list",
-    "reason": "string => Texto justificando o dado explicando por que foi categorizado como outlier ou não. Caso não se aplique a métrica deve se retornar uma string vazia: ''. "
+    "is_outlier": "boolean -> Indica se valor da métrica representa um outlier ou não.",
+    "minimun_expected": "double || int => Valor mínimo considerado como não outlier.",
+    "maximun_expected": "double || int => Valor máximo considerado como não outlier.",
 }
 ```
+
+Para evitar repetição de informação, os atributos acima serão substituídos por:
+```json
+{
+    "template": "template"
+}
+```
+Desta forma, o atributo acima é equivalente ao conjunto de atributos que todas as métricas devem possuir. As métricas:
+
+* Itens Orçamentários
+* Comprovantes de Pagamento
+* Valor Comprovado
+* Valor Captado
+* Valor Aprovado
+
+Possuem somente as informações mostradas no template base. A seguir é especificado as métricas que possuem atributos a mais do que os apresentados no template base.
+
+### Itens orçamentários fora do comum
+```json
+{
+    "common_items_not_in_project": "Lista de objetos => Lista de itens comuns a projetos do determinado segmento mas que o projeto em questão não possui.",
+    "uncommon_items": "Lista de objetos => Contém os itens incomuns a projetos de determinado segmento que o projeto em questão possui.",
+}
+```
+
+
