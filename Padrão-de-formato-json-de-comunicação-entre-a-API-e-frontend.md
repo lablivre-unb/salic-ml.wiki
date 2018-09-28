@@ -64,9 +64,40 @@ Possuem somente as informações mostradas no template base. A seguir é especif
 ### Itens orçamentários fora do comum
 ```json
 {
-    "common_items_not_in_project": "Lista de objetos => Lista de itens comuns a projetos do determinado segmento mas que o projeto em questão não possui.",
-    "uncommon_items": "Lista de objetos => Contém os itens incomuns a projetos de determinado segmento que o projeto em questão possui.",
+    "common_items_not_in_project": "Lista de objetos => Contém itens comuns a projetos de determinado segmento mas que o projeto em questão não possui.",
+    "uncommon_items": "Lista de objetos => Contém os itens incomuns a projetos de determinado segmento que o projeto em questão possui."
 }
 ```
 
-
+Cada objeto de ambas as listas devem obedecer o seguinte formato json: 
+```json
+{
+    "name": "String => Nome do item",
+    "link": "String => Link do item direcionando para o item no Salic"
+}
+```
+Desta forma um exemplo completo da métrica Itens orçamentários fora do comum é: 
+```json
+{
+    "common_items_not_in_project": [
+         {
+             "name": "Nome do item",
+              "link": "Link do item"
+         },
+         {
+             "name": "Nome do item",
+              "link": "Link do item"
+         },
+    ],
+    "uncommon_items": [
+         {
+             "name": "Nome do item",
+              "link": "Link do item"
+         },
+         {
+             "name": "Nome do item",
+              "link": "Link do item"
+         },
+    ],
+}
+```
