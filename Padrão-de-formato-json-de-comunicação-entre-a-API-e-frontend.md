@@ -121,7 +121,7 @@ Os objetos da listas devem obedecer o seguinte formato json:
 }
 ```
 
-Desta forma um exemplo completo da métrica Itens orçamentários fora do comum é: 
+Desta forma um exemplo completo da métrica Projetos do mesmo proponente é: 
 ```json
 "projects_same_proponent": {
     "template": "template",
