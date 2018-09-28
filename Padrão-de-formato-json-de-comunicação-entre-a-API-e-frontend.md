@@ -35,7 +35,7 @@ Nas métricas os atributos são variáveis. Porém, há um conjunto de atributos
 
 Atributos necessários:
 ```json
-{
+"nome_correspondente_da_metrica_em_ingles": {
     "metric_id": "String => Identificador da métrica é atributo necessário para fazer o rastreamento de que determinado feedback corresponde a qual métrica",
     "value": "string -> Valor da métrica tanto double quanto int",
     "value_is_valid": "boolean -> Indica se valor da métrica é válido. Caso seja inválido a mesma estará indisponível no frontend.", 
@@ -53,17 +53,18 @@ Para evitar repetição de informação, os atributos acima serão substituídos
 ```
 Desta forma, o atributo acima é equivalente ao conjunto de atributos que todas as métricas devem possuir. As métricas:
 
-* Itens Orçamentários
-* Comprovantes de Pagamento
-* Valor Comprovado
-* Valor Captado
-* Valor Aprovado
+* **Itens Orçamentários** - _budget_items_
+* **Comprovantes de Pagamento** - _proof_payment_
+* **Valor Comprovado** - _proven_value_
+* **Valor Captado** - _captured_value_
+* **Valor Aprovado** - _approved_value_
 
-Possuem somente as informações mostradas no template base. A seguir é especificado as métricas que possuem atributos a mais do que os apresentados no template base.
+Possuem somente as informações mostradas no template base e cada métrica está acompanhada do nome do objeto que deve substituir a informação: _"nome_correspondente_da_metrica_em_ingles"_. A seguir é especificado as métricas que possuem atributos a mais do que os apresentados no template base.
 
 ### Itens orçamentários fora do comum
 ```json
-{
+"budget_items_unusual": {
+    "template": "template",
     "common_items_not_in_project": "Lista de objetos => Contém itens comuns a projetos de determinado segmento mas que o projeto em questão não possui.",
     "uncommon_items": "Lista de objetos => Contém os itens incomuns a projetos de determinado segmento que o projeto em questão possui."
 }
@@ -78,7 +79,8 @@ Cada objeto de ambas as listas devem obedecer o seguinte formato json:
 ```
 Desta forma um exemplo completo da métrica Itens orçamentários fora do comum é: 
 ```json
-{
+"budget_items_unusual": {
+    "template": "template",
     "common_items_not_in_project": [
          {
              "name": "Nome do item",
@@ -101,3 +103,41 @@ Desta forma um exemplo completo da métrica Itens orçamentários fora do comum 
     ],
 }
 ```
+
+### Projetos do mesmo proponente
+```json
+"projects_same_proponent": {
+    "template": "template",
+    "proponent_projects": "Lista de objetos => Contém os projetos do correspondente proponente."
+}
+```
+
+Os objetos da listas devem obedecer o seguinte formato json: 
+```json
+{
+    "pronac": "string => Pronac do projeto",
+    "name": "string => Nome do projeto",
+    "link": "string => Link do projeto direcionando para a página do projeto no Salic"
+}
+```
+
+Desta forma um exemplo completo da métrica Itens orçamentários fora do comum é: 
+```json
+"projects_same_proponent": {
+    "template": "template",
+    "proponent_projects": [
+         {
+             "pronac": "Pronac do projeto",
+             "name": "Nome do projeto",
+             "link": "Link do projeto"
+         },
+         {
+             "pronac": "Pronac do projeto",
+             "name": "Nome do projeto",
+             "link": "Link do projeto"
+         },
+    ]
+}
+```
+
+
