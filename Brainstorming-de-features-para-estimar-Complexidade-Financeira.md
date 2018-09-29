@@ -16,6 +16,10 @@ Tem-se a seguinte pergunta: quais features (atributos/características) são rel
 - [ ] Desvio de um item orçamentário do "custo real" de um item no mercado, consultado dados, por exemplo, do IBGE ou outras instituições.
 - [ ] Total do valor solicitado do projeto
 
+Adicionadas depois:
+- [ ] [#199](https://github.com/lappis-unb/salic-ml/issues/199) Razão entre o número de itens com comprovante e o número total de itens de um projeto
+- [ ] [#201](https://github.com/lappis-unb/salic-ml/issues/201) Razão entre o valor total comprovado e o valor total aprovado de um projeto
+
 **Legenda**
 
 Após brainstorming e discussão cada feature foi considerada relevante ou irrelevante em relação a pergunta levantada:
