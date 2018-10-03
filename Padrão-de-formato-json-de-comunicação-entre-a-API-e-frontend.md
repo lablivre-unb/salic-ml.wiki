@@ -4,7 +4,7 @@
 1. [Classes](#2---classes)
     1. [Projetos](#21---projetos)
     1. [Indicador](#22---indicador)
-    1. [Métricas](#23---métricas)
+    1. [Métrica](#23---métrica)
          1. [Itens orçamentários fora do comum](#231---itens-orçamentários-fora-do-comum)
          1. [Projetos do mesmo proponente](#232---projetos-do-mesmo-proponente)
          1. [Novos fornecedores](#233---novos-fornecedores)
