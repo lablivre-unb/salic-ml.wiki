@@ -114,7 +114,7 @@ Desta forma um exemplo completo da métrica Itens orçamentários fora do comum 
 
 Os objetos da listas devem obedecer o seguinte formato json: 
 ```json
-{
+"proponent_projects": {
     "pronac": "string => Pronac do projeto",
     "name": "string => Nome do projeto",
     "link": "string => Link do projeto direcionando para a página do projeto no Salic"
@@ -135,6 +135,52 @@ Desta forma um exemplo completo da métrica Projetos do mesmo proponente é:
              "pronac": "Pronac do projeto",
              "name": "Nome do projeto",
              "link": "Link do projeto"
+         },
+    ]
+}
+```
+
+### Novos fornecedores
+```json
+"new_providers": {
+    "template": "template",
+    "providers": "Lista de objetos => Contém uma lista dos novos fornecedores."
+}
+```
+
+Os objetos da lista de _providers_ deve obedecer o seguinte formato json:
+```json
+"providers": {
+    "name": "string => Nome do projeto",
+    "items": "Lista de objetos => Contém os items do novo proponente"
+}
+```
+
+Os objetos da lista de items deve obedecer o seguinte formato json:
+```json
+"items": {
+    "name": "String => Nome do item",
+    "link": "String => Link do item direcionando para o item no Salic"
+}
+```
+
+Desta forma um exemplo completo da métrica Projetos do mesmo proponente é:
+```json
+"new_providers": {
+    "template": "template",
+    "providers": [
+         {
+             "name": "string => Nome do projeto",
+             "items": [
+                 {
+                     "name": "Nome do item",
+                     "link": "Link do item direcionando para o item no Salic"
+                 },
+                 {
+                     "name": "Nome do item",
+                     "link": "Link do item direcionando para o item no Salic"
+                 },
+              ],
          },
     ]
 }
