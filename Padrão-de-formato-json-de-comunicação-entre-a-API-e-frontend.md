@@ -1,7 +1,7 @@
 ## Sumário
 
 1. [Introdução](#1---introdução)
-1. [Classes](#2---class)
+1. [Classes](#2---classes)
     1. [Projetos](#21---projetos)
     1. [Indicador](#22---indicador)
     1. [Métricas](#23---métricas)
