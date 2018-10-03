@@ -1,6 +1,6 @@
 # Introdução
 
-Este documento tem como objetivo definir o formato padrão da comunicação entre a API integração e frontend do salic ml. Para a comunicação entre as aplicações está sendo utilizado a linguagem de descrição: Json. Neste documento, será especificado como deverá ser o formato json necessário para que determinadas informações contidas na API sejam renderizadas no frontend corretamente.
+Este documento tem como objetivo definir o formato padrão da comunicação entre a API integração e frontend do Salic ML. Para a comunicação entre as aplicações está sendo utilizado a linguagem de descrição: Json. Neste documento, será especificado como deverá ser o formato do json necessário para que determinadas informações contidas na API sejam renderizadas,  corretamente, no frontend da aplicação.
 
 <p>O frontend, compreende cinco principais classes: Projetos, Indicadores, Métricas e Usuários e Feedback. (Fazer um diagrama que representa a relação entre Projetos, indicadores e métricas)</p>
 
@@ -29,9 +29,8 @@ Atributos necessários:
 }
 ```
 
-
 ## Métrica
-Nas métricas os atributos são variáveis. Porém, há um conjunto de atributos que todas as métrica compartilham. São estes:   
+Nas métricas os atributos de cada métrica são variáveis. Porém, há um conjunto de atributos que todas as métrica compartilham. São estes:   
 
 Atributos necessários:
 ```json
@@ -40,8 +39,8 @@ Atributos necessários:
     "value": "string -> Valor da métrica tanto double quanto int",
     "value_is_valid": "boolean -> Indica se valor da métrica é válido. Caso seja inválido a mesma estará indisponível no frontend.", 
     "is_outlier": "boolean -> Indica se valor da métrica representa um outlier ou não.",
-    "minimun_expected": "double || int => Valor mínimo considerado como não outlier.",
-    "maximun_expected": "double || int => Valor máximo considerado como não outlier.",
+    "minimum_expected": "double || int => Valor mínimo considerado como não outlier.",
+    "maximum_expected": "double || int => Valor máximo considerado como não outlier.",
 }
 ```
 
@@ -51,6 +50,7 @@ Para evitar repetição de informação, os atributos acima serão substituídos
     "template": "template"
 }
 ```
+
 Desta forma, o atributo acima é equivalente ao conjunto de atributos que todas as métricas devem possuir. As métricas:
 
 * **Itens Orçamentários** - _budget_items_
@@ -108,7 +108,7 @@ Desta forma um exemplo completo da métrica Itens orçamentários fora do comum 
 ```json
 "projects_same_proponent": {
     "template": "template",
-    "proponent_projects": "Lista de objetos => Contém os projetos do correspondente proponente."
+    "proponent_projects": "Lista de objetos => Contém uma lista dos projetos do correspondente proponente."
 }
 ```
 
