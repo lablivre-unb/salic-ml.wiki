@@ -1,3 +1,5 @@
+FAZER UM SUMARIO
+
 # Introdução
 
 Este documento tem como objetivo definir o formato padrão da comunicação entre a API integração e frontend do Salic ML. Para a comunicação entre as aplicações está sendo utilizado a linguagem de descrição: Json. Neste documento, será especificado como deverá ser o formato do json necessário para que determinadas informações contidas na API sejam renderizadas,  corretamente, no frontend da aplicação.
@@ -164,7 +166,7 @@ Os objetos da lista de items deve obedecer o seguinte formato json:
 }
 ```
 
-Desta forma um exemplo completo da métrica Projetos do mesmo proponente é:
+Desta forma um exemplo completo da métrica de novos fornecedores é:
 ```json
 "new_providers": {
     "template": "template",
@@ -181,6 +183,45 @@ Desta forma um exemplo completo da métrica Projetos do mesmo proponente é:
                      "link": "Link do item direcionando para o item no Salic"
                  },
               ],
+         },
+    ]
+}
+```
+
+### Preços acima da média
+```json
+"above_average_prices": {
+    "template": "template",
+    "items": "Lista de objetos => Contém uma lista dos items com preço acima da média."
+}
+```
+
+Os objetos da lista de _items_ deve obedecer o seguinte formato json:
+```json
+"items": {
+    "id": "string => Identificador do item",
+    "name": "string => Nome do item",
+    "has_receipt": "boolean => Informa se há comprovantes ou não",
+    "link": "Link do item direcionando para o item no Salic"
+}
+```
+
+Desta forma um exemplo completo da métrica preços acima da média é:
+```json
+"above_average_prices": {
+    "template": "template",
+    "items": [
+         {
+             "id": "Identificador do item",
+             "name": "Nome do item",
+             "has_receipt": "Informa se há comprovantes ou não",
+             "link": "Link do item direcionando para o item no Salic"
+         },
+         {
+             "id": "Identificador do item",
+             "name": "Nome do item",
+             "has_receipt": "Informa se há comprovantes ou não",
+             "link": "Link do item direcionando para o item no Salic"
          },
     ]
 }
