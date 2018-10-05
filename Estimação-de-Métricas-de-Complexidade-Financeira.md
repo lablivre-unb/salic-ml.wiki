@@ -1,27 +1,27 @@
 # Descrição do problema
 
-Alguns dos gargalos observados ao longo do ciclo de vida completo de um projeto cultural foram:
+Após reuniões com a equipe técnica da Sefic, alguns dos gargalos observados ao longo do ciclo de vida completo de um projeto cultural foram:
 
 - Análise de Objeto
 - Análise Financeira
 - Tempo de parecer/aprovação
 
-Dentre esses, o que aparenta ser o maior problema atualmente é a **prestação de contas no Minc**. Esse problema ocorre, principalmente, pelo fato de ser demorado para avaliar os comprovantes de cada um dos projetos e verificar se os projetos realmente cumpriram o que foi determinado pelas Instruções Normativas. 
+Dentre esses, o que aparenta ser o maior problema atualmente é a **prestação de contas no Minc**. Esse problema ocorre, principalmente, pelo fato de ser demorado para avaliar os comprovantes de cada um dos projetos e verificar se os projetos realmente cumpriram o que foi determinado pelas Instruções Normativas. Hoje, Há cerca de 17 mil projetos já executados pela lei de incentivo e que ainda não foram avaliados. 
 
-Uma possível solução para amenizar este problema seria o desenvolvimento de um sistema que sugere quais projetos aparentam ser mais problemáticos, e quais comprovantes tem uma maior chance de terem problemas.
+Uma possível solução para amenizar este problema seria o desenvolvimento de um sistema que recomenda quais projetos aparentam ser mais complexos para serem avaliados, além de recomendar itens da planilha que fogem dos padrões.
 
 
 # Hipótese
 
 ## Hipótese Global
 
-Considerando que não há dados suficientes que identifiquem projetos como problemáticos ou de boa qualidade, foi definido que a equipe tentaria identificar projetos anômalos. 
+Considerando que não há dados suficientes para que possamos identificar projetos como problemáticos ou de boa qualidade, foi definido que a equipe trabalharia com a hipótese de anomalia. 
 
-A hipótese levantada é de que projetos anômalos, ou seja, que são diferentes da maioria, tem uma grande chance de serem mais complexos, mais difíceis de serem avaliados.
+A hipótese levantada é de que projetos anômalos, ou seja, que são diferentes da maioria do mesmo segmento, tem uma grande chance de serem mais complexos, mais difíceis de serem avaliados.
 
 Mesmo que essa hipótese pudesse ser inválida, seria uma etapa relevante para desenvolvimento de melhores soluções.
 
-Para avaliar a hipótese global, definiu-se que a anormalidade de projetos poderia ser avaliada em vários âmbitos. Uma das possibilidades seria analisar a normalidade com relação a:
+Para avaliar a hipótese global, definiu-se que a anormalidade de projetos poderia ser avaliada em várias dimensões. Uma das possibilidades seria analisar a normalidade com relação a:
 
 1) Aspectos Financeiros do projeto.
 2) Proponentes responsáveis pelo projeto.
@@ -31,7 +31,7 @@ Para avaliar a hipótese global, definiu-se que a anormalidade de projetos poder
 
 ## Hipótese Específica
 
-Atacamos primeiramente os aspectos **financeiros**. As features/características levantadas para a avaliação até o momento foram:
+Atacamos primeiramente a dimensão **financeira**. As features/características levantadas para a avaliação até o momento foram:
 
 - Total do número de itens.
 - Total do valor captado do projeto.
@@ -45,19 +45,19 @@ Atacamos primeiramente os aspectos **financeiros**. As features/características
 
 Todas essas métricas foram escolhidas por meio de *brainstorms* tendo em mente que precisávamos de critérios objetivos que identificassem os projetos. 
 
-A partir disso, foi levantada a hipótese de que projetos anômalos com relação a essas features são projetos de difícil análise no âmbito financeiro, alta complexidade financeira.
+A partir disso, foi levantada a hipótese de que projetos anômalos com relação a essas features são projetos de difícil análise no âmbito financeiro, ou seja, alta complexidade financeira.
 
 Assumindo essa hipótese como verdadeira, a avaliação da complexidade pode ser realizada por meio de algoritmos de detecção de anomalias (outlier detection).
 
 
 # Solução
 
-A solução desenvolvida considera que deseja-se construir um sistema de informação, para auxiliar a avaliação e tomada de decisão dos analistas.
+A solução desenvolvida considera que deseja-se construir um sistema de informação/recomendação, para auxiliar a avaliação e tomada de decisão dos analistas.
 Dessa forma, essas métricas deveriam ser avaliadas não só em conjunto mas também de forma individual.
 
-Portanto, a solução definida gera uma nota para avaliar o quão um projeto é diferente dos demais levando em conta cada uma das métricas individualmente e todas as métricas em conjunto.
+Portanto, a solução definida gera uma score/nota para avaliar o quão um projeto é diferente dos demais levando em conta cada uma das métricas individualmente e todas as métricas em conjunto.
 
-A avaliação individual de cada métrica é util para mostrar ao avaliador no que ele deveria focar ao analisar um projeto específico, ou seja, guia-lo na análise. Já a avaliação geral do projeto é útil como um indicador do projeto como um todo.
+A avaliação individual de cada métrica é util para mostrar ao avaliador no que ele deveria focar ao analisar um projeto específico, ou seja, guia-lo na análise. Já a avaliação geral do projeto é útil como um indicador do projeto como um todo, e pode ser usado como critério para alocação dos avaliadores de projetos.
 
 Na primeira solução foram utilizadas ferramentas estatísticas para identificação de similaridade. Foi feita uma análise baseada em Gaussiana. 
 
@@ -74,7 +74,7 @@ Além disso, alguns projetos denunciados pela mídia por corrupção como ‘Min
 
 # Conclusão
 
-Percebe-se, portanto, que apesar de demonstrar alguns resultados interessantes, o sistema está em um estado inicial e precisa ser evoluído.
+Percebe-se, portanto, que apesar de demonstrar alguns resultados interessantes, o sistema está em um estado inicial, experimental e precisa ser evoluído.
 
 Apesar dos problemas encontrados, o produto desenvolvido e o conhecimento adquirido são muito úteis para o aprimoramento do sistema. Com mais tempo acredita-se que será possível obter melhoras significativas. 
 
