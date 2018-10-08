@@ -42,7 +42,7 @@ Atributos necessários:
 ```
 
 ## 2.3 - Métrica
-Nas métricas os atributos de cada métrica são variáveis. Porém, há um conjunto de atributos que todas as métrica compartilham. São estes:   
+Os atributos de cada métrica são variáveis. Porém, há um conjunto de atributos que todas as métrica compartilham. São estes:   
 
 Atributos necessários:
 ```json
