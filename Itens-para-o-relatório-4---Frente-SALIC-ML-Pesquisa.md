@@ -28,7 +28,14 @@ Implementou-se também o primeiro protótipo que calcula um índice de complexid
 
 ### Planejamento estratégico do Salic-ML
 
-No dia 28/09/2018 realizou-se o planejamento estratégico da frente Salic-ML junto à SEFIC, momento em que se estabeleceram metas para o quarto trimestre de 2018. Entre elas, está a primeira versão de produção do sistema.
+No dia 28/09/2018 realizou-se o planejamento estratégico da frente Salic-ML junto à SEFIC, momento em que se estabeleceram metas para o quarto trimestre de 2018. As principais metas são:
+
+- Entregar a primeira versão de produção do sistema, com as métricas de complexidade financeira;
+- Formalizar o plano de entrega contínua;
+- Monitorar as instâncias oficiais do Salic-ML;
+- Integrar o Salic-ML ao sistema Salic;
+- Construir as métricas de complexidade dos fornecedores e dos proponentes em projetos culturais;
+- Aprimorar o cálculo do índice de complexidade de projetos culturais.
 
 ### Documento de roadmap do Salic-ML e etapas de entregas
 
