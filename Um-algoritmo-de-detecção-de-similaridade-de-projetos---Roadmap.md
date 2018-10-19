@@ -14,4 +14,5 @@ O algoritmo deve ser construído **para cada segmento cultural**. Supõe-se não
 - O algoritmo pode ser usado finalmente, da seguinte forma: para o projeto i em questão, buscar na linha i da matriz os k projetos cujos valores de similaridade são menores (e que já foram analisados). Retornar estes projetos para o usuário.
 
 http://www.inf.ufsc.br/~r.mello/ine5454/Similaridade.pdf
+
 https://www.ime.usp.br/~dhgoya/forense_paper.pdf
