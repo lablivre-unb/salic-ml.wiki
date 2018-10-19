@@ -12,7 +12,7 @@ O algoritmo deve ser construído **para cada segmento cultural**. Supõe-se não
 7. Use as duas bases para calcular a **matriz de similaridade**, uma tabela onde as linhas representam projetos **aptos para análise** e as colunas representam os projetos **já analisados**. Desta forma, a posição (i,j) guarda o valor da métrica de similaridade entre o projeto i e o projeto j.
 8. Armazenar a matriz de similaridade entre projetos.
 9. O algoritmo pode ser usado finalmente, da seguinte forma: para o projeto i em questão, buscar na linha i da matriz os k projetos cujos valores de similaridade são menores (e que já foram analisados). Retornar estes projetos para o usuário.
-10. À cada vez que um projeto termina sua análise de resultados ou um projeto se torna apto a ser analisado, deve-se recalcular a matriz por meio da volta aos passos 5 a 7.
+10. Cada vez que um projeto termina sua análise de resultados ou um projeto se torna apto a ser analisado, deve-se recalcular a matriz por meio da volta aos passos 5 a 7.
 
 http://www.inf.ufsc.br/~r.mello/ine5454/Similaridade.pdf
 
