@@ -99,6 +99,7 @@ Para cada uma das métricas serão descritos os dados utilizados.
 
 ### Origem no Banco de Dados
 
+
 #### Total do número de itens
 ----------------------------
 Para obter o número total de itens de um projeto, basta consultar a tabela **SAC.dbo.tbPlanilhaAprovacao**. O projeto pode ser identificado pelo **IdPRONAC**.
@@ -106,7 +107,7 @@ Para obter o número total de itens de um projeto, basta consultar a tabela **SA
 O identificador de um item é **idPlanilhaItem**, e o nome do item correspondente pode ser obtido a partir da tabela **SAC.dbo.tbPlanilhaItens**.
 
 Para construir esta métrica basta identificar quantos itens cada projeto possui.
-
+----------------------------
 
 #### Total do valor captado do projeto
 ----------------------------
@@ -115,7 +116,7 @@ A tabela utilizada para a obtenção de dados que se referem a captação de rec
 O projeto pode ser identificado utilizando-se os campos **AnoProjeto** e **Sequencial**.
 
 Para construir esta métrica basta somar todos os valores captados.
-
+----------------------------
 
 #### Total do valor comprovado do projeto
 ----------------------------
@@ -128,7 +129,7 @@ Para cada item, pode-se obter o comprovante correspondente utilizando a chave pr
 Caso deseja-se obter o comprovante de pagamento, pode-se utilizar o **idComprovantePagamento** para realizar uma consulta na tabela **BDCORPORATIVO.scSAC.tbComprovantePagamento**.
 
 Para construir essa métrica basta somar os valores comprovados de cada item de um dado projeto.
-
+----------------------------
 
 #### Total do valor aprovado do projeto
 ----------------------------
@@ -137,7 +138,7 @@ Para obter o valor aprovado de um projeto, basta consultar a tabela **SAC.dbo.tb
 O identificador de um item é **idPlanilhaItem**, e o custo total de cada item pode ser definido por: **vlUnitario**, **qtItem**, **nrOcorrencia**, **qtDias**.
 
 Dessa forma, para calcular o valor aprovado do projeto basta calcular o que foi aprovado para cada um dos itens (considerando a quantidade).
-
+----------------------------
 
 #### Número de comprovantes do projeto
 ----------------------------
@@ -150,8 +151,7 @@ Para cada item, pode-se obter o comprovante correspondente utilizando a chave pr
 Caso deseja-se obter o comprovante de pagamento, pode-se utilizar o **idComprovantePagamento** para realizar uma consulta na tabela **BDCORPORATIVO.scSAC.tbComprovantePagamento**.
 
 Para construir essa métrica basta verificar o número de entradas na tabela **tbComprovantePagamentoxPlanilhaAprovacao** para um projeto, ou seja, para cada um dos itens pertencentes a um projeto.
-
-
+----------------------------
 
 #### Porcentagem de itens do projeto em relação a distribuição dos itens mais comuns para aquele segmento ou area
 ----------------------------
@@ -160,12 +160,12 @@ Para a obtenção dessa métrica são utilizadas duas tabelas. A tabela **SAC.db
 O identificador de um item é **idPlanilhaItem**, e o nome do item correspondente pode ser obtido a partir da tabela **SAC.dbo.tbPlanilhaItens**.
 
 Para construir esta métrica deve-se primeiramente avaliar os itens comuns em cada segmento e, posteriormente, compara os projetos de um dado segmento com os demais do mesmo segmento.
+----------------------------
 
 #### Número de projetos já enviados por aquele proponente ou outros “escritores” da proposta
 ----------------------------
 O campo **CgcCpf** da tabela **SAC.dbo.Projetos** pode ser utilizado para identificar todas o proponente de cada projeto. Dado o **CgcCpf** de um dado proponente, basta fazer uma consulta nesta tabela. Porém, é recomendado que sejam filtrados os projetos obtidos nessa consulta. Dessa forma que somente projetos com pelo menos um item aprovado ou algum item comprovado, por exemplo, sejam levados em consideração.
-
-
+----------------------------
 
 #### Porcentagem ou distribuição dos fornecedores do projeto em relação a fornecedores já conhecidos
 ----------------------------
@@ -180,9 +180,7 @@ Posteriormente, pode-se utilizar o **idComprovantePagamento** para realizar uma 
 Utilizando o **idFornecedor**, é possível consultar o CNPJ/CPF e algumas outras informações de um fornecedor pela tabela **Agentes.dbo.Agentes** usando o campo **idAgente** (idAgente=idFornecedor).
 
 O nome do fornecedor pode ser obtido por meio da tabela **Agentes.dbo.Nomes**. Basta procurar por um **idAgente** igual ao **idFornecedor**.
-
-
-
+----------------------------
 
 #### Porcentagem de itens acima da mediana histórica, média do desvio da mediana, ou o próprio vetor de diferença em relação a mediana
 ----------------------------
@@ -191,7 +189,7 @@ Para desenvolver essa métrica basta verificar o valor de cada item de cada proj
 Para obter o valor de cada item basta consultar a tabela **SAC.dbo.tbPlanilhaAprovacao**. O projeto pode ser identificado pelo **IdPRONAC**.
 
 O identificador de um item é **idPlanilhaItem**, e o valor unitário de cada item pode ser definido por **vlUnitario**.
-
+----------------------------
 
 
 ## Algoritmos utilizados
