@@ -86,3 +86,140 @@ Uma melhoria que será aplicada ao longo do tempo é o aumento da quantidade e d
 Outra evolução bastante relevante é utilizar algoritmos de detecção de anomalia mais adequados para o contexto em que estamos trabalhando.
 
 Apesar dessas evoluções serem úteis, a principal melhoria do sistema seria obtida ao aplicar algoritmos supervisionados de aprendizagem de máquina. Para isso acontecer seria necessário um ser humano avaliar os projetos previamente e dar uma nota e essa nota seria utilizada para treinar o sistema. Dessa forma, o sistema poderia estimar qual seria a nota dada por um analista a um determinado projeto.
+
+
+
+
+# Dados utilizados
+
+Todos os dados utilizados podem ser obtidos ao executar as queries SQL contidas na pasta “data/scripts” do repositório Salic-ML. 
+Para cada uma das métricas serão descritos os dados utilizados.
+
+## Origem no Banco de Dados
+
+### Total do número de itens
+Para obter o número total de itens de um projeto, basta consultar a tabela **SAC.dbo.tbPlanilhaAprovacao**. O projeto pode ser identificado pelo **IdPRONAC**.
+
+O identificador de um item é **idPlanilhaItem**, e o nome do item correspondente pode ser obtido a partir da tabela **SAC.dbo.tbPlanilhaItens**.
+
+Para construir esta métrica basta identificar quantos itens cada projeto possui.
+
+
+### Total do valor captado do projeto
+A tabela utilizada para a obtenção de dados que se referem a captação de recursos foi a **SAC.dbo.Captacao**. 
+
+O projeto pode ser identificado utilizando-se os campos **AnoProjeto** e **Sequencial**.
+
+Para construir esta métrica basta somar todos os valores captados.
+
+
+### Total do valor comprovado do projeto
+As tabelas necessárias para verificar o valor comprovado de um projeto são **BDCORPORATIVO.scSAC.tbComprovantePagamentoxPlanilhaAprovacao** e **SAC.dbo.tbPlanilhaAprovacao**. 
+
+Através da **tbPlanilhaAprovacao** é possível identificar os ítens de um projeto a partir do seu **idPlanilhaItem**(e o nome do item em **SAC.dbo.tbPlanilhaItens**). 
+
+Para cada item, pode-se obter o comprovante correspondente utilizando a chave primária de **tbPlanilhaAprovacao** (**idPlanilhaAprovacao**). Com o **idPlanilhaAprovacao** é possível fazer uma *query* na tabela **tbComprovantePagamentoxPlanilhaAprovacao** e obter o valor comprovado de cada item (coluna **vlComprovado**).
+
+Caso deseja-se obter o comprovante de pagamento, pode-se utilizar o **idComprovantePagamento** para realizar uma consulta na tabela **BDCORPORATIVO.scSAC.tbComprovantePagamento**.
+
+Para construir essa métrica basta somar os valores comprovados de cada item de um dado projeto.
+
+
+
+### Total do valor aprovado do projeto
+
+Para obter o valor aprovado de um projeto, basta consultar a tabela **SAC.dbo.tbPlanilhaAprovacao**. O projeto pode ser identificado pelo **IdPRONAC**.
+
+O identificador de um item é **idPlanilhaItem**, e o custo total de cada item pode ser definido por: **vlUnitario**, **qtItem**, **nrOcorrencia**, **qtDias**.
+
+Dessa forma, para calcular o valor aprovado do projeto basta calcular o que foi aprovado para cada um dos itens (considerando a quantidade).
+
+
+### Número de comprovantes do projeto
+
+As tabelas necessárias para verificar o número de comprovantes de um projeto são **BDCORPORATIVO.scSAC.tbComprovantePagamentoxPlanilhaAprovacao** e **SAC.dbo.tbPlanilhaAprovacao**. 
+
+Através da **tbPlanilhaAprovacao** é possível identificar os ítens de um projeto a partir do seu **idPlanilhaItem**(e o nome do item em **SAC.dbo.tbPlanilhaItens**). 
+
+Para cada item, pode-se obter o comprovante correspondente utilizando a chave primária de **tbPlanilhaAprovacao** (**idPlanilhaAprovacao**). Com o **idPlanilhaAprovacao** é possível fazer uma *query* na tabela **tbComprovantePagamentoxPlanilhaAprovacao** e obter informações referentes a comprovação de cada item.
+
+Caso deseja-se obter o comprovante de pagamento, pode-se utilizar o **idComprovantePagamento** para realizar uma consulta na tabela **BDCORPORATIVO.scSAC.tbComprovantePagamento**.
+
+Para construir essa métrica basta verificar o número de entradas na tabela **tbComprovantePagamentoxPlanilhaAprovacao** para um projeto, ou seja, para cada um dos itens pertencentes a um projeto.
+
+
+
+### Porcentagem de itens do projeto em relação a distribuição dos itens mais comuns para aquele segmento ou area
+
+Para a obtenção dessa métrica são utilizadas duas tabelas. A tabela **SAC.dbo.tbPlanilhaAprovacao** é utilizada para identificar os itens de um projeto e a tabela **SAC.dbo.Projetos** é utilizada para identificar qual é a área ou segmento de um dado projeto.
+
+O identificador de um item é **idPlanilhaItem**, e o nome do item correspondente pode ser obtido a partir da tabela **SAC.dbo.tbPlanilhaItens**.
+
+Para construir esta métrica deve-se primeiramente avaliar os itens comuns em cada segmento e, posteriormente, compara os projetos de um dado segmento com os demais do mesmo segmento.
+
+### Número de projetos já enviados por aquele proponente ou outros “escritores” da proposta
+
+O campo **CgcCpf** da tabela **SAC.dbo.Projetos** pode ser utilizado para identificar todas o proponente de cada projeto. Dado o **CgcCpf** de um dado proponente, basta fazer uma consulta nesta tabela. Porém, é recomendado que sejam filtrados os projetos obtidos nessa consulta. Dessa forma que somente projetos com pelo menos um item aprovado ou algum item comprovado, por exemplo, sejam levados em consideração.
+
+
+
+### Porcentagem ou distribuição dos fornecedores do projeto em relação a fornecedores já conhecidos
+
+As tabelas utilizadas para verificar os fornecedores de um projeto são **BDCORPORATIVO.scSAC.tbComprovantePagamentoxPlanilhaAprovacao**, **BDCORPORATIVO.scSAC.tbComprovantePagamento**, **Agentes.dbo.Agentes**, **Agentes.dbo.Nomes** e **SAC.dbo.tbPlanilhaAprovacao**
+
+Através da **tbPlanilhaAprovacao** é possível identificar os ítens de um projeto a partir do seu **idPlanilhaItem**(e o nome do item em **SAC.dbo.tbPlanilhaItens**). 
+
+Para cada item, pode-se obter o comprovante correspondente utilizando a chave primária de **tbPlanilhaAprovacao** (**idPlanilhaAprovacao**). Com o **idPlanilhaAprovacao** é possível fazer uma *query* na tabela **tbComprovantePagamentoxPlanilhaAprovacao** e obter informações referentes a comprovação de cada item.
+
+Posteriormente, pode-se utilizar o **idComprovantePagamento** para realizar uma consulta na tabela **BDCORPORATIVO.scSAC.tbComprovantePagamento** e obter o **idFornecedor**.
+
+Utilizando o **idFornecedor**, é possível consultar o CNPJ/CPF e algumas outras informações de um fornecedor pela tabela **Agentes.dbo.Agentes** usando o campo **idAgente** (idAgente=idFornecedor).
+
+O nome do fornecedor pode ser obtido por meio da tabela **Agentes.dbo.Nomes**. Basta procurar por um **idAgente** igual ao **idFornecedor**.
+
+
+
+
+### Porcentagem de itens acima da mediana histórica, média do desvio da mediana, ou o próprio vetor de diferença em relação a mediana
+
+Para desenvolver essa métrica basta verificar o valor de cada item de cada projeto. Após fazer isso, compara-se os valores dos itens de um projeto como os demais.
+
+Para obter o valor de cada item basta consultar a tabela **SAC.dbo.tbPlanilhaAprovacao**. O projeto pode ser identificado pelo **IdPRONAC**.
+
+O identificador de um item é **idPlanilhaItem**, e o valor unitário de cada item pode ser definido por **vlUnitario**.
+
+
+
+# Algoritmos utilizados
+
+
+
+## Gaussiana
+
+O uso da Gaussiana é interessante quando a distribuição dos dados é aproximadamente normal. Dessa forma, a detecção de outliers baseado nela foi feita da seguinte forma:
+
+Inicialmente, para uma dada métrica que pode ser representada por valores numéricos, verifica-se a média e o desvio padrão da distribuição. A partir dessas duas informações é possível montar a Gaussiana que mais se aproxima da distribuição a ser avaliada.
+
+Dada uma nova realização, verifica-se se ela se encontra próximo do centro ou da calda da Gaussiana. Quanto mais próximo da calda, mais provável que o dados sendo avaliado seja outlier. Dessa forma, define-se um *threshold* a partir do qual todos os pontos entre o (*threshold* x desvio padrão) e o final da calda da Gaussiana são considerados outliers.
+
+Na prática, basta definir o *threshold*. Se o novo dado for maior que a (média + (*threshold* x desvio padrão)) ou menor que (média - (*threshold* x desvio padrão)) ele é outlier.
+
+
+
+
+## Local Outlier Factor (LOF)
+
+O LOF é baseado no conceito de densidade local. Ele utiliza-se dos k vizinhos mais próximos para calcular a distancia entre um ponto e os demais e utilizar essa distância para estimar a densidade local.
+
+Ao comparar as densidades locais de um objeto aos seus vizinhos, é possível identificar regiões de maior e menor densidades. Os objetos que estão em regiões de menor densidade são os definidos como Outliers pelo algoritmo.
+
+
+
+# Link para notebooks que avaliam alguns métodos para a detecção de anomalia de cada métrica:
+
+Os notebooks utilizados para essas avaliações estão em:
+
+https://github.com/lappis-unb/salic-ml/tree/master/notebooks/report
+
+
+Os nomes seguem o padrão ‘analysis_of_xxxxx’.
