@@ -15,6 +15,8 @@ Tem-se a seguinte pergunta: quais features (atributos/características) são rel
 - [ ] Item com maior custo na planilha orçamentária
 - [ ] Desvio de um item orçamentário do "custo real" de um item no mercado, consultado dados, por exemplo, do IBGE ou outras instituições.
 - [ ] Total do valor solicitado do projeto
+- [ ] Relação entre comprovantes e códigos de pagamento
+- [ ] Relação entre comprovantes e itens orçamentários
 
 Adicionadas depois:
 - [ ] [#199](https://github.com/lappis-unb/salic-ml/issues/199) Razão entre o número de itens com comprovante e o número total de itens de um projeto
