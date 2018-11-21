@@ -17,7 +17,8 @@ Entendemos por Planilha Aprovada o conjunto de itens de um projeto que estão at
 |---	|---	|
 | SAC.dbo.vwPlanilhaAprovada.FonteRecurso | O quê quer dizer esta coluna para uma planilha aprovada? |
 | SAC.dbo.vwPlanilhaAprovada.Mecanismo| O quê quer dizer esta coluna para uma planilha aprovada? |
-| SAC.dbo.Projetos.DtProtocolo| Podemos utilizar esta coluna como a "Data do Projeto"? |
+| SAC.dbo.Projetos.DtProtocolo | Podemos utilizar esta coluna como a "Data do Projeto"? |
+| SAC.dbo.tbPlanilhaAprovacao.idMunicipioDespesa | Essa informação indica que é necessário que o proponente compre o item neste município? |
 
 ## Planilha Captação
 
@@ -33,3 +34,19 @@ Utilizamos esta planilha para obter informações de captações de cada projeto
 |---	|---	|
 | SAC.dbo.Captacao.TipoApoio | O quê quer dizer esta coluna? |
 | SAC.dbo.Captacao.MedidaProvisoria | O quê quer dizer esta coluna? |
+
+## Planilha Comprovação
+
+Utilizamos esta planilha para obter informações de comprovações por ítem orçamentário aprovado.
+
+**Atributos de interesse:** `Data do Projeto, idPlanilhaAprovacao, Valor comprovado por item, CNPJ do fornedor por comprovante de cada item, Nome do fornecedor do comprovante de cada item, UF do comprovante do item, Municio do comprovante do item, CNPJ do proponente`
+
+**SQL utilizado:** [link para o .sql](https://github.com/lappis-unb/salic-ml/blob/master/data/scripts/planilha_comprovacao.sql)
+
+**Dúvidas de colunas específicas:**
+
+| Informação | Dúvida |
+|---	|---	|
+| BDCorporativo.scSAC.tbComprovantePagamentoxPlanilhaAprovacao | Esta coluna fornece o valor comprovado por item orçamentário aprovado? |
+| SAC.dbo.Projetos.CgcCpf | Esta coluna parece assumir que todos os proponentes enviam um projeto por meio de um CNPJ, isso é verdade? |
+| SAC.dbo.Projetos.DtProtocolo| Utilizamos esta informação para filtrar apenas projetos a partir do ano de 2013. Esta é a maneira correta de fazer este filtro? |
