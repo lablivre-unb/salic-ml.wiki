@@ -18,3 +18,18 @@ Entendemos por Planilha Aprovada o conjunto de itens de um projeto que estão at
 | SAC.dbo.vwPlanilhaAprovada.FonteRecurso | O quê quer dizer esta coluna para uma planilha aprovada? |
 | SAC.dbo.vwPlanilhaAprovada.Mecanismo| O quê quer dizer esta coluna para uma planilha aprovada? |
 | SAC.dbo.Projetos.DtProtocolo| Podemos utilizar esta coluna como a "Data do Projeto"? |
+
+## Planilha Captação
+
+Utilizamos esta planilha para obter informações de captações de cada projeto.
+
+**Atributos de interesse:** `NumeroRecibo, CgcCpfMecena, TipoApoio, MedidaProvisoria, DtChegadaRecibo, DtRecibo, CaptacaoReal, CaptacaoUfir`
+
+**SQL utilizado:** [link para o .sql](https://github.com/lappis-unb/salic-ml/blob/master/data/scripts/planilha_captacao.sql)
+
+**Dúvidas de colunas específicas:**
+
+| Informação | Dúvida |
+|---	|---	|
+| SAC.dbo.Captacao.TipoApoio | O quê quer dizer esta coluna? |
+| SAC.dbo.Captacao.MedidaProvisoria | O quê quer dizer esta coluna? |
