@@ -65,3 +65,18 @@ Utilizamos esta planilha para obter informações de itens solicitados Vs. itens
 |---	|---	|
 | `(z.Quantidade * z.Ocorrencia * z.ValorUnitario) as VlTotalSolicitado` onde z = SAC.dbo.tbPlanilhaProposta | Esta conta calcula o valor total solicitado do item? |
 | `ROUND((k.QtItem * k.nrOcorrencia * k.VlUnitario), 2) as VlTotalAprovado, ` onde k = SAC.dbo.tbPlanilhaAprovacao | Esta conta calcula o valor total aprovado do item? |
+
+## Planilha Aprovada versus Planilha Comprovada
+
+Utilizamos esta planilha para comparar o valor aprovado de cada item versus o valor comprovado de item.
+
+**Atributos de interesse:** `Valor aprovado para cada idPlanilhaAprovação, Valor comprovado para cada idPlanilhaAprovação,`
+
+**SQL utilizado:** [link para o .sql](https://github.com/lappis-unb/salic-ml/blob/master/data/scripts/planilha_orcamentaria.sql)
+
+**Dúvidas de colunas específicas:**
+
+| Informação | Dúvida |
+|---	|---	|
+| BDCorporativo.scSAC.tbComprovantePagamentoxPlanilhaAprovacao.vlComprovado  | Esta coluna guarda o valor total comprovado por idPlanilhaAprovação do item ? |
+| `ROUND((a.QtItem * a.nrOcorrencia * a.VlUnitario), 2)` | Esta coluna guarda o valor total aprovado por idPlanilhaAprovação do item ? |
