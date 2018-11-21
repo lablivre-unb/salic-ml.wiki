@@ -57,7 +57,7 @@ Utilizamos esta planilha para obter informações de comprovações por ítem or
 | SAC.dbo.Projetos.CgcCpf | Esta coluna parece assumir que todos os proponentes enviam um projeto por meio de um CNPJ, isso é verdade? |
 | SAC.dbo.Projetos.DtProtocolo| Utilizamos esta informação para filtrar apenas projetos a partir do ano de 2013. Esta é a maneira correta de fazer este filtro? |
 
-## Planilha Orçementária
+## Planilha Orçamentária
 
 Utilizamos esta planilha para obter informações de itens solicitados Vs. itens comprovados
 
