@@ -9,6 +9,8 @@ Entendemos por Planilha Aprovada o conjunto de itens de um projeto que estão at
 **Atributos de interesse:** `PRONAC, idPronac, Produto de cada item, Etapa, Nome de cada item, VlSolicitado de cada item, VlSugerido de cada item, Aprovado de cada item, Mecanismo, NomeProjeto,
 	   projetos.DtProtocolo, DtInicioExecucao, DtFimExecucao, SolicitadoReal`
 
+**Métricas relacionadas**: Itens orçamentários, Itens orçamentários inesperados, Preços acima da média, Valor aprovado
+
 **SQL utilizado:** [link para o .sql](https://github.com/lappis-unb/salic-ml/blob/master/data/scripts/planilha_aprovacao.sql)
 
 **Dúvidas de colunas específicas:**
@@ -26,6 +28,8 @@ Utilizamos esta planilha para obter informações de captações de cada projeto
 
 **Atributos de interesse:** `NumeroRecibo, CgcCpfMecena, TipoApoio, MedidaProvisoria, DtChegadaRecibo, DtRecibo, CaptacaoReal, CaptacaoUfir`
 
+**Métricas relacionadas**: Valor captado
+
 **SQL utilizado:** [link para o .sql](https://github.com/lappis-unb/salic-ml/blob/master/data/scripts/planilha_captacao.sql)
 
 **Dúvidas de colunas específicas:**
@@ -40,6 +44,8 @@ Utilizamos esta planilha para obter informações de captações de cada projeto
 Utilizamos esta planilha para obter informações de comprovações por ítem orçamentário aprovado.
 
 **Atributos de interesse:** `Data do Projeto, idPlanilhaAprovacao, Valor comprovado por item, CNPJ do fornedor por comprovante de cada item, Nome do fornecedor do comprovante de cada item, UF do comprovante do item, Municio do comprovante do item, CNPJ do proponente`
+
+**Métricas relacionadas:** Comprovantes de pagamento, Valor comprovado, Novos fornecedores, Comprovantes por código de operação, Comprovantes com preço acima de 50% do valor aprovado
 
 **SQL utilizado:** [link para o .sql](https://github.com/lappis-unb/salic-ml/blob/master/data/scripts/planilha_comprovacao.sql)
 
@@ -57,6 +63,8 @@ Utilizamos esta planilha para obter informações de itens solicitados Vs. itens
 
 **Atributos de interesse:** `Valor solicitado por item, Valor aprovado por item`
 
+**Métricas relacionadas**: Itens orçamentários, Itens orçamentários inesperados, Preços acima da média, Valor aprovado
+
 **SQL utilizado:** [link para o .sql](https://github.com/lappis-unb/salic-ml/blob/master/data/scripts/planilha_orcamentaria.sql)
 
 **Dúvidas de colunas específicas:**
@@ -71,6 +79,8 @@ Utilizamos esta planilha para obter informações de itens solicitados Vs. itens
 Utilizamos esta planilha para comparar o valor aprovado de cada item versus o valor comprovado de item.
 
 **Atributos de interesse:** `Valor aprovado para cada idPlanilhaAprovação, Valor comprovado para cada idPlanilhaAprovação,`
+
+**Métricas relacionadas**: Comprovantes com preço acima de 50% do valor aprovado
 
 **SQL utilizado:** [link para o .sql](https://github.com/lappis-unb/salic-ml/blob/master/data/scripts/planilha_aprovacao_comprovacao.sql)
 
