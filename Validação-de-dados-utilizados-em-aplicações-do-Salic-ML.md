@@ -50,3 +50,18 @@ Utilizamos esta planilha para obter informações de comprovações por ítem or
 | BDCorporativo.scSAC.tbComprovantePagamentoxPlanilhaAprovacao | Esta coluna fornece o valor comprovado por item orçamentário aprovado? |
 | SAC.dbo.Projetos.CgcCpf | Esta coluna parece assumir que todos os proponentes enviam um projeto por meio de um CNPJ, isso é verdade? |
 | SAC.dbo.Projetos.DtProtocolo| Utilizamos esta informação para filtrar apenas projetos a partir do ano de 2013. Esta é a maneira correta de fazer este filtro? |
+
+## Planilha Orçementária
+
+Utilizamos esta planilha para obter informações de itens solicitados Vs. itens comprovados
+
+**Atributos de interesse:** `Valor solicitado por item, Valor aprovado por item`
+
+**SQL utilizado:** [link para o .sql](https://github.com/lappis-unb/salic-ml/blob/master/data/scripts/planilha_orcamentaria.sql)
+
+**Dúvidas de colunas específicas:**
+
+| Informação | Dúvida |
+|---	|---	|
+| `(z.Quantidade * z.Ocorrencia * z.ValorUnitario) as VlTotalSolicitado` onde z = SAC.dbo.tbPlanilhaProposta | Esta conta calcula o valor total solicitado do item? |
+| `ROUND((k.QtItem * k.nrOcorrencia * k.VlUnitario), 2) as VlTotalAprovado, ` onde k = SAC.dbo.tbPlanilhaAprovacao | Esta conta calcula o valor total aprovado do item? |
