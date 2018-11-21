@@ -72,7 +72,7 @@ Utilizamos esta planilha para comparar o valor aprovado de cada item versus o va
 
 **Atributos de interesse:** `Valor aprovado para cada idPlanilhaAprovação, Valor comprovado para cada idPlanilhaAprovação,`
 
-**SQL utilizado:** [link para o .sql](https://github.com/lappis-unb/salic-ml/blob/master/data/scripts/planilha_orcamentaria.sql)
+**SQL utilizado:** [link para o .sql](https://github.com/lappis-unb/salic-ml/blob/master/data/scripts/planilha_aprovacao_comprovacao.sql)
 
 **Dúvidas de colunas específicas:**
 
@@ -80,3 +80,5 @@ Utilizamos esta planilha para comparar o valor aprovado de cada item versus o va
 |---	|---	|
 | BDCorporativo.scSAC.tbComprovantePagamentoxPlanilhaAprovacao.vlComprovado  | Esta coluna guarda o valor total comprovado por idPlanilhaAprovação do item ? |
 | `ROUND((a.QtItem * a.nrOcorrencia * a.VlUnitario), 2)` | Esta coluna guarda o valor total aprovado por idPlanilhaAprovação do item ? |
+
+<h3><u>Segundo o `sql` utilizado para esta planilha, existem apenas 139 itens cujo valor comprovado foi maior em 50% do que o valor comprovado (por idPlanilhaAprovação). Este resultado faz sentido?</h3></u>
