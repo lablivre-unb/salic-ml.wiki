@@ -9,7 +9,7 @@ Entendemos por Planilha Aprovada o conjunto de itens de um projeto que estão at
 **Atributos de interesse:** `PRONAC, idPronac, Produto de cada item, Etapa, Nome de cada item, VlSolicitado de cada item, VlSugerido de cada item, Aprovado de cada item, Mecanismo, NomeProjeto,
 	   projetos.DtProtocolo, DtInicioExecucao, DtFimExecucao, SolicitadoReal`
 
-**SQL utilizado:** ![link para o .sql](https://github.com/lappis-unb/salic-ml/blob/master/data/scripts/planilha_aprovacao.sql)
+**SQL utilizado:** [link para o .sql](https://github.com/lappis-unb/salic-ml/blob/master/data/scripts/planilha_aprovacao.sql)
 
 **Dúvidas de colunas específicas:**
 
