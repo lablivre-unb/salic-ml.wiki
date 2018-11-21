@@ -14,3 +14,4 @@ De acordo com o cronograma do Termo de Execução Descentralizada (TED), o proje
 
 # Anexos
 
+https://github.com/lappis-unb/salic-ml/wiki/Um-algoritmo-de-detec%C3%A7%C3%A3o-de-similaridade-de-projetos---Roadmap
