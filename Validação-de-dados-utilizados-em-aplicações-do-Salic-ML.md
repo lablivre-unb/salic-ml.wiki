@@ -82,3 +82,25 @@ Utilizamos esta planilha para comparar o valor aprovado de cada item versus o va
 | `ROUND((a.QtItem * a.nrOcorrencia * a.VlUnitario), 2)` | Esta coluna guarda o valor total aprovado por idPlanilhaAprovação do item ? |
 
 <h3><u>Segundo o `sql` utilizado para esta planilha, existem apenas 139 itens cujo valor comprovado foi maior em 50% do que o valor comprovado (por idPlanilhaAprovação). Este resultado faz sentido?</h3></u>
+
+### Planilha de Código de Operação por Comprovante
+
+O objetivo aqui é saber onde conseguir os seguintes dados:
+
+Para item orçamentário:
+- Saber qual comprovante está associado a este item
+- Para cada comprovante: qual o código de operação utilizado?
+- Para cada comprovante: qual o identificador (id) da operação utilizada. Exemplo: não é suficiente saber que um comprovante foi oriundo de um cheque, queremos saber também qual dos (identificador único) cheques foi utilizado.
+
+### Similaridade dos projetos
+
+O objetivo aqui é: a partir de um projeto cultural, achar os projetos mais parecidos com ele.
+
+Por "parecido" entendemos quão dois projetos se parecem em termos de sua estrutura e os produtos culturais que o projeto produz. Não estamos interessados em preços, comprovantes, financeiros, e sim em:
+
+- Itens orçamentários do projeto
+- Produtos do projeto
+- Segmento do projeto
+- Área do projeto
+
+Considerando estes quatro atributos (features), nós buscamos encontrar os projetos com o maior número de intersecões  nestes atributos. Damos também pesos diferentes aos atributos: assumimos por exemplo que é mais importante dois projetos terem um produto em comum do que um item em específico em comum. Estes pesos são subjetivos e calibráveis. 
