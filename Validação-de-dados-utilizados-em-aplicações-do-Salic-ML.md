@@ -59,7 +59,7 @@ Utilizamos esta planilha para obter informações de comprovações por ítem or
 
 ## Planilha Orçamentária
 
-Utilizamos esta planilha para obter informações de itens solicitados Vs. itens comprovados
+Utilizamos esta planilha para obter informações de itens aprovados.
 
 **Atributos de interesse:** `Valor solicitado por item, Valor aprovado por item`
 
