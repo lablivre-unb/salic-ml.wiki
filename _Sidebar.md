@@ -11,6 +11,7 @@
 - [**2018.07.17: Iniciação Fase 2**](2018.07.17-Revisão-e-Planejamento)
 - [2018.07.18: Brainstorming de features](Brainstorming-de-features-para-estimar-Complexidade-Financeira)
 - [2018.07.18: Planejamento Arquitetura](Planning-Arquitetura-18.07.18)
+- [2018.11.22: Validação das métricas de complexidade financeira](Reuni%C3%A3o-2018.11.22)
 
 **Estudos**
 - [Processo Salic](Processo-Salic)
