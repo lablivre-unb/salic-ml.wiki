@@ -28,8 +28,6 @@ O plano de distribuição talvez seja a dimensão mais importante. Um projeto pr
 
 A Janete vai enviar um "manual de análise de objeto" para nos auxiliar no processo de identificar similaridades na forma de analisar os objetos de projetos diferentes. É importante ressaltar que mesmo dois projetos aparentemente parecidos tem um processo de análise muito diferente. Exemplos: show musical instrumental e show musical com cantores são coisas **radicalmente** diferentes sob a ótica da SEFIC. Outro exemplo, um projeto que foi clonado de um projeto realizado no ano anterior, como um festival musical, tende a ser diferente porque as bandas, a estrutura ou o local podem mudar de um ano para o outro. Proponentes tendem a tentar fazer eventos maiores de um ano para o outro.
 
-**Precisamos discutir sistemas.cultura.gov.br/salic_passivo em equipe.**
-
 ## Projetos baseline de similaridade
 
 A Janete vai nos enviar uma lista. Também podemos olhar projetos da produtora Ventura. Segundo o pessoal da SEFIC, essa empresa é extramente criteriosa, faz projetos grandes e bem estruturados.
@@ -41,16 +39,37 @@ Precisamos avaliar a concentração de pagamentos ao mesmo fornecedor (porcentag
 Também devemos ampliar o cruzamento das informações de fornecedores para verificar se eles atuam em outras etapas do processo de incentivo para o mesmo projeto. Por exemplo: incentivador, membro da CNIC, beneficiário de produto cultural (recebe ingressos gratuitos). A ocorrência disso é um problema gravíssimo. Contudo existem exceções: a CEB pode incentivar um projeto e mesmo assim ser fornecedora, já que só ela provê energia elétrica no DF. Ou, uma companhia aérea pode incentivar o projeto e o proponente pode comprar passagens aéreas com a empresa se provar que eram as opções mais baratas.
 
 ## Ponderação Índice Complexidade
-**Tabela revisada** (métrica -> peso):
+
+**Lista de métricas revisada** (métrica -> peso):
 - Itens orçamentários -> 1
-- *Modificado:* Valor a comprovar (diferença entre valor captado e valor comprovado) -> 1
+- **Modificado:** Valor a comprovar (diferença entre valor captado e valor comprovado) -> 5
 - Projetos do mesmo proponente -> 2
 - Novos fornecedores	1
-- *Modificado:* Comprovantes por TED -> 5
-- *Modificado:* Comprovantes por saque -> 5
-- *Modificado:* Comprovantes por cheque -> 1
-- Comprovantes com preço acima de 50% do valor aprovado	4 -> 2
+- **Modificado:** Comprovantes por TED -> 5
+- **Modificado:** Comprovantes por saque -> 5
+- **Modificado:** Comprovantes por cheque -> 1
+- Comprovantes com extrapolação (preço) acima de 50% do valor aprovado -> 2
+- **Novo:** Etapas de custo vinculado com extrapolação (preço) acima do permitido -> 4
+
+**Métricas irrelevantes para a análise financeira**:
+- Itens orçamentários inesperados (fundamental para a admissibilidade)
+- Comprovantes de pagamento
+- Preços acima da média (importante para a admissibilidade)
+- Valor aprovado (útil para a admissibilidade?????)
+
+Em **Valor a comprovar** é preciso mostrar os itens orçamentários que não foram comprovados. 
+
+Em **Projetos por proponente** precisamos fazer alguns ajustes na tabela:
+- Combinar as colunas *Etapa* e *Situação* em uma nova coluna *Situação* que mostre apenas o código da situação (E24, K00) e que indique o rótulo da etapa mais o rótulo da situação no tooltip da célula.
+- Combinar as colunas de data em uma única coluna *Período de execução* que mostre apenas das datas de início e fim, sem horários.
+
+Em **Comprovantes com extrapolação acima de 50% do valor aprovado** a porcentagem em si é irrelevante desde de que haja extrapolação, ou seja, extrapolar em 51% ou em 7000% não afeta a complexidade. Nessa métrica não devem ser considerados comprovantes de etapas de custos vinculados (ver abaixo). 
+
+Em **Etapas de custo vinculado com extrapolação (preço) acima do permitido** devemos indicar se cada uma das etapas de custo vinculado: custos de administração, custos de divulgação e remuneração para captação de recursos ultrapassou a porcentagem permitida, respectivamente: 15%, 30% e 15%. Aqui devemos avaliar apenas o valor total da etapa ao invés de olhar comprovante por comprovante. Por exemplo, vamos ignorar um comprovante de impressão de cartaz (custo de divulgação) que ultrapasse 50% do valor aprovado. O que importa é que o total de custos de divulgação não ultrapasse 30% do valor aprovado para o projeto. **(Dúvida: valor aprovado ou valor captado?)**
+
+A métrica de **comprovantes por operação** foi quebrada em 3 para facilitar a compreensão e porque tem pesos diferentes. Vários comprovantes para um mesmo cheque não aumenta a complexidade de análise por conta das automações do SALIC. Saques e TED são proporcionalmente bem mais difíceis de analisar. O número de comprovantes em uma mesma operação é irrelevante para a complexidade, já a quantidade de de operações com 2+ comprovantes aumenta a complexidade.
 
 
+**Precisamos discutir sistemas.cultura.gov.br/salic_passivo em equipe.**
 
 
