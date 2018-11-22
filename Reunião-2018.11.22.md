@@ -6,7 +6,7 @@ A reunião do dia 22 de novembro de 2018, se passou no Ministério da Cultura, n
 - Levantar outras dimensões de complexidade de fornecedor
 - Validar a ponderação do Índice de complexidade financeira
 - Links para itens orçamentários, comprovantes, ??????
-- BD - Cód. do tipo de operação bancária e CPFs dos sócios dos fornecedores
+- Onde encontrar no BD: Cód. do tipo de operação bancária e CPFs dos sócios dos fornecedores
 - Validar SQLs
 
 ## Similaridade entre projetos
@@ -72,4 +72,15 @@ A métrica de **comprovantes por operação** foi quebrada em 3 para facilitar a
 
 **Precisamos discutir sistemas.cultura.gov.br/salic_passivo em equipe.**
 
+## Links do SALIC
+
+**Link dos itens orçamentários:** não existe link direto para um item específico, apenas para a planilha orçamentária. Se a planilha sofreu readequações, use `salic.gov.br/projeto/#/{PRONAC}/planilha-readequada`, caso contrário `salic.gov.br/projeto/#/{PRONAC}/planilha-homologada`.
+
+**Links dos comprovantes de pagamento:** não existe link para um detalhamento com todas as informações do comprovante de pagamento, apenas para o PDF do comprovante: `salic.gov.br/upload/abrir?id={ID_OBJETO}` (onde ID_OBJETO é uma consulta à parte) e um link para todas as relações de pagamento do projeto: `salic.gov.br/projeto/#/{PRONAC}/relacao-de-pagamento`.
+
+## Onde encontrar no BD:
+Não tivemos tempo de discutir isso.
+
+## Validar SQLs
+Não tivemos tempo de discutir isso mas o Rômulo vai revisar a documentação produzida pelo Marlon e nos enviará feedback por e-mail. Devemos fazer um ponto de controle na semana que vem para confirmar a captura desse feedback.
 
