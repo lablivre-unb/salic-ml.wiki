@@ -5,3 +5,7 @@
 * Curso de ML do Coursera - Andrew Ng:
 
 https://www.coursera.org/learn/machine-learning
+
+* Scikit-learn:
+
+https://scikit-learn.org/stable/
