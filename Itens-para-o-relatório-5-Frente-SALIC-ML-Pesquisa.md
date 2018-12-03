@@ -7,11 +7,18 @@ Abaixo são apresentadas as ações planejadas e realizadas por todas as três f
 De acordo com o cronograma do Termo de Execução Descentralizada (TED), o projeto deve entregar o plano de entrega contínua e o relatório de monitoramento/melhoria das métricas dos projetos culturais. O projeto portanto...
 
 # Ações Realizadas
-* Reunião para homologação da Ferramenta de Análise da Complexidade Financeira de um Projeto
-* Entrega da 1a versão de produção da Ferramenta de Análise da Complexidade Financeira de um Projeto
-* Estudo e desenvolvimento de Ferramenta de Análise de Similaridade entre Projetos 
+
+## Entrega da 1a versão de produção da Ferramenta de Análise da Complexidade Financeira de um Projeto
+
+## Reunião para homologação da Ferramenta de Análise da Complexidade Financeira de um Projeto
+
+## Estudo e desenvolvimento de Ferramenta de Análise de Similaridade entre Projetos 
+
+Iniciou-se o desenvolvimento de uma ferramenta que busca, dado um projeto cultural apto a ser analisado financeiramente, retornar um conjunto de projetos (já analisados) que sejam similares a este. O propósito é fornecer de forma fácil ao técnico as experiências passadas de análise em projetos parecidos. Para isto, desenhou-se um roadmap de construção da ferramenta, a qual inicia na definição do "estereótipo" de um projeto: um vetor contendo dados característicos como segmento, produto cultural principal, resumo do projeto, título, itens culturais, etc. Construído o vetor de características / estereótipo de um projeto, pode-se buscar os projetos mais similares entre si. Finalizou-se com a construção de protótipos, em notebook Python, que testam diferentes vetores de features dos projetos e calculam a similaridade entre eles, usando medidas de similaridade coerentes com os dados levantados. Estes protótipos darão base à ferramenta definitiva na API.
 
 
 # Anexos
 
 https://github.com/lappis-unb/salic-ml/wiki/Um-algoritmo-de-detec%C3%A7%C3%A3o-de-similaridade-de-projetos---Roadmap
+https://github.com/lappis-unb/salic-ml/blob/master/notebooks/doing/projects_similarity_feature_engineering.ipynb
+https://github.com/lappis-unb/salic-ml/blob/master/notebooks/report/textual_features.ipynb
