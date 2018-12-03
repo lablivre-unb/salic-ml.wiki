@@ -1,6 +1,6 @@
 O algoritmo deve ser construído **para cada segmento cultural**. Supõe-se não fazer sentido identificar dois projetos de segmentos diferentes como similares.
 
-1. Features de complexidade financeira já criadas serão usadas
+1. Features de complexidade financeira podem ser usadas **se ferramenta vier a ser usada pela equipe de análise financeira (SEFIC)**
 2. Criar novas features que descrevam **o máximo possível** de características de cada projeto cultural
    - Features de texto contemplando a descrição do projeto, contemplando os nomes dos itens pedidos na planilha orçamentária, etc... Bag-of-words, TF-IDF, word embedding, são opções para construir estas features
    - Features categóricas: produto cultural do projeto, localização do projeto, identificação do proponente, etc
