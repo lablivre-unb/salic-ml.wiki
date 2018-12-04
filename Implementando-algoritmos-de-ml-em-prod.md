@@ -10,7 +10,7 @@ Assim como grande parte das equipes envolvidas na área, Jupyter Notebooks foram
 
 # Arquitetura
 
-Em um determinado momento, decidiu-se que era a hora de transformarmos todos os resultados obtidos até então em um produto consumível pelos técnicos. Por conta do tempo e do escopo definido, a arquitetura inicial envolvia apenas uma aplicação, com fundação no *framework web Python Django*. A chamamos de [**salic-ml-web**](https://github.com/lappis-unb/salic-ml-web). Os algoritmos *core* e todo o trabalho de análise de dados era feito em um pacote *Python* que chamamos de [**salic-ml**](https://pypi.org/project/salic-ml/0.0.6/). Dada a divisão inicial da equipe em duas frentes, "Equipe ml" e "Equipe ml produto", os trabalhos tinham o seguinte fluxo:
+Em um determinado momento, decidiu-se que era a hora de transformarmos todos os resultados obtidos até então em um produto consumível pelos técnicos. Por conta do tempo e do escopo definido, a arquitetura inicial envolvia apenas uma aplicação, com fundação no *framework web Python Django*. A chamamos de [**salic-ml-web**](https://github.com/lappis-unb/salic-ml-web). Os algoritmos *core* e todo o trabalho de análise de dados era feito em um pacote *Python* que chamamos de [**salic-ml**](https://github.com/lappis-unb/salic-ml). Dada a divisão inicial da equipe em duas frentes, "Equipe ml" e "Equipe ml produto", os trabalhos tinham o seguinte fluxo:
 
 1. "Equipe ml" implementava, no *salic-ml*, o código do algoritmo necessário para calcular uma determinada métrica.
 2. "Equipe ml produto" preocupava-se em:
