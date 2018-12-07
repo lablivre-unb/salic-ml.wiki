@@ -30,19 +30,56 @@ O brainstorming de features levantou 15 features, das quais 5 foram descartadas 
 | Mudanças na planilha orçamentária | Número de mudanças de preços de itens, inclusão ou remoçao de itens | Quanto mais, mais complexo |
 *Tabela 1: features resultantes do brainstorming de levantamento de features (18/07/2018)*
 
-| Feature |
-| ------------- |
-| Itens orçamentários |
-| Itens orçamentários inesperados |
-| Comprovantes de pagamento |
-| Preços acima da média |
-| Valor captado |
-| Projetos do mesmo proponente |
-| Novos fornecedores |
-| Valor aprovado |
-| Comprovantes por código de operação (TED, saque, cheque) |
-| Comprovantes com preço acima de 50% do valor aprovado |
-*Tabela 2: features novas após modificações das features da Tabela 1 (21/11/2018)*
+Estas features fizeram parte de uma entrega do Salic-ML e foram revisadas e validadas junto aos clientes do produto e usuários finais. Após algumas rodadas de reflexão sobre estas features, algumas destas foram excluídas, outras foram adicionadas e outras modificadas.
+
+**Features adicionadas**
+
+| Feature | Significado | Relação com complexidade |
+| ------------- | ------------- | ------------- |
+| Comprovantes por código de operação (TED, saque, cheque) | Cada item comprado por um projeto é atrelado à exatamente um comprovante. Cada comprovante é atrelado à exatamente um código de operação (saque ou xeque por exemplo). Um comprovante pode estar atrelado à vários itens e um códgo de operação pode estar atrelado à vários comprovantes. Entretatno, num cenário ideal de "facilidade" (inverso de complexidade) haveria apenas um comprovante por código de operação e apenas um item comprado por comprovante fiscal. Portanto esta feature visa medir a "distância" entre o cenário ideal e o cenário real  | Quanto maior a distância do cenário ideal, maior a complexidade |
+| Comprovantes com preço acima de 50% do valor aprovado | Existe uma norma que os projetos devem seguir chamada Instrução Normativa. É comum a Instrução Normativa vigente estabelecer que nenhum item pode ser comprado por um preço maior em 50% do valor aprovado para aquele item | Quanto mais, mais complxo |
+*Tabela 2: features novas a serem incluídas juntamente com as features da Tabela 1 (21/11/2018)*
+
+**Features removidas**
+
+| Feature removida | Motivo |
+| ------------- | ------------- |
+| Total do valor comprovado do projeto | Esta feature sozinha não exerce influência direta na complexidade financeira. A sugestão feita à equipe é que considerasse o valor comprovado em relação ao valor captado |
+| Mudanças na planilha orçamentária | Não haviam dados disponiveis suficiêntes |
+*Tabela 3: features da Tabela 1 que foram excluídas*
+
+Vale aqui uma observação sobre o processo de descoberta e validação de features: é fundamental a participação do maior número de pessoas possível que entende e participa do negócio. As pessoas que entendiam do negócio já sabiam de antemão algumas features que exercem complexidade no projeto e é fundamental que a equipe de desenvolvimento colete essas informação. Estas features por definição já são válidas, possuem valor e ainda poupam tempo da equipe da equipe de desenvolvimento.
+
+### Features levantadas e validadas, e agora?
+
+Uma vez que as features foram levantadas e validadas é necessário analisar cada um dos projetos em relação a cada uma das features listadas. Para cada projeto então temos as seguintes perguntas:
+
+1 - Como o projeto `A` se comporta em relação à feature `X`?
+
+2 - O comportamento do projeto `A` em relação à feature `X` é anormal? Quão anormal?
+
+**Respondendo a primeira pergunta**
+
+No caso do Salic-ML, 100% dos dados disponíveis estavam num banco de dados. Portanto com algumas consultas ao banco de dados é possível responder a primeira pergunta. A segunda pergunta é um pouco mais complicada de se responder.
+
+**Respondendo a segunda pergunta**
+
+Observe que as features levantadas das *Tabela 1* e *Tabela 2* são números reais. Portanto podemos refazer a segunda pergunta da seguinte forma: "Dado uma sequência de números reais, e mais um número real `P`, o valor de `P` é normal nesta sequência?"
+
+Então o Salic-ML tentou responder a pergunta reformulada com as seguintes técnicas:
+
+1) Suponha os números da sequência de entrada formam uma distribuição Gaussiana. Sendo assim, é possível calcular a probabilidade `p` de um determinado valor maior que `x` acontecer. Aqui `x` se refere à uma feature e `p` a probabilidade (entre 0 e 1) de um valor maior que `x` ocorrer para aquela feature. Depois de calcular esta probabilidade você pode definir uma constante arbitrária para funcionar como um limiar ou `threshold` de probabilidade. Por exemplo: se a probabilidade um ítem com valor `x` acontecer é menor que `5%` então o projeto é considerado outlier naquela feature.
+
+No caso do Salic-ML esta constante foi definida arbitráriamente definida como `6.5%` e funcionou bem.
+
+<u> Exemplo:</u><br>
+
+Por exemplo:
+
+- Suponha que os projetos tenham em média `57.23` itens orçamentários, na média.
+- Suponha que o desvio padrão do número de itens orçamentários é de `20.5`
+- S
+
 
 **Anexos:**
 
