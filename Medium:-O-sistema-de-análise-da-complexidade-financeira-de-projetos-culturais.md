@@ -66,20 +66,41 @@ No caso do Salic-ML, 100% dos dados disponíveis estavam num banco de dados. Por
 
 Observe que as features levantadas das *Tabela 1* e *Tabela 2* são números reais. Portanto podemos refazer a segunda pergunta da seguinte forma: "Dado uma sequência de números reais, e mais um número real `P`, o valor de `P` é normal nesta sequência?"
 
-Então o Salic-ML tentou responder a pergunta reformulada com as seguintes técnicas:
+Então o Salic-ML tentou responder a pergunta reformulada diferentes métodos:
 
-1) Suponha os números da sequência de entrada formam uma distribuição Gaussiana. Sendo assim, é possível calcular a probabilidade `p` de um determinado valor maior que `x` acontecer. Aqui `x` se refere à uma feature e `p` a probabilidade (entre 0 e 1) de um valor maior que `x` ocorrer para aquela feature. Depois de calcular esta probabilidade você pode definir uma constante arbitrária para funcionar como um limiar ou `threshold` de probabilidade. Por exemplo: se a probabilidade um ítem com valor `x` acontecer é menor que `5%` então o projeto é considerado outlier naquela feature.
+**Método da Gaussiana**
+
+1) Suponha os números da sequência de entrada formam uma distribuição Gaussiana. Sendo assim, é possível calcular a probabilidade `p` de um determinado valor maior que `x` acontecer nesta distribuição. Aqui `x` se refere à uma feature e `p` a probabilidade (entre 0 e 1) de um valor maior que `x` ocorrer para aquela feature. Depois de calcular esta probabilidade você pode definir uma constante arbitrária para funcionar como um limiar ou `threshold` de probabilidade. Por exemplo: se a probabilidade um ítem com valor `x` acontecer é menor que `5%` então o projeto é considerado outlier (anormal) naquela feature.
 
 No caso do Salic-ML esta constante foi definida arbitráriamente definida como `6.5%` e funcionou bem.
 
 <u> Exemplo:</u><br>
 
-Por exemplo:
-
-- Suponha que os projetos tenham em média `57.23` itens orçamentários, na média.
+- Suponha que os projetos tenham em média `57.23` itens orçamentários
 - Suponha que o desvio padrão do número de itens orçamentários é de `20.5`
-- S
+- A função de distribuição (Gaussiana) acumulada diz que a probabilidade de um valor maior que `média + 1.5 desvio padrão` é menor que `6.7%`. Ou seja, se um projeto apresentou `100` itens, valor maior que `57.23 + 1.5 * 20.5 = 87.98`, consideramos este projeto outlier (anormal) nesta feature, pois a probabilidade disto acontecer é menor que `6.7%`
 
+De início este método foi implementado em todas as features. Ou seja, assumimos que as features assumiam uma distribuição gaussiana e encontrávamos projetos anormais seguindo esta lógica.
+
+**LOF (Local outlier factor)**
+
+Um outro método análisado pela equipe foi o LOF. Aqui não mais precisamos assumir uma distribuição (que muitas vezes não é exatamente uma distribuição conhecida). Neste método os valores da sequência são considerados pontos num espaço N-dimensional (1-dimensional no nosso caso) e a hipótese é que pontos em regiões de baixa densidade de pontos são outliers, caso contrários são inliers (normais) e a hipótese é que pontos em regiões de baixa densidade de pontos são outliers, caso contrários são inliers (normais).
+
+A biblioteca `scikit-learn` do Python possui uma implementação do LOF, disponível neste [link](https://scikit-learn.org/stable/modules/generated/sklearn.neighbors.LocalOutlierFactor.html), esta foi a implementação utilizada pelo Salic-ML. A equipe testou o desempenho deste algoritmo em relação a Gaussiana, e este método se demonstrou superior no nosso contexto em relação à Gaussiana.
+
+**Log-normal**
+
+**Gamma**
+
+**KDE-Gauss**
+
+### Unindo os resultados das análises de features em uma pontuação só
+
+Os valores das features e a análise dos valoes das features não levam em consideração das outras features. Ou seja, pode ser que um projeto se encaixa bem em algumas features mas se encaixe mal em outras. Como calcular uma pontuação (score) única que leva em consideração o reusltado das análises individuais por features?
+
+### Conclusão
+
+Para a nossa experiência o processo de levantamento e validação de features é o processo mais importante e o mais custoso (em tempo e esforço). Se boas features forem definidas os resultados finais serão melhores mesmo que o algoritmo de análise e comparação sejam menos robustos. Portanto é crucial que entendedores do negócio participem do processo de levantamento e validação de features. O método de LOF foi o método com melhor performance nas nosssas comparações. Para a implementação dos algoritmos de detecção de outliers (anormalidade), existe bastante coisa pronta nas bibliotecas do `scipy` e `scikit-learn` portanto damos prioridade para estas implementações que são na maior parte mais validadas, já testadas e ainda são mais genéricas.
 
 **Anexos:**
 
