@@ -10,4 +10,9 @@ O Salic-ML investigou o problema de estimar complexidade de um dado projeto e ta
 
 Para implementar o sistema de análise de complexidade de projetos culturais o primeiro passo é estar bem definido por complexidade. Entendemos por complexidade a noção de quantidade tempo de trabalho um técnico precisaria para analisar o projeto e quão difícil é analisar este projeto.
 
-Após esta definição, a equipe do Salic-ML realizou um brainstorming para levantar possíveis features que influenciam diretamente ou indiretamente na complexidade financeira. 
+Após esta definição, a equipe do Salic-ML realizou um brainstorming para levantar possíveis features que influenciam diretamente ou indiretamente na complexidade financeira.
+
+
+**Anexos:**
+
+- https://github.com/lappis-unb/salic-ml/issues/270#issuecomment-440663887
