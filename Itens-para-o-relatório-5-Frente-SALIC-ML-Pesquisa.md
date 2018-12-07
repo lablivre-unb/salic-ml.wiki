@@ -22,9 +22,9 @@ Haviam 8 indicadores implementados nesta entrega, além do índice de complexida
 
 Em cada uma destas features os projetos eram categorizados como: dentro da normalidade, fora da normalidade e bastante fora da normalidade. Cada uma destas categorias apresentava uma representação distinta na interface gráfica (front-end).
 
-
 3) Recomendações de análise de itens orçamentários baseados em métricas/indicadores
 
+Esta recomendação de análise de itens estava evidente na feature de "Itens orçamentários fora do comum". Nesta feature eram apresentados itens incomuns que um projeto possuía, assim como itens comuns (em relação ao segmento do projeto) que o projeto não possuía. Ou seja, era apresentados os itens "estranhos" (fora do normal) do projeto, e também itens "normais" mas que o projeto não tinha.
 
 ## Reunião para homologação da Ferramenta de Análise da Complexidade Financeira de um Projeto
 
