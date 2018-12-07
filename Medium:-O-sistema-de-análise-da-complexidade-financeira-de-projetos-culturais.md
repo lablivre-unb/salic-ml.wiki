@@ -90,9 +90,15 @@ A biblioteca `scikit-learn` do Python possui uma implementação do LOF, dispon�
 
 **Log-normal**
 
+Text
+
 **Gamma**
 
+Text
+
 **KDE-Gauss**
+
+Text
 
 ### Unindo os resultados das análises de features em uma pontuação só
 
