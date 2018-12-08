@@ -79,7 +79,7 @@ Note que é possível normalizar a função acima, pois com certeza ela produz u
 
 **Usos da função de similaridade**
 
-Com a funçao de similaridade em mãos, é possível calcular os `k` projetos mais similares de um projeto específico. Por exemplo, para achar os 5 projetos mais similares é basta utilizar esta função com o projeto de interesse com todos os outros projetos disponíveis. No caso do Salic-ML o objetivo é dar uma lista dos 5 projetos mais similares, por exemplo, para que um técnico possa comparar um projeto em análise com outros projetos similares que já passaram por esta análise.
+Com a funçao de similaridade em mãos, é possível calcular os `k` projetos mais similares de um projeto específico. Por exemplo, para achar os 5 projetos mais similares em comparação com um projeto em particular, basta utilizar esta função com o projeto de interesse com todos os outros projetos disponíveis. No caso do Salic-ML o objetivo é criar uma lista com os 5 projetos mais similares em relação ao projeto de interesse. Assim um técnico pode comparar um projeto em análise com outros 5 projetos similares que já passaram por esta análise.
 
 ### Similaridade textual
 
