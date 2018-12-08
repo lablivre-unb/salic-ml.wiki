@@ -72,7 +72,7 @@ Segue na *Tabela 2* uma definição de cada um dos termos utilizados:
 
 *Tabela 2: Definição dos termos utilizados na função de similaridade de projetos culturais*
 
-Note que os pesos são números reais arbitrários definido por nós. O conhecimento do negócio e do mundo real podem dar uma noção relativa entres pesos. Por exemplo, para o nosso entendimento do negócio é mais impactante na similaridade dois projetos terem um produto em comum do que um item em comum. Sendo assim, damos maior peso (valor) para produtos culturais e menos peso para itens orçamentários.
+Note que os pesos são números reais arbitrários definido por nós. O conhecimento do negócio e do mundo real podem dar uma noção relativa entres pesos. Por exemplo, para o nosso entendimento do negócio, dois projetos terem um produto em comum é mais impactante na similaridade do que os dois projetos terem um item em comum. Sendo assim, damos maior peso (valor) para produtos culturais em relação ao peso de itens orçamentários.
 
 Note que é possível normalizar a função acima, pois com certeza ela produz um número real dentro do intervalo `[0, (soma dos pesos)]`. Portanto se quisermos um valor entre `[0, 1]` basta fazer `similaridade(p1, p2) / (soma dos pesos)`.
 
