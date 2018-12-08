@@ -2,7 +2,7 @@
 
 Suponha que um analista financeiro irá começar do zero (0) o processo de análise financeira de um projeto cultural do SALIC, vamos chamar este projeto de `Projeto X`. Será que a análise financeira  de outros projetos que já concluíram esta etapa pode ajudar o técnico de alguma forma a fazer a análise financeira do `Projeto X`? Acreditamos que sim.
 
-Nossa ideia é que projetos antigos que já completaram a fase de Analise Financeira pode servir como uma espécie de jurisprudência para análise de projetos novos. Ou seja, queremos argumentar decisões de análise financeira de um novo projeto com base em análises financeiras já feitas em projetos antigos. Isto permite acelerar o trabalho dos técnicos, que vão ter respaldo em suas decisões e poderão aproveitar artefatos destas decisões: como textos de diligẽncias, tipos de diligências aplicadas enfim, o objetivo é aumentar a produtividade da análise financeira mais  produtiva. Se isso for útil mesmo, como achar os projetos mais similares de um projeto qualquer?
+Nossa ideia é que projetos antigos que já completaram a fase de Analise Financeira podem servir como uma espécie de jurisprudência para análise de projetos novos. Ou seja, queremos argumentar decisões de análise financeira de um novo projeto com base em análises financeiras já feitas em projetos antigos. Isto permite acelerar o trabalho dos técnicos, que vão ter respaldo em suas decisões e poderão aproveitar artefatos destas decisões: como textos de diligẽncias, tipos de diligências aplicadas enfim, o objetivo é aumentar a produtividade da análise financeira mais  produtiva. Se isso for útil mesmo, como achar os projetos mais similares de um projeto qualquer?
 
 ### Definição de similaridade
 
