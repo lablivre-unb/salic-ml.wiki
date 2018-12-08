@@ -22,7 +22,7 @@ Para esta definição de similaridade, as seguintes features foram consideradas 
 
 ### Calculando a similaridade entre dois projetos
 
-Para medir a similaridade entre dois projetos precisamos criar uma função matemática para comparar dois projetos. Idealmente esta função deve receber como parâmetro dois projetos culturais e dar como saída um número real indicando a similaridade, quanto maior o número maior a similaridade.
+Para medir a similaridade entre dois projetos precisamos criar uma função matemática para comparar dois projetos. Idealmente esta função deve receber como parâmetro dois projetos culturais e dar como saída um número real indicando a similaridade entre estes dois projetos, quanto maior o número maior a similaridade.
 
 **Uma primeira versão de função de similaridade**
 
