@@ -85,7 +85,7 @@ Com a funçao de similaridade em mãos, é possível calcular os `k` projetos ma
 
 ### Conclusão
 
-Existem diversos tipos de similaridade e diversos usos de similarides. É importante pensar num possível uso final da similarade antes de definir com exatidão as features para a similaridade. Com um objetivo de uso real em mente é mais fácil identificar quais features devem ser selecionadas para o cálculo da similarade, e quais os pesos de importância cada feature deve ser. Para as features numéricas, o Salic-ML optou por utilizar a função de Jaccard Index para o cálculo de similaridade pois ela retorna um número dentro de um intervalo previsível `[0, 1]` o que torna menos abstrato o processo de validação da função de similaridade.
+Existem diversos tipos de similaridade e diversos usos de similarides. É importante pensar num possível uso final da similarade antes de definir com exatidão as features para a similaridade. Com um objetivo de uso real em mente é mais fácil identificar quais features devem ser selecionadas para o cálculo da similarade, e quais os pesos de importância cada feature deve ter. Para as features numéricas, o Salic-ML optou por utilizar a função de Jaccard Index para o cálculo de similaridade pois ela retorna um número dentro de um intervalo previsível `[0, 1]` o que torna menos abstrato o processo de validação da função de similaridade e mais fácil de implementar features no front-end que levam em consideração a proporção de similaridade dos projetos.
 
 **Anexos:**
 
