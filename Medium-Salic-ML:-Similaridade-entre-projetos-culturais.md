@@ -47,6 +47,8 @@ Por exemplo, se fôssemos calcular o Jaccard Index para os conjuntos de exemplo 
 
 `J(A, B) = 3 / 9 = 0.33`
 
+Portanto, segundo a função Jaccard Index a similaridade entre os conjuntos `A` e `B` é de `0.33` (aproximadamente).
+
 **Utilizando a função de Jaccard Index para calcular a similaridade entre dois projetos culturais**
 
 Utilizando o Jaccard Index o Salic-ML calculou a similaridade entre dois projetos culturais da seguinte forma:
