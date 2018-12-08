@@ -64,7 +64,7 @@ Segue na *Tabela 2* uma definição de cada um dos termos utilizados:
 
 | Feature | Exemplo |
 | ------------- | ------------- |
-| similaridade(p1, p2) | Função que recebe como entrada os projetos culturais `p1, p2` e retorna um número real indicando a similaridade entre os dois |
+| `similaridade(p1, p2)` | Função que recebe como entrada os projetos culturais `p1, p2` e retorna um número real indicando a similaridade entre os dois |
 | `peso_area, peso_segmento, peso_item, peso_produto` | Números reais indicando peso às featuers comparadas. Quanto maior o valor do peso, maior impacto tem esta feature no cálculo da similaridade |
 | `area_p` | Número inteiro indicando área cultural do projeto |
 | `segmento_p` | Número inteiro indicando segmento cultural do projeto |
