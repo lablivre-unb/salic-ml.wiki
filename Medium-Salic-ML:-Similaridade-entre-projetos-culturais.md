@@ -20,8 +20,6 @@ Para esta definição de similaridade, as seguintes features foram consideradas 
 
 *Tabela 1: Exemplos de features para a Similaridade de estrutura de projetos*
 
-### O sistema de calcular complexidade financeira de projetos culturais
-
 ### Calculando a similaridade entre dois projetos
 
 Para medir a similaridade entre dois projetos precisamos criar uma função matemática para comparar dois projetos. Idealmente esta função deve receber como parâmetro dois projetos culturais e dar como saída um número real indicando a similaridade, quanto maior o número maior a similaridade.
