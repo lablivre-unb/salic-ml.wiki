@@ -33,7 +33,7 @@ Vamos por um momento pensar em similaridade entre dois conjuntos `A, B` de núme
 
 Quão parecido é o conjunto `A` em relação ao conjunto `B`? Se fôssemos dar um número de `0` a `1` para medir "quão parecido" é estes dois conjuntos, onde `0` significa nada parecido e `1` significa o máximo possível de parecido, como podemos transformar isso em uma função matemática?
 
-A função conhecida como [Jaccard Index](https://en.wikipedia.org/wiki/Jaccard_index) é uma função conhecida na estatística e serve para esse propósito: dar um número entre `0` e `1` para a similaridade entre dois conjuntos. A *Figura 1* apresenta a definição desta função.
+A função [Jaccard Index](https://en.wikipedia.org/wiki/Jaccard_index) é uma função conhecida na estatística e serve para esse propósito: dar um número entre `0` e `1` para a similaridade entre dois conjuntos. A *Figura 1* apresenta a definição desta função.
 
 ![jaccard](images/jaccard_index.png)
 
