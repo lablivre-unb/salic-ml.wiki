@@ -108,13 +108,10 @@ Observou-se os seguintes problemas:
 - Os .csv's eram significativamente grandes. Movimentá-los exigia um certo tempo e nem sempre era garantido que funcionariam na primeira tentativa.
 - Instanciar o objeto que continha os algoritmos custava alguns minutos, o que causava dificuldades no processo de desenvolvimento do produto. Cada modificação mínima no *frontend* resultava no recarregamento da aplicação e, consequentemente, na instanciação deste objeto.
 
-<!-- Nesta primeira etapa dos trabalhos, a estratégia mais rápida para disponibilizarmos os dados para os algoritmos de análise era salvá-los em *csv's* e colocarmos em uma pasta específica onde o *salic-ml* pudesse consumí-los. Os cientistas de dados já possuíam os csv's, gerados a partir de *queries* no banco de dados, utilizados para a validação dos algoritmos nos notebooks e, portanto, decidiu-se que exigiria menos esforço e menos tempo. Como os pacotes *Python* são salvos em uma pasta específica do sistema, mapeou-se um volume Docker de uma pasta do projeto para o caminho específico do pacote dentro do contâiner. Neste momento, iniciou-se, de forma silenciosa, um dos nossos maiores problemas: como manter, versionar e consumir diversos csv's representando várias tabelas do banco? -->
+Para tentar amenizar o segundo problema, além de serializar o objeto em um *Pickle File*, houve uma mudança arquitetural que removeria a necessidade do *salic-ml-web* instanciar o objeto que calculava os algoritmos. Mantendo a ideia do serviço único por equipe, criou-se o [*lappis-learning*](https://github.com/lappis-unb/lappis-learning), uma aplicação *Python Flask* que implementava os algoritmos resultantes da análise dos dados e disponibilizava os resultados, em formato de JSON, por meio de uma API. Desta maneira, o objeto que leva mais tempo para ser instanciado fica completamente desacoplado da aplicação que exige uma maior cadência de modificações, facilitando o desenvolvimento.
 
+Aproveitando a modificação arquitetural, optou-se por eliminar o uso dos *.csv's*. A aplicação *lappis-learning* obtém os dados diretamente do banco de dados, eliminando a necessidade de se manter os arquivos que os continham.
 
-**Transformando código do jupyter-notebook em código de produção**
+Como o estágio de implementação do pacote *salic-ml* era avançado, a estratégia de transição envolvia implementar os novos algoritmos diretamente na nova arquitetura e, aos poucos, iríamos transferindo os já existentes.
 
-O Salic-ML utilizou duas abordagens para alcançar este objetivo:
-
-**a. Uma biblioteca python**:  Nesta abordagem, implementávamos resultados dos notebooks em código python e empacotávamos estes códigos numa bibliteca só, isolada, disponível no [pip](https://pypi.org/project/salic-ml/). Assim, uma aplicação python que fosse utilizar estes códigos bastava instalar esta biblitoeca e utilizá-la como caixa-preta.
-
-**a. Um endpoint numa API**: Agora a parte de implementação de machine-learning do Salic-ML foi pensada como um serviço em execução e disponível na web em forma de API (application program interface). Ou seja, construímos endpoints (endereços na web) que retornam informação no formato `json`. Por exemplo, o endereço `project/financial_complexity/873151` poderia retornar dados, estatísticas e inferências de complexidade financeira para o projeto que tem identifacodor 873151.
+Ao fim, era possível manter uma arquitetura híbrida. Alguns resultados eram obtidos do pacote *salic-ml*, que retornava *Python Dicts*, e outros do serviço *lappis-learning*, que retornava *JSONs*.
