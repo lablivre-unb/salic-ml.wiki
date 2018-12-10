@@ -1,16 +1,17 @@
+
 ### Introdução
 
 Dado que analistas técnicos irão avaliar aspectos financeiros (fase de Análise Financeira) de um projeto já executado, tem-se a seguinte pergunta: quão difícil será para estes técnicos analisarem um determindo projeto em relação a outros projetos similares a aquele?
 
-A noção de dificuldade aqui está ligada com a noção de tempo de trabalho que uma pessoa iria levar para analisar o projeto, mas também está ligada com quão difícil será este trabalho. Ou seja, quanto mais complexo o projeto, mais tempo de trabalho será necessário. E quanto mais difícil este trabalho é, mais complexo é o projeto.
+A noção de dificuldade aqui está ligado com a noção de tempo de trabalho que uma pessoa iria levar para analisar o projeto, mas também está ligado com quão difícil será este tempo de trabalho. Ou seja, quanto mais complexo o projeto, mais tempo de trabalho será necessário. E quanto mais difícil este tempo de trabalho é, mais complexo o projeto.
 
-O Salic-ML investigou o problema de estimar a complexidade de um dado projeto e também implementou uma solução (sistema) para calcular esta complexidade. Este texto irá apresentar quais foram os dados e as features (características) utilizadas neste cálculo, assim como o cálculo e o algoritmo em si.
+O Salic-ML investigou o problema de estimar complexidade de um dado projeto e também implementou uma solução (sistema) para calcular esta complexidade. Este texto irá apresentar quais foram os dados e as features (características) utilizadas neste cálculo, assim como o cálculo e o algoritmo em si.
 
 ### O sistema de calcular complexidade financeira de projetos culturais
 
 **Definição de complexidade financeira**
 
-Para implementar o sistema de análise de complexidade de projetos culturais o primeiro passo é estar bem definido o conceito de "complexidade". Entendemos por complexidade a noção de quantidade de tempo de trabalho que um técnico precisaria para analisar o projeto e quão difícil é analisar este projeto. Após esta definição, a equipe do Salic-ML realizou um brainstorming para levantar possíveis features que influenciam diretamente ou indiretamente na complexidade financeira.
+Para implementar o sistema de análise de complexidade de projetos culturais o primeiro passo é estar bem definido o conceito de "complexidade". Entendemos por complexidade a noção de quantidade tempo de trabalho um técnico precisaria para analisar o projeto e quão difícil é analisar este projeto. Após esta definição, a equipe do Salic-ML realizou um brainstorming para levantar possíveis features que influenciam diretamente ou indiretamente na complexidade financeira.
 
 **Levantamento de features**
 
@@ -19,10 +20,10 @@ O brainstorming de features levantou 15 features, das quais 5 foram descartadas 
 | Feature | Significado | Relação com complexidade |
 | ------------- | ------------- | ------------- |
 | Itens orçamentários | Número de itens orçamentários | Quanto mais, mais complexo |
-| Itens orçamentários inesperados | Número de itens incomuns presentes no projeto e número de itens comuns fora do projeto |  Quanto mais, mais complexo |
+| Itens orçamentários inesperados | Número de itens incomuns presentes no projeto e número itens comuns fora do projeto |  Quanto mais, mais complexo |
 | Comprovantes de pagamento | Número de comprovantes fiscais | Quanto mais, mais complexo |
 | Preços acima da média | Número de itens orçamentários com preço aprovado maior do que o "normal" | Quanto mais, mais complexo |
-| Valor captado | Valor total captado do projeto | Quanto mais, mais complexo |
+| Valor captado | Valor total captado do proeto | Quanto mais, mais complexo |
 | Projetos do mesmo proponente | Número de projetos do mesmo proponente | Quanto mais, menos complexo |
 | Novos fornecedores | Número de fornecedores que nunca forneceram itens para projetos | Quanto mais, mais complexo |
 | Total do valor comprovado do projeto | Total de valor comprovado do projeto | Quanto mais, mais complexo |
@@ -37,7 +38,7 @@ Estas features fizeram parte de uma entrega do Salic-ML e foram revisadas e vali
 
 | Feature | Significado | Relação com complexidade |
 | ------------- | ------------- | ------------- |
-| Comprovantes por código de operação (TED, saque, cheque) | Cada item comprado por um projeto é atrelado à exatamente um comprovante. Cada comprovante é atrelado à exatamente um código de operação (saque ou xeque por exemplo). Um comprovante pode estar atrelado à vários itens e um códgo de operação pode estar atrelado à vários comprovantes. Entretatno, num cenário ideal de "facilidade" (inverso de complexidade) haveria apenas um comprovante por código de operação e apenas um item comprado por comprovante fiscal. Portanto esta feature visa medir a "distância" entre o cenário ideal e o cenário real  | Quanto maior a distância do cenário ideal, maior a complexidade |
+| Comprovantes por código de operação (TED, saque, cheque) | Cada item comprado por um projeto é atrelado a exatamente um comprovante. Cada comprovante é atrelado a exatamente um código de operação (saque ou xeque por exemplo). Um comprovante pode estar atrelado a vários itens e um códgo de operação pode estar atrelado à vários comprovantes. Entretatno, num cenário ideal de "facilidade" (inverso de complexidade) haveria apenas um comprovante por código de operação e apenas um item comprado por comprovante fiscal. Portanto esta feature visa medir a "distância" entre o cenário ideal e o cenário real  | Quanto maior a distância do cenário ideal, maior a complexidade |
 | Comprovantes com preço acima de 50% do valor aprovado | Existe uma norma que os projetos devem seguir chamada Instrução Normativa. É comum a Instrução Normativa vigente estabelecer que nenhum item pode ser comprado por um preço maior em 50% do valor aprovado para aquele item | Quanto mais, mais complxo |
 
 *Tabela 2: features novas a serem incluídas juntamente com as features da Tabela 1 (21/11/2018)*
@@ -73,7 +74,7 @@ Então o Salic-ML tentou responder a pergunta reformulada diferentes métodos:
 
 **Método da Gaussiana**
 
-1) Suponha os números da sequência de entrada formam uma distribuição Gaussiana. Sendo assim, é possível calcular a probabilidade `p` de um determinado valor maior que `x` acontecer nesta distribuição. Aqui `x` se refere à uma feature e `p` a probabilidade (entre 0 e 1) de um valor maior que `x` ocorrer para aquela feature. Depois de calcular esta probabilidade você pode definir uma constante arbitrária para funcionar como um limiar ou `threshold` de probabilidade. Por exemplo: se a probabilidade um ítem com valor `x` acontecer é menor que `5%` então o projeto é considerado outlier (anormal) naquela feature.
+1) Suponha que os números da sequência de entrada formam uma distribuição Gaussiana. Sendo assim, é possível calcular a probabilidade `p` de um determinado valor maior que `x` acontecer nesta distribuição. Aqui `x` se refere a uma feature e `p` a probabilidade (entre 0 e 1) de um valor maior que `x` ocorrer para aquela feature. Depois de calcular esta probabilidade você pode definir uma constante arbitrária para funcionar como um limiar ou `threshold` de probabilidade. Por exemplo: se a probabilidade de um item com valor `x` acontecer é menor que `5%` então o projeto é considerado outlier (anormal) naquela feature.
 
 No caso do Salic-ML esta constante foi definida arbitráriamente definida como `6.5%` e funcionou bem.
 
@@ -81,27 +82,35 @@ No caso do Salic-ML esta constante foi definida arbitráriamente definida como `
 
 - Suponha que os projetos tenham em média `57.23` itens orçamentários
 - Suponha que o desvio padrão do número de itens orçamentários é de `20.5`
-- A função de distribuição (Gaussiana) acumulada diz que a probabilidade de um valor maior que `média + 1.5 desvio padrão` é menor que `6.7%`. Ou seja, se um projeto apresentou `100` itens, valor maior que `57.23 + 1.5 * 20.5 = 87.98`, consideramos este projeto outlier (anormal) nesta feature, pois a probabilidade disto acontecer é menor que `6.7%`
+- A função de distribuição (Gaussiana) acumulada diz que a probabilidade de um valor maior que `média + 1.5 * desvio padrão` é menor que `6.7%`. Ou seja, se um projeto apresentou `100` itens, valor maior que `57.23 + 1.5 * 20.5 = 87.98`, consideramos este projeto outlier (anormal) nesta feature, pois a probabilidade disto acontecer é menor que `6.7%`
 
 De início este método foi implementado em todas as features. Ou seja, assumimos que as features assumiam uma distribuição gaussiana e encontrávamos projetos anormais seguindo esta lógica.
 
-**LOF (Local outlier factor)**
-
-Um outro método análisado pela equipe foi o LOF. Aqui não mais precisamos assumir uma distribuição (que muitas vezes não é exatamente uma distribuição conhecida). Neste método os valores da sequência são considerados pontos num espaço N-dimensional (1-dimensional no nosso caso) e a hipótese é que pontos em regiões de baixa densidade de pontos são outliers, caso contrários são inliers (normais) e a hipótese é que pontos em regiões de baixa densidade de pontos são outliers, caso contrários são inliers (normais).
-
-A biblioteca `scikit-learn` do Python possui uma implementação do LOF, disponível neste [link](https://scikit-learn.org/stable/modules/generated/sklearn.neighbors.LocalOutlierFactor.html), esta foi a implementação utilizada pelo Salic-ML. A equipe testou o desempenho deste algoritmo em relação a Gaussiana, e este método se demonstrou superior no nosso contexto em relação à Gaussiana.
-
+Acontece que este método de encontrar a probabilidade de um item com valor `x` seguindo uma distribuição de probabilidade depois definir uma limiar/threshold/probabilidade (`6.7%` neste caso) não é particular da distribuição gaussiana. Além dela, outras distribuições de probabilidade de uma variável randômica podem ser utililizadas, mudando apenas como a probabilidade do item com valor `x` 'acontecer' é calculada. Além da Gaussiana (também conhecida como distribuição Normal), as distribuições Log-normal, Gamma e KDE-Gauss foram estudadas e os resultados para alguns estados podem ser verificados nos notebooks com prefixo "analysis_of" na pasta notebooks/report, como por exemplo:[Análise de Valor Aprovado][https://github.com/lappis-unb/salic-ml/blob/master/notebooks/report/analysis_of_approved_funds.ipynb].
+ 
+ Vale lembrar que a ideia é, caso seja decidido utilizar uma distribuição de probabilidade como modelo, utilizar a distribuição que mais se 'parece' com a distribuição dos dados do seu domínio atual. Algumas técnicas podem ser utilizadas para encontrar a distribuição mais apropriada para a situação, como: visualização de dados, divisão entre conjunto de testes e validação para a realização de validação cruzada, análise de amostras etc. 
+ 
 **Log-normal**
 
-Text
+A distribuição de probabilidade Log-normal é uma distribuição tal que o logaritmo da variável randômica sendo analisada no momento tem uma distribuição Normal (ou Gaussiana). Assim, por exemplo, se a variável randômica `x` do valor do item for distribuída de forma log-normal, então `y = ln(x)`. Os valores para uma variável randômica distribuída de forma log-normal são apenas reais positivos, dadas as propriedades da função logarítmica quanto a seus domínios (por exemplo, `log(0)` não é definido).
+
+Como pode ser visto no notebook de análise de valor aprovado citado no tópico anterior, muitas das operações para calcular a probabilidade de uma variável randômica `x` já está implementada em pacotes como o `scikit-learn`, por exemplo. 
 
 **Gamma**
 
 Text
 
-**KDE-Gauss**
+**Kernel Density Estimation (KDE-Gauss)**
 
-Text
+Uma estimativa de densidade kernel, a grosso modo, tem como principal objetivo estimar a função de densidade de probabilidade de uma variável aleatória. Isso pode ser feito com a 'fusão' de várias distribuições de probabilidade, como é o caso da KDE-Gauss. Várias gaussianas são utilizadas para 'suavizar' as curvas da função de densidade de tal forma a melhor se ajustar à distribuição dos dados. A sua vantagem em relação à utilização de uma única gaussiana é a precisão da distribuição probabilística criada em relação à distribuição dos dados. Seu ponto negativo é o custo de computação, devido à necessidade da computação das várias gaussianas.
+
+Como na distribuição log-normal, a biblioteca `scikit-learn` contém métodos para calcular tal estimativa e foi utilizada no contexto do projeto, podendo ser visualizada no notebook citado no tópico do método gaussiano.
+
+**LOF (Local outlier factor)**
+
+Um outro método analisado pela equipe foi o LOF. Aqui não mais precisamos assumir uma distribuição (que muitas vezes não é exatamente uma distribuição conhecida). Neste método os valores da sequência são considerados pontos num espaço N-dimensional (1-dimensional no nosso caso) e a hipótese é que pontos em regiões de baixa densidade de pontos são outliers, caso contrários são inliers (normais) e a hipótese é que pontos em regiões de baixa densidade de pontos são outliers, caso contrários são inliers (normais).
+
+A biblioteca `scikit-learn` do Python possui uma implementação do LOF, disponível neste [link](https://scikit-learn.org/stable/modules/generated/sklearn.neighbors.LocalOutlierFactor.html), esta foi a implementação utilizada pelo Salic-ML. A equipe testou o desempenho deste algoritmo em relação a Gaussiana, e este método se demonstrou superior no nosso contexto em relação à Gaussiana.
 
 ### Unindo os resultados das análises de features em uma pontuação só
 
