@@ -1,7 +1,7 @@
 
 ### Introdução
 
-Dado que analistas técnicos irão avaliar aspectos financeiros (fase de Análise Financeira) de um projeto já executado, tem-se a seguinte pergunta: quão difícil será para estes técnicos analisarem um determindo projeto em relação a outros projetos similares a aquele?
+Dado que analistas técnicos irão avaliar aspectos financeiros (fase de Análise Financeira) de um projeto já executado, tem-se a seguinte pergunta: quão difícil será para estes técnicos analisarem um determindo projeto em relação à outros projetos similares àquele?
 
 A noção de dificuldade aqui está ligado com a noção de tempo de trabalho que uma pessoa iria levar para analisar o projeto, mas também está ligado com quão difícil será este tempo de trabalho. Ou seja, quanto mais complexo o projeto, mais tempo de trabalho será necessário. E quanto mais difícil este tempo de trabalho é, mais complexo o projeto.
 
@@ -38,7 +38,7 @@ Estas features fizeram parte de uma entrega do Salic-ML e foram revisadas e vali
 
 | Feature | Significado | Relação com complexidade |
 | ------------- | ------------- | ------------- |
-| Comprovantes por código de operação (TED, saque, cheque) | Cada item comprado por um projeto é atrelado a exatamente um comprovante. Cada comprovante é atrelado a exatamente um código de operação (saque ou xeque por exemplo). Um comprovante pode estar atrelado a vários itens e um códgo de operação pode estar atrelado à vários comprovantes. Entretatno, num cenário ideal de "facilidade" (inverso de complexidade) haveria apenas um comprovante por código de operação e apenas um item comprado por comprovante fiscal. Portanto esta feature visa medir a "distância" entre o cenário ideal e o cenário real  | Quanto maior a distância do cenário ideal, maior a complexidade |
+| Comprovantes por código de operação (TED, saque, cheque) | Cada item comprado por um projeto é atrelado à exatamente um comprovante. Cada comprovante é atrelado à exatamente um código de operação (saque ou xeque por exemplo). Um comprovante pode estar atrelado à vários itens e um códgo de operação pode estar atrelado à vários comprovantes. Entretatno, num cenário ideal de "facilidade" (inverso de complexidade) haveria apenas um comprovante por código de operação e apenas um item comprado por comprovante fiscal. Portanto esta feature visa medir a "distância" entre o cenário ideal e o cenário real  | Quanto maior a distância do cenário ideal, maior a complexidade |
 | Comprovantes com preço acima de 50% do valor aprovado | Existe uma norma que os projetos devem seguir chamada Instrução Normativa. É comum a Instrução Normativa vigente estabelecer que nenhum item pode ser comprado por um preço maior em 50% do valor aprovado para aquele item | Quanto mais, mais complxo |
 
 *Tabela 2: features novas a serem incluídas juntamente com as features da Tabela 1 (21/11/2018)*
@@ -98,13 +98,15 @@ Como pode ser visto no notebook de análise de valor aprovado citado no tópico 
 
 **Gamma**
 
-Text
+A distribuição Gamma é uma distribuição geral de várias distribuições como a distribuição exponencial, a distribuição Erlang e a distribuição qui-quadrada.
+
+Também foi utilizada a biblioteca `scikit-learn` para a implementação dessa distribuição de probabilidade.
 
 **Kernel Density Estimation (KDE-Gauss)**
 
 Uma estimativa de densidade kernel, a grosso modo, tem como principal objetivo estimar a função de densidade de probabilidade de uma variável aleatória. Isso pode ser feito com a 'fusão' de várias distribuições de probabilidade, como é o caso da KDE-Gauss. Várias gaussianas são utilizadas para 'suavizar' as curvas da função de densidade de tal forma a melhor se ajustar à distribuição dos dados. A sua vantagem em relação à utilização de uma única gaussiana é a precisão da distribuição probabilística criada em relação à distribuição dos dados. Seu ponto negativo é o custo de computação, devido à necessidade da computação das várias gaussianas.
 
-Como na distribuição log-normal, a biblioteca `scikit-learn` contém métodos para calcular tal estimativa e foi utilizada no contexto do projeto, podendo ser visualizada no notebook citado no tópico do método gaussiano.
+Como na distribuição log-normal e na gamma, a biblioteca `scikit-learn` contém métodos para calcular tal estimativa e foi utilizada no contexto do projeto, podendo ser visualizada no notebook citado no tópico do método gaussiano.
 
 **LOF (Local outlier factor)**
 
