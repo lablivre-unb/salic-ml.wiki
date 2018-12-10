@@ -45,7 +45,7 @@ Nesta rota contém uma lista de todos os projetos paginados e ordenados decresce
 Como observado acima o resultado é um objeto json com 9 atributos. O __data__ é uma lista de objetos. Na qual, cada objeto representa as informações de um projeto.
 
 ### Funcionalidades da API
-    Neste endpoint é fornecido funcionalidades que possibilitam maior customização e liberdade na forma da exibição das informações requisitadas pelo cliente.
+Neste endpoint é fornecido funcionalidades que possibilitam maior customização e liberdade na forma da exibição das informações requisitadas pelo cliente.
 
 ```json
 {
