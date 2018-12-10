@@ -12,17 +12,17 @@ De acordo com o cronograma do Termo de Execução Descentralizada (TED), o proje
 
 A entrega da primeira versão se deu em torno de três pontos principais:
 
-1) Índice de complexidade financeira de um  projeto cultural - Ranking por projetos
+**1) Índice de complexidade financeira de um  projeto cultural - Ranking por projetos**
 
 Nesta feature cada projeto é dado um número em porcentagem, de 0% a 100%, onde 100% quer dizer um projeto muito complexo (difícil) de ser analisado por um técnico, e um projeto 0% complexo quer dizer um projeto menos complexo de se analisar em relação a outros projetos de mesma área e segmento.
 
-2) Métricas/indicadores de complexidade financeira
+**2) Métricas/indicadores de complexidade financeira**
 
 Haviam 8 indicadores implementados nesta entrega, além do índice de complexidade financeira. São eles: Número de itens orçamentários, Itens orçamentários fora do comum, Número de comprovantes de pagamento, Itens com preço acima da média, Valor total comprovado por projeto, Valor total captado por projeto e Projetos do Mesmo Proponente.
 
 Em cada uma destas features os projetos eram categorizados como: dentro da normalidade, fora da normalidade e bastante fora da normalidade. Cada uma destas categorias apresentava uma representação distinta na interface gráfica (front-end).
 
-3) Recomendações de análise de itens orçamentários baseados em métricas/indicadores
+**3) Recomendações de análise de itens orçamentários baseados em métricas/indicadores**
 
 Esta recomendação de análise de itens estava evidente na feature de "Itens orçamentários fora do comum". Nesta feature eram apresentados itens incomuns que um projeto possuía, assim como itens comuns (em relação ao segmento do projeto) que o projeto não possuía. Ou seja, era apresentados os itens "estranhos" (fora do normal) do projeto, e também itens "normais" mas que o projeto não tinha.
 

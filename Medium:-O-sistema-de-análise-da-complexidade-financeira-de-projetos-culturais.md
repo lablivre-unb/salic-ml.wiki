@@ -1,16 +1,16 @@
 ### Introdução
 
-Dado que analistas técnicos irão avaliar aspectos financeiros (fase de Análise Financeira) de um projeto já executado, tem-se a seguinte pergunta: quão difícil será para estes técnicos analisarem um determindo projeto em relação à outros projetos similares àquele?
+Dado que analistas técnicos irão avaliar aspectos financeiros (fase de Análise Financeira) de um projeto já executado, tem-se a seguinte pergunta: quão difícil será para estes técnicos analisarem um determindo projeto em relação a outros projetos similares a aquele?
 
-A noção de dificuldade aqui está ligado com a noção de tempo de trabalho que uma pessoa iria levar para analisar o projeto, mas também está ligado com quão difícil será este tempo de trabalho. Ou seja, quanto mais complexo o projeto, mais tempo de trabalho será necessário. E quanto mais difícil este tempo de trabalho é, mais complexo o projeto.
+A noção de dificuldade aqui está ligada com a noção de tempo de trabalho que uma pessoa iria levar para analisar o projeto, mas também está ligada com quão difícil será este trabalho. Ou seja, quanto mais complexo o projeto, mais tempo de trabalho será necessário. E quanto mais difícil este trabalho é, mais complexo é o projeto.
 
-O Salic-ML investigou o problema de estimar complexidade de um dado projeto e também implementou uma solução (sistema) para calcular esta complexidade. Este texto irá apresentar quais foram os dados e as features (características) utilizadas neste cálculo, assim como o cálculo e o algoritmo em si.
+O Salic-ML investigou o problema de estimar a complexidade de um dado projeto e também implementou uma solução (sistema) para calcular esta complexidade. Este texto irá apresentar quais foram os dados e as features (características) utilizadas neste cálculo, assim como o cálculo e o algoritmo em si.
 
 ### O sistema de calcular complexidade financeira de projetos culturais
 
 **Definição de complexidade financeira**
 
-Para implementar o sistema de análise de complexidade de projetos culturais o primeiro passo é estar bem definido o conceito de "complexidade". Entendemos por complexidade a noção de quantidade tempo de trabalho um técnico precisaria para analisar o projeto e quão difícil é analisar este projeto. Após esta definição, a equipe do Salic-ML realizou um brainstorming para levantar possíveis features que influenciam diretamente ou indiretamente na complexidade financeira.
+Para implementar o sistema de análise de complexidade de projetos culturais o primeiro passo é estar bem definido o conceito de "complexidade". Entendemos por complexidade a noção de quantidade de tempo de trabalho que um técnico precisaria para analisar o projeto e quão difícil é analisar este projeto. Após esta definição, a equipe do Salic-ML realizou um brainstorming para levantar possíveis features que influenciam diretamente ou indiretamente na complexidade financeira.
 
 **Levantamento de features**
 
@@ -19,10 +19,10 @@ O brainstorming de features levantou 15 features, das quais 5 foram descartadas 
 | Feature | Significado | Relação com complexidade |
 | ------------- | ------------- | ------------- |
 | Itens orçamentários | Número de itens orçamentários | Quanto mais, mais complexo |
-| Itens orçamentários inesperados | Número de itens incomuns presentes no projeto e número itens comuns fora do projeto |  Quanto mais, mais complexo |
+| Itens orçamentários inesperados | Número de itens incomuns presentes no projeto e número de itens comuns fora do projeto |  Quanto mais, mais complexo |
 | Comprovantes de pagamento | Número de comprovantes fiscais | Quanto mais, mais complexo |
 | Preços acima da média | Número de itens orçamentários com preço aprovado maior do que o "normal" | Quanto mais, mais complexo |
-| Valor captado | Valor total captado do proeto | Quanto mais, mais complexo |
+| Valor captado | Valor total captado do projeto | Quanto mais, mais complexo |
 | Projetos do mesmo proponente | Número de projetos do mesmo proponente | Quanto mais, menos complexo |
 | Novos fornecedores | Número de fornecedores que nunca forneceram itens para projetos | Quanto mais, mais complexo |
 | Total do valor comprovado do projeto | Total de valor comprovado do projeto | Quanto mais, mais complexo |
