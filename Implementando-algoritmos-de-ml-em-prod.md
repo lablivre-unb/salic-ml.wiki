@@ -115,3 +115,16 @@ Aproveitando a modificação arquitetural, optou-se por eliminar o uso dos *.csv
 Como o estágio de implementação do pacote *salic-ml* era avançado, a estratégia de transição envolvia implementar os novos algoritmos diretamente na nova arquitetura e, aos poucos, iríamos transferindo os já existentes.
 
 Ao fim, era possível manter uma arquitetura híbrida. Alguns resultados eram obtidos do pacote *salic-ml*, que retornava *Python Dicts*, e outros do serviço *lappis-learning*, que retornava *JSONs*.
+
+Como pontos de melhoria, é possível observar:
+
+- É um verdadeiro malabarismo técnico manter a arquitetura híbrida do ponto de vista de fonte de dados. O cenário ideal seria a finalização da transição do consumo do *salic-ml* para o consumo exclusivo do *lappis-learning*.
+- Mesmo com a separação do serviço exclusivo de análise de dados, a arquitetura interna deveria possibilitar um cache dos metadados que são calculados toda vez que se inicia o serviço *lappis-learning*.
+
+Apesar das possíveis melhorias, também percebemos muitos acertos:
+
+- A separação dos serviços entre as equipes, que beneficiou o desenvolvimento como um todo. Haver responsabilidades exclusivas de cada equipe possibilitou que cada uma delas pudesse estar mais imersa em seus desafios e, consequentemente, apresentar melhores resultados.
+- As otimizações internas, como o uso do *pickle* para agilizar a instanciação do objeto que continha os algoritmos.
+- A transferência de conhecimento entre os membros foi constante. Seja sobre o contexto das leis de incentivo à cultura ou sobre questões técnicas, percebe-se que os membros da equipe (tanto do ML quanto do ML Produto) tiveram crescimento no conhecimento obtido, o que é relevante dado o contexto acadêmico no qual o projeto se inseria.
+
+Do ponto de vista arquitetural, apresentamos uma solução que viabiliza o uso de algoritmos, tanto estatísticos quanto de *machine learning*, em uma aplicação *web*. Já do ponto de vista de produto, conseguimos construir uma plataforma na qual é possível enxergar anomalias em propostas de projetos submetidas ao Ministério da Cultura. O resultado, dentro do escopo e do contexto presentes na época, foi relevante e apresentou-se de forma madura aos clientes.
