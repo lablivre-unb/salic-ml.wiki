@@ -42,12 +42,12 @@ Com os dados em mãos agora é o objetivo é identicar padrões nos dados e term
 
 | Tecnologia | Propósito |
 |---	|---	|
-| Python3 | Linguagem de programação utilizada para propósito geral do projeto |
-| jupyter-notebook  | Utilizado para juntar código python + textos em markdown para comentar, explicar e discutir resultados. Também é uma forma acessível de disponibilizar código, figuras e textos no github, sem a necessidade de executar o projeto  |
-| matplotlib | Utilizado para gerar e manipular gráficos |
-| scikit-learn | Implementações de algoritmos clássicos de machine learning |
-| pandas | Biblioteca utilizada para manipulação de tabelas |
-| numpy | Utilizado como uma forma de calcular estatísticas simples (média, desvio padrão) e representar dados matemáticos de forma eficiente |
+| Python3 | Linguagem de programação utilizada para propósito geral do projeto. |
+| jupyter-notebook  | Utilizado para juntar código python + textos em markdown para comentar, explicar e discutir resultados. Também é uma forma acessível de disponibilizar código, figuras e textos no github, sem a necessidade de executar o projeto.  |
+| matplotlib | Utilizado para gerar e manipular gráficos. |
+| scikit-learn | Implementações de algoritmos clássicos de machine learning. |
+| pandas | Biblioteca utilizada para manipulação de tabelas. |
+| numpy | Utilizado como uma forma de calcular estatísticas simples (média, desvio padrão) e representar dados matemáticos de forma eficiente. |
 
 *Tabela 1: tecnologias envolvidas no processo de descobrimento de padrões e insights sobre os dados*
 
@@ -57,16 +57,58 @@ O processo desenvolvido nos `jupyter-notebook` definem uma etapa fundamental do 
 
 **O desafio do produto**
 
-Em um determinado momento, decidiu-se que era a hora de transformarmos todos os resultados obtidos até então em um produto consumível pelos técnicos. Por conta do tempo e do escopo definido, a arquitetura inicial envolvia apenas uma aplicação, com fundação no *framework web Python Django*. A chamamos de [**salic-ml-web**](https://github.com/lappis-unb/salic-ml-web). Os algoritmos *core* e todo o trabalho de análise de dados era feito em um pacote *Python* que chamamos de [**salic-ml**](https://github.com/lappis-unb/salic-ml). Dada a divisão inicial da equipe em duas frentes, "Equipe ml" e "Equipe ml produto", os trabalhos tinham o seguinte fluxo:
+Grande parte do tempo de projeto foi dedicado aos estudos sobre os dados disponíveis. Entretanto, toda a análise tinha, como objetivo final, um produto que pudesse auxiliar os técnicos do MinC a realizarem o seu trabalho de uma forma mais otimizada. Para isso, iniciou-se o trabalho da equipe de produto.
 
-1. "Equipe ml" implementava, no *salic-ml*, o código do algoritmo necessário para calcular uma determinada métrica.
-2. "Equipe ml produto" preocupava-se em:
-    1. Atualizar, no *salic-ml-web*, a versão utilizada do *salic-ml* para permitir o uso da interface recém implementada.
+Por conta do tempo e do escopo definido, a arquitetura inicial envolvia apenas uma aplicação, com fundação no *framework web Python Django*. A chamamos de [**salic-ml-web**](https://github.com/lappis-unb/salic-ml-web). Nela, seria possível navegar entre os diversos projetos disponíveis na base de dados e visualizar uma nota global de cada um deles, calculada a partir dos algoritmos implementados pela equipe de *data science*.
+
+Para viabilizar este comportamento, era necessário integrar os algoritmos dos *Python Notebooks* na aplicação *Python Django*. A solução encontrada foi transformar o código dos estudos em um pacote *Python*, [disponibilizado no PyPi](https://pypi.org/project/salic-ml/) e consumido no *salic-ml-web*.
+
+A divisão da equipe em duas frentes ("Equipe ML" e "Equipe ML Produto") foi inspirada na abordagem de **divisão de serviços por subdomínio** (bem utilizada em arquiteturas de microserviços). O pacote *Python* continha os algoritmos resultantes dos estudos sobre os dados e a aplicação *Django* tinha maior preocupação em como estes algoritmos seriam entregues como produto ao Ministério.
+
+Como resultado desta divisão interna, foi planejado o seguinte fluxo de trabalho:
+
+1. "Equipe ML" implementava, no *salic-ml*, o código do algoritmo necessário para calcular uma determinada métrica.
+2. "Equipe ML Produto" preocupava-se em:
+    1. Atualizar, no *salic-ml-web*, a versão utilizada do *salic-ml* para permitir o uso da nova *feature* implementada.
     3. Mostrar os resultados da métrica em um *front-end* acessível pelos técnicos do MinC.
 
-Dado o cascateamento do processo, técnicas de DevOps foram utilizadas para otimizar o tempo de desenvolvimento de ambos os projetos. Integração e *deploy* contínuos permitiam encontrar problemas mais cedo e, consequentemente, corrigí-los o quanto antes. Para encapsularmos o ambiente de operação e as dependências da aplicação, utilizamos o Docker, facilitando as diversas atualizações do *salic-ml*. Dada a facilidade de se versionar e as diversas configurações de ambiente, utilizamos, também, o Docker Compose.
+As vantagens deste modelo foram:
 
-Nesta primeira etapa dos trabalhos, a estratégia mais rápida para disponibilizarmos os dados para os algoritmos de análise era salvá-los em *csv's* e colocarmos em uma pasta específica onde o *salic-ml* pudesse consumí-los. Os cientistas de dados já possuíam os csv's, gerados a partir de *queries* no banco de dados, utilizados para a validação dos algoritmos nos notebooks e, portanto, decidiu-se que exigiria menos esforço e menos tempo. Como os pacotes *Python* são salvos em uma pasta específica do sistema, mapeou-se um volume Docker de uma pasta do projeto para o caminho específico do pacote dentro do contâiner. Neste momento, iniciou-se, de forma silenciosa, um dos nossos maiores problemas: como manter, versionar e consumir diversos csv's representando várias tabelas do banco?
+- Haviam duas equipes e criou-se dois "serviços". Cada equipe ficou responsável por uma base de código.
+- Não observou-se mudanças drásticas das responsabilidades de cada equipe, já que o time de ciência de dados permaneceu preocupado em criar novos algoritmos e a equipe de produto preocupava-se com outros aspectos (*DevOps*, *frontend*, ...).
+
+Entretanto, haviam desvantagens:
+
+- O processo era cascateado: antes, a equipe de *data science* deveria implementar o algoritmo no *salic-ml* para uso posterior no *salic-ml-web*.
+- A separação das equipes gera, naturalmente, eventuais falhas de comunicação. Alterações de última hora eram feitas de forma constante e isto gerava desgaste dos membros.
+
+Para tentar amenizar estes problemas, técnicas de DevOps foram utilizadas para otimizar o tempo de desenvolvimento de ambos os projetos. Integração e *deploy* contínuos permitiam encontrar problemas mais cedo e, consequentemente, corrigí-los o quanto antes.
+
+<u> Tecnologias envolvidas no salic-ml-web </u><br>
+
+| Tecnologia | Propósito |
+|---	|---	|
+| Python3 | Linguagem de programação utilizada para propósito geral do projeto. |
+| Python Django | *Web Framework* para aplicações *Python*. Facilitou toda a configuração da aplicação e serve como fundação do produto. |
+| Docker | Tecnologia que permite encapsular, em contâineres, o ambiente de operação da aplicação, eliminando eventuais interferências externas de dependências desatualizadas ou não utilizadas. |
+| Docker Compose | Orquestrador dos contâineres *Docker*. Facilitava configurações de ambiente e permitia versioná-las mais facilmente (com os arquivos docker-compose.yml). |
+| GitLabCI | Plataforma de integração contínua. Permitia configurar os *pipelines* de produção de ambas as aplicações. |
+| PostgreSQL | Tecnologia de banco de dados relacional. Permitia armazenar informações sobre as *models* implementadas na aplicação Django. |
+| Semantic UI | *Framework* de componentes HTML para facilitar a implementação do *frontend*. |
+| salic-ml | Pacote *Python* desenvolvido pela equipe de ciência de dados. Disponibilizava os algoritmos necessários para se indicar eventuais anormalidades no projeto. |
+
+*Tabela 2: tecnologias envolvidas na aplicação salic-ml-web*
+
+**O desafio dos dados**
+
+Dada a implementação do pacote *salic-ml*, que espelhava o que foi feito nos *Python Notebooks*, era necessário alimentar os algoritmos com os mesmos tipos de *input* utilizados na fase de *data science*. Para isso, foi necessário mapear um *Docker Volume*, por meio do *Docker Compose*, para a pasta na qual o pacote era instalado dentro do contâiner. Nesta pasta, seriam inseridos os arquivos (.csv) contendo os dados exigidos pelos algoritmos.
+
+Observou-se os seguintes problemas:
+
+- Os .csv's eram significativamente grandes. Movimentá-los exigia um certo tempo e nem sempre era garantido que funcionariam na primeira tentativa.
+- Instanciar o objeto que continha os algoritmos custava alguns minutos, o que causava dificuldades no processo de desenvolvimento do produto. Cada modificação mínima no *frontend* resultava no recarregamento da aplicação e, consequentemente, na instanciação deste objeto.
+
+<!-- Nesta primeira etapa dos trabalhos, a estratégia mais rápida para disponibilizarmos os dados para os algoritmos de análise era salvá-los em *csv's* e colocarmos em uma pasta específica onde o *salic-ml* pudesse consumí-los. Os cientistas de dados já possuíam os csv's, gerados a partir de *queries* no banco de dados, utilizados para a validação dos algoritmos nos notebooks e, portanto, decidiu-se que exigiria menos esforço e menos tempo. Como os pacotes *Python* são salvos em uma pasta específica do sistema, mapeou-se um volume Docker de uma pasta do projeto para o caminho específico do pacote dentro do contâiner. Neste momento, iniciou-se, de forma silenciosa, um dos nossos maiores problemas: como manter, versionar e consumir diversos csv's representando várias tabelas do banco? -->
 
 
 **Transformando código do jupyter-notebook em código de produção**
