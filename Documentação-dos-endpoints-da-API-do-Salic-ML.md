@@ -50,11 +50,11 @@ Como observado acima o resultado é um objeto json com 9 atributos. O __data__ �
 ```json
 {
     // Ir para uma página específica
-    https://salicml.lappis.rocks/projetos?page=3
+    "https://salicml.lappis.rocks/projetos?page=3"
     // Setar quantos projetos devem aparecer na página
-    https://salicml.lappis.rocks/projetos?per_page=2
+    "https://salicml.lappis.rocks/projetos?per_page=2"
     // Retornar um único projeto na lista de projetos
-    https://salicml.lappis.rocks/projetos?filter=000001
+    "https://salicml.lappis.rocks/projetos?filter=000001"
 }
 ```
 
