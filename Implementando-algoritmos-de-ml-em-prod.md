@@ -14,7 +14,6 @@ Pode parecer óbvio, mas é estritamente necessário ter uma boa visão do negó
 
 **2 - Mergulhando nos dados - Mineração de Dados**
 
-
 Ok, entendemos o negócio e entendemos o produto que queremos construir. O próximo passo, agora, é começar o processo de Mineração de Dados. O objetivo agora é descobrir padrões e ter *insights* sobre os dados disponíveis. Portanto vamos quebrar o processo de mergulhar nos dados em 4 passos:
 
 **Passo 1: Identificando as fontes de informação**
@@ -31,10 +30,9 @@ Neste passo o objetivo é trazer dados que estão guardados dentro de um banco d
 
 **.csv**: Utilizando a ferramenta de banco de dados [DBeaver](https://dbeaver.io/), nós executamos queries `SQL` sobre o banco de dados e fizemos o download destes dados num formato `.csv`. Estes arquivos `.csv` foram utilizados posteriormente como datasets de entrada para a pesquisa do time e para treinamento de algoritmos de Machine Learning
 
-**Open Database Connectivity (ODBC)**: Utilizamos o pacote python [pyodbc](https://pypi.org/project/pyodbc/) como ferramenta de ODBC no Python. Assim nós tínhams uma forma de se conectar direto com  banco de dados dentro da nossa aplicação Python.
+**Open Database Connectivity (ODBC)**: Utilizamos o pacote python [pyodbc](https://pypi.org/project/pyodbc/) como ferramenta de ODBC no Python. Assim, nós tínhams uma forma de se conectar direto com  banco de dados dentro da nossa aplicação Python.
 
 **Passo 4: Descobrindo padrões insights sobre os dados**
-
 
 Com os dados em mãos agora é o objetivo é identicar padrões nos dados e termos insights sobre o conjunto de dados. Neste passo nós buscávamos validar ou invalidar hipóteses nossas ou simplesmente explorar um trecho dos dados através de gráficos e estatísticas simples.
 
@@ -72,6 +70,12 @@ Como resultado desta divisão interna, foi planejado o seguinte fluxo de trabalh
     1. Atualizar, no *salic-ml-web*, a versão utilizada do *salic-ml* para permitir o uso da nova *feature* implementada.
     3. Mostrar os resultados da métrica em um *front-end* acessível pelos técnicos do MinC.
 
+<p align="center">
+  <img src="images/salicmlarqv0.jpeg"/>
+</p>
+
+*Imagem 1: arquitetura inicial, com frontend e o pacote acoplados no salic-ml-web*
+
 As vantagens deste modelo foram:
 
 - Haviam duas equipes e criou-se dois "serviços". Cada equipe ficou responsável por uma base de código.
@@ -84,6 +88,15 @@ Entretanto, haviam desvantagens:
 
 Para tentar amenizar estes problemas, técnicas de DevOps foram utilizadas para otimizar o tempo de desenvolvimento de ambos os projetos. Integração e *deploy* contínuos permitiam encontrar problemas mais cedo e, consequentemente, corrigí-los o quanto antes.
 
+Além dos pontos mencionados, havia uma preocupação em relação à integração com o SALIC, já implementado no Ministério. Para isso, em um determinado momento, trocou-se o conceito e a arquitetura interna do *salic-ml-web* para que ele se tornasse uma API baseada no *Django Rest Framework* e que o *frontend* fosse apenas um protótipo de homologação das informações, feito em *VueJS* ([salic-ml-frontend](https://github.com/lappis-unb/salic-ml-frontend)). Esperava-se que, em algum momento, as informações resultantes dos algoritmos fossem repassadas para o SALIC e que o *frontend* fosse, no máximo, reutilizado na integração.
+
+<p align="center">
+  <img src="images/salicmlarqv1.jpeg"/>
+</p>
+
+*Imagem 2: arquitetura após primeira modificação, com frontend separado e o pacote acoplado no salic-ml-web*
+
+
 <u> Tecnologias envolvidas no salic-ml-web </u><br>
 
 | Tecnologia | Propósito |
@@ -95,6 +108,7 @@ Para tentar amenizar estes problemas, técnicas de DevOps foram utilizadas para 
 | GitLabCI | Plataforma de integração contínua. Permitia configurar os *pipelines* de produção de ambas as aplicações. |
 | PostgreSQL | Tecnologia de banco de dados relacional. Permitia armazenar informações sobre as *models* implementadas na aplicação Django. |
 | Semantic UI | *Framework* de componentes HTML para facilitar a implementação do *frontend*. |
+| VueJS | *Framework JavaScript* utilizado no *frontend* utilizado para homologação. |
 | salic-ml | Pacote *Python* desenvolvido pela equipe de ciência de dados. Disponibilizava os algoritmos necessários para se indicar eventuais anormalidades no projeto. |
 
 *Tabela 2: tecnologias envolvidas na aplicação salic-ml-web*
@@ -110,18 +124,25 @@ Observou-se os seguintes problemas:
 
 Para tentar amenizar o segundo problema, além de serializar o objeto em um *Pickle File*, houve uma mudança arquitetural que removeria a necessidade do *salic-ml-web* instanciar o objeto que calculava os algoritmos. Mantendo a ideia do serviço único por equipe, criou-se o [*lappis-learning*](https://github.com/lappis-unb/lappis-learning), uma aplicação *Python Flask* que implementava os algoritmos resultantes da análise dos dados e disponibilizava os resultados, em formato de JSON, por meio de uma API. Desta maneira, o objeto que leva mais tempo para ser instanciado fica completamente desacoplado da aplicação que exige uma maior cadência de modificações, facilitando o desenvolvimento.
 
+<p align="center">
+  <img src="images/salicmlarqv2.jpeg"/>
+</p>
+
+*Imagem 3: arquitetura resultante após a criação do lappis-learning*
+
 Aproveitando a modificação arquitetural, optou-se por eliminar o uso dos *.csv's*. A aplicação *lappis-learning* obtém os dados diretamente do banco de dados, eliminando a necessidade de se manter os arquivos que os continham.
 
 Como o estágio de implementação do pacote *salic-ml* era avançado, a estratégia de transição envolvia implementar os novos algoritmos diretamente na nova arquitetura e, aos poucos, iríamos transferindo os já existentes.
 
-Ao fim, era possível manter uma arquitetura híbrida. Alguns resultados eram obtidos do pacote *salic-ml*, que retornava *Python Dicts*, e outros do serviço *lappis-learning*, que retornava *JSONs*.
+Assim, era possível manter uma arquitetura híbrida. Alguns resultados eram obtidos do pacote *salic-ml*, que retornava *Python Dicts*, e outros do serviço *lappis-learning*, que retornava *JSONs*.
 
 Como pontos de melhoria, é possível observar:
 
 - É um verdadeiro malabarismo técnico manter a arquitetura híbrida do ponto de vista de fonte de dados. O cenário ideal seria a finalização da transição do consumo do *salic-ml* para o consumo exclusivo do *lappis-learning*.
 - Mesmo com a separação do serviço exclusivo de análise de dados, a arquitetura interna deveria possibilitar um cache dos metadados que são calculados toda vez que se inicia o serviço *lappis-learning*.
+- A integração, até o momento no qual este texto está sendo escrito, não foi realizada.
 
-Apesar das possíveis melhorias, também percebemos muitos acertos:
+Apesar das possíveis melhorias, também percebemos acertos:
 
 - A separação dos serviços entre as equipes, que beneficiou o desenvolvimento como um todo. Haver responsabilidades exclusivas de cada equipe possibilitou que cada uma delas pudesse estar mais imersa em seus desafios e, consequentemente, apresentar melhores resultados.
 - As otimizações internas, como o uso do *pickle* para agilizar a instanciação do objeto que continha os algoritmos.
