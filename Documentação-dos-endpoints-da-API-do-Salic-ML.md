@@ -23,20 +23,20 @@ Nesta rota contém uma lista de todos os projetos paginados e ordenados decresce
 ### Resultado da API
 ```json
 {
-    total: Valor inteiro indicando o total de projetos QUE SÃO DE DETERMINADA FASE,
-    per_page: Valor inteiro de projetos exibidos por página,
-    current_page: Valor inteiro indicando a atual página,
-    last_page: Valor inteiro indicando o número da última página,
-    next_page_url: Rota para a próxima página,
-    prev_page_url: Rota para a página anterior,
-    begin_page: Valor inteiro indicando a primeira página,
-    end_page: Valor inteiro indicando a última página,
-    data: [
+    "total": "Valor inteiro indicando o total de projetos QUE SÃO DE DETERMINADA FASE",
+    "per_page": "Valor inteiro de projetos exibidos por página",
+    "current_page": "Valor inteiro indicando a atual página",
+    "last_page": "Valor inteiro indicando o número da última página",
+    "next_page_url": "Rota para a próxima página",
+    "prev_page_url": "Rota para a página anterior",
+    "begin_page": "Valor inteiro indicando a primeira página",
+    "end_page": "Valor inteiro indicando a última página",
+    "data": [
         {
-            pronac: String indicando o valor do PRONAC de um projeto,
-            complexidade: Valor flutuante indicando a nota de complexidade de análise do proejeto,
-            nome: String indicando o nome do projeto,
-            responsavel: String indicando o nome do analista responsável pelo projeto
+            "pronac": "String indicando o valor do PRONAC de um projeto",
+            "complexidade": "Valor flutuante indicando a nota de complexidade de análise do proejeto",
+            "nome": "String indicando o nome do projeto",
+            "responsavel": "String indicando o nome do analista responsável pelo projeto"
         }
     ]
 }
