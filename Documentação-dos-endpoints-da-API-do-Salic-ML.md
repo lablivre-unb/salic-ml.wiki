@@ -2,6 +2,8 @@
 
 1. [Introdução](#1---introdução)
 1. [Endpoints](#2---endpoints)
+    1. [Lista de projetos](#21---lista-de-projetos)
+    1. [Indicador](#22---indicador)
 1. [Classes](#2---classes)
     1. [Projetos](#21---projetos)
     1. [Indicador](#22---indicador)
@@ -17,26 +19,26 @@ Este documento tem como objetivo detalhar os endpoints e as informações contid
 
 
 # 2 - Endpoints
-## Lista de projetos (https://salicml.lappis.rocks/projetos/)
-Nesta rota contém uma lista de todos os projetos paginados e ordenados decrescentemente através da complexidade do projeto. Abaixo é detalhado o que cada dado contido no json representa.
+## 2.1 - Lista de projetos
+Na rota de projetos, (https://salicml.lappis.rocks/projetos/), contém uma lista de todos os projetos paginados e ordenados decrescentemente através da complexidade do projeto. Abaixo é detalhado o que cada dado contido no json representa.
 
 ### Resultado da API
 ```json
 {
-    "total": "Valor inteiro indicando o total de projetos QUE SÃO DE DETERMINADA FASE",
-    "per_page": "Valor inteiro de projetos exibidos por página",
-    "current_page": "Valor inteiro indicando a atual página",
-    "last_page": "Valor inteiro indicando o número da última página",
-    "next_page_url": "Rota para a próxima página",
-    "prev_page_url": "Rota para a página anterior",
-    "begin_page": "Valor inteiro indicando a primeira página",
-    "end_page": "Valor inteiro indicando a última página",
-    "data": [
+    total: Valor inteiro indicando o total de projetos QUE SÃO DE DETERMINADA FASE,
+    per_page: Valor inteiro de projetos exibidos por página,
+    current_page: Valor inteiro indicando a atual página,
+    last_page: Valor inteiro indicando o número da última página,
+    next_page_url: Rota para a próxima página,
+    prev_page_url: Rota para a página anterior,
+    begin_page: Valor inteiro indicando a primeira página,
+    end_page: Valor inteiro indicando a última página,
+    data: [
         {
-            "pronac": "String indicando o valor do PRONAC de um projeto",
-            "complexidade": "Valor flutuante indicando a nota de complexidade de análise do proejeto",
-            "nome": "String indicando o nome do projeto",
-            "responsavel": "String indicando o nome do analista responsável pelo projeto"
+            pronac: String indicando o valor do PRONAC de um projeto,
+            complexidade: Valor flutuante indicando a nota de complexidade de análise do proejeto,
+            nome: String indicando o nome do projeto,
+            responsavel: String indicando o nome do analista responsável pelo projeto
         }
     ]
 }
@@ -45,61 +47,56 @@ Nesta rota contém uma lista de todos os projetos paginados e ordenados decresce
 Como observado acima o resultado é um objeto json com 9 atributos. O __data__ é uma lista de objetos. Na qual, cada objeto representa as informações de um projeto.
 
 ### Funcionalidades da API
-Neste endpoint é fornecido funcionalidades que possibilitam maior customização e liberdade na forma da exibição das informações requisitadas pelo cliente.
+Neste endpoint é fornecido funcionalidades que possibilitam maior customização e liberdade na forma da exibição das informações requisitadas pelo cliente. DIZER MELHOR QUAIS SÃO AS FORMAS QUE UMA PESSOA PODE PERSONALIZAR 
 
 ```json
 {
     // Ir para uma página específica
-    "https://salicml.lappis.rocks/projetos?page=3"
+    https://salicml.lappis.rocks/projetos?page=3
     // Setar quantos projetos devem aparecer na página
-    "https://salicml.lappis.rocks/projetos?per_page=2"
+    https://salicml.lappis.rocks/projetos?per_page=2
     // Retornar um único projeto na lista de projetos
-    "https://salicml.lappis.rocks/projetos?filter=000001"
-}
-```
-## Projetos (https://salicml.lappis.rocks/projetos/PRONAC)
-
-# 2 - Classes
-## 2.1 - Projetos
-A principal classe da aplicação é: Projetos. Na qual, as classes de indicadores e métricas são dependentes da mesma.
-
-Atributos necessários:
-```json
-{
-   "pronac": "string -> Pronac do projeto",
-   "name": "string -> Nome do projeto",
-   "analist": "string -> Nome do analista responsável por analisar o projeto",
-   "indicators": ["Lista de objetos de indicadores -> Contém todos os indicadores da complexidade do projeto"]
+    https://salicml.lappis.rocks/projetos?filter=000001
 }
 ```
 
-## 2.2 - Indicador
+## 2.1 - Métricas do projeto
+Neste endpoint contém as métricas de um determinado projeto. Desta forma, essas informações estão na rota: https://salicml.lappis.rocks/projetos/PRONAC. Para entender a estrutura do Json é importante entender como as classes do contexto se relacionam. Basicamente, existem 3 classes principais: Projeto, Indicador e Métrica. Um determinado projeto possui vários indicadores e um indicador possui várias métricas.
 
-Atributos necessários:
+### 2.1.1 - Projeto:
 ```json
 {
-    "indicator_id": "string -> Identificador da complexidade. Ex: 1234",
-    "value": "string -> Valor do indicador ",
-    "metrics": {"Objeto de objetos das métricas -> Contém todas as métricas do referente indicador."}
+   "pronac": "String indicando o PRONAC do projeto",
+   "nome": "String indicando o nome do projeto",
+   "indicadores": "Lista de objetos de indicadores, contém todos os indicadores da complexidade do projeto."
+}
+```
+
+## 2.1.2 - Indicador
+
+```json
+{
+    "nome": "String indicando o nome da complexidade.",
+    "valor": "String indicando o valor do indicador",
+    "metricas": "Objeto de objetos das métricas, contém todas as métricas do referente indicador."
 }
 ```
 
 ## 2.3 - Métrica
 Os atributos de cada métrica são variáveis. Porém, há um conjunto de atributos que todas as métrica compartilham. São estes:   
 
-Atributos necessários:
 ```json
-"nome_correspondente_da_metrica_em_ingles": {
-    "metric_id": "String => Identificador da métrica é atributo necessário para fazer o rastreamento de que determinado feedback corresponde a qual métrica",
-    "value": "string -> Valor da métrica tanto double quanto int",
-    "value_is_valid": "boolean -> Indica se valor da métrica é válido. Caso seja inválido a mesma estará indisponível no frontend.", 
-    "is_outlier": "boolean -> Indica se valor da métrica representa um outlier ou não.",
-    "minimum_expected": "double || int => Valor mínimo considerado como não outlier.",
-    "maximum_expected": "double || int => Valor máximo considerado como não outlier.",
+"nome_da_métrica": {
+    "metric_id": "String indicando o identificador da métrica",
+    "valor": "String indicando o valor da métrica tanto com com valores flutuantes ou inteiros.",
+    "valor_valido": "Valor boleano indicando se a métrica é válida. Caso seja inválido é por conta que este dado não está disponível no banco de dados.", 
+    "outlier": "Valor boleano indicando se valor da métrica representa um outlier ou não.",
+    "minimo_esperado": "Valor flutuante ou inteiro mínimo considerado como não outlier.",
+    "maximo_esperado": "Valor flutuante ou inteiro máximo considerado como não outlier.",
 }
 ```
 
-Para evitar repetição de informação, os atributos acima serão substituídos por:
+Para evitar repetição de informação, durante os textos a seguir os atributos acima serão substituídos por:
 ```json
 {
     "template": "template"
@@ -108,13 +105,13 @@ Para evitar repetição de informação, os atributos acima serão substituídos
 
 Desta forma, o atributo acima é equivalente ao conjunto de atributos que todas as métricas devem possuir. As métricas:
 
-* **Itens Orçamentários** - _budget_items_
-* **Comprovantes de Pagamento** - _proof_payment_
-* **Valor Comprovado** - _proven_value_
-* **Valor Captado** - _captured_value_
-* **Valor Aprovado** - _approved_value_
+* **Itens Orçamentários**
+* **Comprovantes de Pagamento**
+* **Valor Comprovado**
+* **Valor Captado**
+* **Valor Aprovado**
 
-Possuem somente as informações mostradas no template base e cada métrica está acompanhada do nome do objeto que deve substituir a informação: _"nome_correspondente_da_metrica_em_ingles"_. A seguir é especificado as métricas que possuem atributos a mais do que os apresentados no template base.
+A seguir é especificado as métricas que possuem atributos a mais do que os apresentados no template base.
 
 ### 2.3.1 - Itens orçamentários fora do comum
 ```json
