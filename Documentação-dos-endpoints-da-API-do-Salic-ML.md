@@ -25,20 +25,20 @@ Na rota de projetos, (https://salicml.lappis.rocks/projetos/), contém uma lista
 ### Resultado da API
 ```json
 {
-    total: Valor inteiro indicando o total de projetos QUE SÃO DE DETERMINADA FASE,
-    per_page: Valor inteiro de projetos exibidos por página,
-    current_page: Valor inteiro indicando a atual página,
-    last_page: Valor inteiro indicando o número da última página,
-    next_page_url: Rota para a próxima página,
-    prev_page_url: Rota para a página anterior,
-    begin_page: Valor inteiro indicando a primeira página,
-    end_page: Valor inteiro indicando a última página,
-    data: [
+    "total": "Valor inteiro indicando o total de projetos QUE SÃO DE DETERMINADA FASE",
+    "per_page": "Valor inteiro de projetos exibidos por página",
+    "current_page": "Valor inteiro indicando a atual página",
+    "last_page": "Valor inteiro indicando o número da última página",
+    "next_page_url": "Rota para a próxima página",
+    "prev_page_url": "Rota para a página anterior",
+    "begin_page": "Valor inteiro indicando a primeira página",
+    "end_page": "Valor inteiro indicando a última página",
+    "data": [
         {
-            pronac: String indicando o valor do PRONAC de um projeto,
-            complexidade: Valor flutuante indicando a nota de complexidade de análise do proejeto,
-            nome: String indicando o nome do projeto,
-            responsavel: String indicando o nome do analista responsável pelo projeto
+            "pronac": "String indicando o valor do PRONAC de um projeto",
+            "complexidade": "Valor flutuante indicando a nota de complexidade de análise do projeto",
+            "nome": "String indicando o nome do projeto",
+            "responsavel": "String indicando o nome do analista responsável pelo projeto"
         }
     ]
 }
@@ -46,7 +46,7 @@ Na rota de projetos, (https://salicml.lappis.rocks/projetos/), contém uma lista
 
 Como observado acima o resultado é um objeto json com 9 atributos. O __data__ é uma lista de objetos. Na qual, cada objeto representa as informações de um projeto.
 
-### Funcionalidades da API
+### Funcionalidades da API (FALTA COISA PARA FAZER)
 Neste endpoint é fornecido funcionalidades que possibilitam maior customização e liberdade na forma da exibição das informações requisitadas pelo cliente. DIZER MELHOR QUAIS SÃO AS FORMAS QUE UMA PESSOA PODE PERSONALIZAR 
 
 ```json
@@ -82,6 +82,8 @@ Neste endpoint contém as métricas de um determinado projeto. Desta forma, essa
 }
 ```
 
+Atualmente, há somente a o indicador de complexidade financeira. Desta forma, observa se na API que há somente um objeto na lista de indicadores.
+
 ## 2.3 - Métrica
 Os atributos de cada métrica são variáveis. Porém, há um conjunto de atributos que todas as métrica compartilham. São estes:   
 
@@ -115,165 +117,75 @@ A seguir é especificado as métricas que possuem atributos a mais do que os apr
 
 ### 2.3.1 - Itens orçamentários fora do comum
 ```json
-"budget_items_unusual": {
+"itens_orcamentarios_inesperados": {
     "template": "template",
-    "common_items_not_in_project": "Lista de objetos => Contém itens comuns a projetos de determinado segmento mas que o projeto em questão não possui.",
-    "uncommon_items": "Lista de objetos => Contém os itens incomuns a projetos de determinado segmento que o projeto em questão possui."
+    "items_comuns_que_o_projeto_nao_possui": "Lista de objetos contendo itens comuns a projetos de determinado segmento mas que o projeto em questão não possui.",
+    "items_incomuns": "Lista de objetos contendo os itens incomuns aos projetos de determinado segmento que o projeto em questão possui."
 }
 ```
 
-Cada objeto de ambas as listas devem obedecer o seguinte formato json: 
+Cada item na lista de objetos contém as seguintes informações: 
 ```json
 {
-    "name": "String => Nome do item",
-    "link": "String => Link do item direcionando para o item no Salic"
-}
-```
-Desta forma um exemplo completo da métrica Itens orçamentários fora do comum é: 
-```json
-"budget_items_unusual": {
-    "template": "template",
-    "common_items_not_in_project": [
-         {
-             "name": "Nome do item",
-              "link": "Link do item"
-         },
-         {
-             "name": "Nome do item",
-              "link": "Link do item"
-         },
-    ],
-    "uncommon_items": [
-         {
-             "name": "Nome do item",
-              "link": "Link do item"
-         },
-         {
-             "name": "Nome do item",
-              "link": "Link do item"
-         },
-    ],
+    "nome": "String indicando o nome do item",
+    "link": "String indicando o link do item direcionando para o item no Salic"
 }
 ```
 
 ### 2.3.2 - Projetos do mesmo proponente
 ```json
-"projects_same_proponent": {
+"projetos_do_mesmo_proponente": {
     "template": "template",
-    "proponent_projects": "Lista de objetos => Contém uma lista dos projetos do correspondente proponente."
+    "cnpj_cpf": "String indicando o CPF ou o CNPJ",
+    "projetos_submetidos": "Lista de objetos contendo uma lista dos projetos submetidos do correspondente proponente.",
+    "projetos_analisados": "Lista de objetos contendo uma lista dos projetos analisados do correspondente proponente."
 }
 ```
 
-Os objetos da listas devem obedecer o seguinte formato json: 
+Tanto os projetos submetidos quanto os analisados contém as seguintes informações: 
 ```json
-"proponent_projects": {
-    "pronac": "string => Pronac do projeto",
-    "name": "string => Nome do projeto",
-    "link": "string => Link do projeto direcionando para a página do projeto no Salic"
-}
-```
-
-Desta forma um exemplo completo da métrica Projetos do mesmo proponente é: 
-```json
-"projects_same_proponent": {
-    "template": "template",
-    "proponent_projects": [
-         {
-             "pronac": "Pronac do projeto",
-             "name": "Nome do projeto",
-             "link": "Link do projeto"
-         },
-         {
-             "pronac": "Pronac do projeto",
-             "name": "Nome do projeto",
-             "link": "Link do projeto"
-         },
-    ]
-}
+"projetos_submetidos": [{
+    "pronac": "String do PRONAC do projeto",
+    "nome": "String do nome do projeto",
+    "link": "String do link do projeto direcionando para a página do projeto no Salic"
+}]
 ```
 
 ### 2.3.3 - Novos fornecedores
 ```json
-"new_providers": {
+"novos_fornecedores": {
     "template": "template",
-    "providers": "Lista de objetos => Contém uma lista dos novos fornecedores."
+    "lista_de_novos_fornecedores": "Lista de objetos contendo uma os novos fornecedores."
 }
 ```
 
-Os objetos da lista de _providers_ deve obedecer o seguinte formato json:
+Os objetos da _lista_de_novos_fornecedores_ possuem as seguintes informações:
 ```json
-"providers": {
-    "name": "string => Nome do projeto",
-    "items": "Lista de objetos => Contém os items do novo proponente"
+"lista_de_novos_fornecedores": {
+    "nome": "String indicando o nome do projeto",
+    "items": "Lista de objetos contendo os items do novo proponente"
 }
-```
 
-Os objetos da lista de items deve obedecer o seguinte formato json:
-```json
 "items": {
-    "name": "String => Nome do item",
-    "link": "String => Link do item direcionando para o item no Salic"
-}
-```
-
-Desta forma um exemplo completo da métrica de novos fornecedores é:
-```json
-"new_providers": {
-    "template": "template",
-    "providers": [
-         {
-             "name": "string => Nome do projeto",
-             "items": [
-                 {
-                     "name": "Nome do item",
-                     "link": "Link do item direcionando para o item no Salic"
-                 },
-                 {
-                     "name": "Nome do item",
-                     "link": "Link do item direcionando para o item no Salic"
-                 },
-              ],
-         },
-    ]
+    "nome": "String do nome do item",
+    "link": "String do link do item direcionando para o item no Salic"
 }
 ```
 
 ### 2.3.4 - Preços acima da média
 ```json
-"above_average_prices": {
+"precos_acima_da_media": {
     "template": "template",
-    "items": "Lista de objetos => Contém uma lista dos items com preço acima da média."
+    "items": "Lista de objetos contendo os items com preço acima da média."
 }
 ```
 
-Os objetos da lista de _items_ deve obedecer o seguinte formato json:
+Os objetos da lista de _items_:
 ```json
 "items": {
-    "id": "string => Identificador do item",
-    "name": "string => Nome do item",
+    "id": "String do identificador do item",
+    "nome": "String do nome do item",
     "has_receipt": "boolean => Informa se há comprovantes ou não",
     "link": "Link do item direcionando para o item no Salic"
 }
 ```
-
-Desta forma um exemplo completo da métrica preços acima da média é:
-```json
-"above_average_prices": {
-    "template": "template",
-    "items": [
-         {
-             "id": "Identificador do item",
-             "name": "Nome do item",
-             "has_receipt": "Informa se há comprovantes ou não",
-             "link": "Link do item direcionando para o item no Salic"
-         },
-         {
-             "id": "Identificador do item",
-             "name": "Nome do item",
-             "has_receipt": "Informa se há comprovantes ou não",
-             "link": "Link do item direcionando para o item no Salic"
-         },
-    ]
-}
-```
-
