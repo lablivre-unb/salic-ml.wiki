@@ -20,9 +20,9 @@ Este documento tem como objetivo detalhar os endpoints e as informações contid
 
 # 2 - Endpoints
 ## 2.1 - Lista de projetos
-Na rota de projetos, (https://salicml.lappis.rocks/projetos/), contém uma lista de todos os projetos paginados e ordenados decrescentemente através da complexidade do projeto. Abaixo é detalhado o que cada dado contido no json representa.
+Na rota de projetos, (https://salicml.lappis.rocks/projetos/), contém uma lista de todos os projetos paginados e ordenados em ordem decrescente através da complexidade do projeto. Abaixo é detalhado o que cada dado contido no json representa.
 
-### Resultado da API
+### 2.1.1 - Resultado da API
 ```json
 {
     "total": "Valor inteiro indicando o total de projetos QUE SÃO DE DETERMINADA FASE",
@@ -46,24 +46,24 @@ Na rota de projetos, (https://salicml.lappis.rocks/projetos/), contém uma lista
 
 Como observado acima o resultado é um objeto json com 9 atributos. O __data__ é uma lista de objetos. Na qual, cada objeto representa as informações de um projeto.
 
-### Funcionalidades da API (FALTA COISA PARA FAZER)
-Neste endpoint é fornecido funcionalidades que possibilitam maior customização e liberdade na forma da exibição das informações requisitadas pelo cliente. DIZER MELHOR QUAIS SÃO AS FORMAS QUE UMA PESSOA PODE PERSONALIZAR 
+### 2.1.1 - Funcionalidades da API
+Neste endpoint é fornecido funcionalidades que possibilitam maior customização e liberdade na forma da exibição das informações requisitadas pelo cliente. A seguir contém as formas de customização da requisição da API. 
 
 ```json
 {
-    // Ir para uma página específica
-    https://salicml.lappis.rocks/projetos?page=3
-    // Setar quantos projetos devem aparecer na página
-    https://salicml.lappis.rocks/projetos?per_page=2
-    // Retornar um único projeto na lista de projetos
-    https://salicml.lappis.rocks/projetos?filter=000001
+    "// Ir para uma página específica, informando a página desejada"
+    "https://salicml.lappis.rocks/projetos?page=3"
+    "// Setar quantos projetos devem aparecer na página, informando o valor de elementos por página"
+    "https://salicml.lappis.rocks/projetos?per_page=2"
+    "// Retornar um único projeto na lista de projetos, informando o PRONAC do projeto"
+    "https://salicml.lappis.rocks/projetos?filter=000001"
 }
 ```
 
-## 2.1 - Métricas do projeto
+## 2.2 - Métricas do projeto
 Neste endpoint contém as métricas de um determinado projeto. Desta forma, essas informações estão na rota: https://salicml.lappis.rocks/projetos/PRONAC. Para entender a estrutura do Json é importante entender como as classes do contexto se relacionam. Basicamente, existem 3 classes principais: Projeto, Indicador e Métrica. Um determinado projeto possui vários indicadores e um indicador possui várias métricas.
 
-### 2.1.1 - Projeto:
+### 2.2.1 - Projeto:
 ```json
 {
    "pronac": "String indicando o PRONAC do projeto",
@@ -72,7 +72,7 @@ Neste endpoint contém as métricas de um determinado projeto. Desta forma, essa
 }
 ```
 
-## 2.1.2 - Indicador
+## 2.2.2 - Indicador
 
 ```json
 {
@@ -84,7 +84,7 @@ Neste endpoint contém as métricas de um determinado projeto. Desta forma, essa
 
 Atualmente, há somente a o indicador de complexidade financeira. Desta forma, observa se na API que há somente um objeto na lista de indicadores.
 
-## 2.3 - Métrica
+## 2.2.3 - Métrica
 Os atributos de cada métrica são variáveis. Porém, há um conjunto de atributos que todas as métrica compartilham. São estes:   
 
 ```json
@@ -115,7 +115,7 @@ Desta forma, o atributo acima é equivalente ao conjunto de atributos que todas 
 
 A seguir é especificado as métricas que possuem atributos a mais do que os apresentados no template base.
 
-### 2.3.1 - Itens orçamentários fora do comum
+### 2.2.4 - Itens orçamentários fora do comum
 ```json
 "itens_orcamentarios_inesperados": {
     "template": "template",
@@ -132,7 +132,7 @@ Cada item na lista de objetos contém as seguintes informações:
 }
 ```
 
-### 2.3.2 - Projetos do mesmo proponente
+### 2.2.5 - Projetos do mesmo proponente
 ```json
 "projetos_do_mesmo_proponente": {
     "template": "template",
@@ -151,7 +151,7 @@ Tanto os projetos submetidos quanto os analisados contém as seguintes informaç
 }]
 ```
 
-### 2.3.3 - Novos fornecedores
+### 2.2.6 - Novos fornecedores
 ```json
 "novos_fornecedores": {
     "template": "template",
@@ -172,7 +172,7 @@ Os objetos da _lista_de_novos_fornecedores_ possuem as seguintes informações:
 }
 ```
 
-### 2.3.4 - Preços acima da média
+### 2.2.6 - Preços acima da média
 ```json
 "precos_acima_da_media": {
     "template": "template",
