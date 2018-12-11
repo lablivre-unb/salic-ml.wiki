@@ -57,9 +57,7 @@ Neste endpoint é fornecido funcionalidades que possibilitam maior customizaçã
     "https://salicml.lappis.rocks/projetos?filter=000001"
 }
 ```
-## Projetos (https://salicml.lappis.rocks/projetos/:PRONAC)
-
-
+## Projetos (https://salicml.lappis.rocks/projetos/PRONAC)
 
 # 2 - Classes
 ## 2.1 - Projetos
