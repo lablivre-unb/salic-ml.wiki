@@ -2,7 +2,7 @@
 
 Implementar sistemas com modelos de aprendizado de máquina é sempre um desafio, o trabalho com os dados é o coração da aplicação e deve ter cuidados especiais. Cada situação tem suas peculiaridades e, no Salic-ML, não foi diferente. Com o escopo definido ao redor do mundo da lei Rouanet, a aplicação tinha como objetivo agilizar processos pelos quais um projeto cultural deveria passar caso se candidatasse ao incentivo fiscal.
 
-O uso de aprendizado de máquina e técnicas estatísticas nos dados disponibilizados pelo Ministério da Cultura permitia calcular métricas que serviam como indicadores de possíveis anormalidades de um projeto, aumentando a rapidez na busca de eventuais problemas.
+O uso de aprendizado de máquina e técnicas estatísticas nos dados disponibilizados pelo Ministério da Cultura permitia calcular métricas que serviam como indicadores de possíveis anormalidades de um projeto, aumentando a rapidez na busca de eventuais problemas. [O sistema de análise da complexidade financeira de projetos culturais](https://github.com/lappis-unb/salic-ml/wiki/Medium:-O-sistema-de-an%C3%A1lise-da-complexidade-financeira-de-projetos-culturais) apresentou diversos desafios que culminaram no amadurecimento da equipe e do laboratório em relação a produtos que implementam algoritmos de aprendizado de máquina.
 
 # Ciência de dados
 
