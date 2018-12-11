@@ -3,7 +3,7 @@
 1. [Introdução](#1---introdução)
 1. [Endpoints](#2---endpoints)
     1. [Lista de projetos](#21---lista-de-projetos)
-    1. [Indicador](#22---indicador)
+    1. [Métricas do projeto](#22---metricas-do-projeto)
 1. [Classes](#2---classes)
     1. [Projetos](#21---projetos)
     1. [Indicador](#22---indicador)
@@ -16,7 +16,6 @@
 # 1 - Introdução
 
 Este documento tem como objetivo detalhar os endpoints e as informações contidas na API do Salic ML. O resultado das requisições feitas na API são respondidas no formato definido pela linguagem de descrição: Json.
-
 
 # 2 - Endpoints
 ## 2.1 - Lista de projetos
@@ -46,7 +45,7 @@ Na rota de projetos, (https://salicml.lappis.rocks/projetos/), contém uma lista
 
 Como observado acima o resultado é um objeto json com 9 atributos. O __data__ é uma lista de objetos. Na qual, cada objeto representa as informações de um projeto.
 
-### 2.1.1 - Funcionalidades da API
+### 2.1.2 - Funcionalidades da API
 Neste endpoint é fornecido funcionalidades que possibilitam maior customização e liberdade na forma da exibição das informações requisitadas pelo cliente. A seguir contém as formas de customização da requisição da API. 
 
 ```json
@@ -73,7 +72,6 @@ Neste endpoint contém as métricas de um determinado projeto. Desta forma, essa
 ```
 
 ### 2.2.2 - Indicador
-
 ```json
 {
     "nome": "String indicando o nome da complexidade.",
