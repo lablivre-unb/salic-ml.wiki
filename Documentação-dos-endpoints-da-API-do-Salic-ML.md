@@ -72,7 +72,7 @@ Neste endpoint contém as métricas de um determinado projeto. Desta forma, essa
 }
 ```
 
-## 2.2.2 - Indicador
+### 2.2.2 - Indicador
 
 ```json
 {
