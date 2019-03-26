@@ -34,6 +34,10 @@ Na rota de projetos, (https://salicml.lappis.rocks/projetos/), contém uma lista
     "end_page": "Valor inteiro indicando a última página",
     "data": [
         {
+            "links": {
+                "self": "End point com os atributos do projeto",
+                "details": "Endpoint com as informações de indicadores e métricas do projeto"
+            },
             "pronac": "String indicando o valor do PRONAC de um projeto",
             "complexidade": "Valor flutuante indicando a nota de complexidade de análise do projeto",
             "nome": "String indicando o nome do projeto",
@@ -53,14 +57,14 @@ Neste endpoint é fornecido funcionalidades que possibilitam maior customizaçã
     "// Ir para uma página específica, informando a página desejada"
     "https://salicml.lappis.rocks/projetos?page=3"
     "// Setar quantos projetos devem aparecer na página, informando o valor de elementos por página"
-    "https://salicml.lappis.rocks/projetos?per_page=2"
+    "https://salicml.lappis.rocks/v1/projects/?offset=16"
     "// Retornar um único projeto na lista de projetos, informando o PRONAC do projeto"
     "https://salicml.lappis.rocks/projetos?filter=000001"
 }
 ```
 
 ## 2.2 - Métricas do projeto
-Neste endpoint contém as métricas de um determinado projeto. Desta forma, essas informações estão na rota: https://salicml.lappis.rocks/projetos/PRONAC. Para entender a estrutura do Json é importante entender como as classes do contexto se relacionam. Basicamente, existem 3 classes principais: Projeto, Indicador e Métrica. Um determinado projeto possui vários indicadores e um indicador possui várias métricas.
+Neste endpoint contém as métricas de um determinado projeto. Desta forma, essas informações estão na rota: https://salicml.lappis.rocks/projetos/PRONAC/details. Para entender a estrutura do Json é importante entender como as classes do contexto se relacionam. Basicamente, existem 3 classes principais: Projeto, Indicador e Métrica. Um determinado projeto possui vários indicadores e um indicador possui várias métricas.
 
 ### 2.2.1 - Projeto:
 ```json
@@ -87,10 +91,9 @@ Os atributos de cada métrica são variáveis. Porém, há um conjunto de atribu
 
 ```json
 "nome_da_métrica": {
-    "metric_id": "String indicando o identificador da métrica",
     "valor": "String indicando o valor da métrica tanto com com valores flutuantes ou inteiros.",
     "valor_valido": "Valor boleano indicando se a métrica é válida. Caso seja inválido é por conta que este dado não está disponível no banco de dados.", 
-    "outlier": "Valor boleano indicando se valor da métrica representa um outlier ou não.",
+    "is_outlier": "Valor boleano indicando se valor da métrica representa um outlier ou não.",
     "minimo_esperado": "Valor flutuante ou inteiro mínimo considerado como não outlier.",
     "maximo_esperado": "Valor flutuante ou inteiro máximo considerado como não outlier.",
 }
@@ -112,13 +115,16 @@ Desta forma, o atributo acima é equivalente ao conjunto de atributos que todas 
 * **Valor Aprovado**
 
 A seguir é especificado as métricas que possuem atributos a mais do que os apresentados no template base.
+Os valores que não seguem esse modelo, são guardados dentro de um dicionário "data": {}.
 
 ### 2.2.4 - Itens orçamentários fora do comum
 ```json
 "itens_orcamentarios_inesperados": {
     "template": "template",
-    "items_comuns_que_o_projeto_nao_possui": "Lista de objetos contendo itens comuns a projetos de determinado segmento mas que o projeto em questão não possui.",
-    "items_incomuns": "Lista de objetos contendo os itens incomuns aos projetos de determinado segmento que o projeto em questão possui."
+    "data": {
+           "items_comuns_que_o_projeto_nao_possui": "Lista de objetos contendo itens comuns a projetos de determinado segmento mas que o projeto em questão não possui.",
+            "items_incomuns": "Lista de objetos contendo os itens incomuns aos projetos de determinado segmento que o projeto em questão possui."
+     }
 }
 ```
 
@@ -132,11 +138,12 @@ Cada item na lista de objetos contém as seguintes informações:
 
 ### 2.2.5 - Projetos do mesmo proponente
 ```json
-"projetos_do_mesmo_proponente": {
-    "template": "template",
-    "cnpj_cpf": "String indicando o CPF ou o CNPJ",
-    "projetos_submetidos": "Lista de objetos contendo uma lista dos projetos submetidos do correspondente proponente.",
-    "projetos_analisados": "Lista de objetos contendo uma lista dos projetos analisados do correspondente proponente."
+"template": "template",
+"data":{
+        "projetos_do_mesmo_proponente": {
+        "cnpj_cpf": "String indicando o CPF ou o CNPJ",
+        "projetos_submetidos": "Lista de objetos contendo uma lista dos projetos submetidos do correspondente proponente.",
+        "projetos_analisados": "Lista de objetos contendo uma lista dos projetos analisados do correspondente proponente."
 }
 ```
 
@@ -153,7 +160,9 @@ Tanto os projetos submetidos quanto os analisados contém as seguintes informaç
 ```json
 "novos_fornecedores": {
     "template": "template",
-    "lista_de_novos_fornecedores": "Lista de objetos contendo uma os novos fornecedores."
+    "data":{
+           "lista_de_novos_fornecedores": "Lista de objetos contendo uma os novos fornecedores."
+     }
 }
 ```
 
@@ -174,7 +183,9 @@ Os objetos da _lista_de_novos_fornecedores_ possuem as seguintes informações:
 ```json
 "precos_acima_da_media": {
     "template": "template",
-    "items": "Lista de objetos contendo os items com preço acima da média."
+    "data": {
+          "items": "Lista de objetos contendo os items com preço acima da média."
+    }
 }
 ```
 
@@ -185,5 +196,15 @@ Os objetos da lista de _items_:
     "nome": "String do nome do item",
     "has_receipt": "boolean => Informa se há comprovantes ou não",
     "link": "Link do item direcionando para o item no Salic"
+}
+```
+### 2.2.6 - Comprovantes acima de 50%
+
+```json
+"comprovantes_acima_de_50": {
+    "template": "template",
+     "data": {
+        "lista_de_comprovantes": "Lista de comprovantes dos itens orçamentários que ultrapassarm o limite de 50% do preço",
+      }
 }
 ```
