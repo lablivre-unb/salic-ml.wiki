@@ -21,7 +21,10 @@ A equipe Lappis também recalibrou os pesos de cada métrica de acordo com as in
 
 Ao final do período a que se refere este relatório, ainda restava a estabilização do relatório em um ambiente de testes interno para que, em seguida, fosse discutida a criação de um ambiente de testes nas dependências da Secretaria Especial.
 
-XXXXXX Print do relatório XXXXXXX
+[Relatório de de complexidade da análise de resultado ao final do período](https://user-images.githubusercontent.com/13748586/56232181-879a4880-6056-11e9-88fc-de656cdae8d3.png)
+
+
+
 ### Exploração de relações de CPF e CNPJ
 
 - Pra quê serve (1 frase)
