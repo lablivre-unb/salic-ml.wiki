@@ -19,8 +19,6 @@ A métrica de *Comprovantes por código de operação* foi separada em três. Um
 
 A equipe Lappis também recalibrou os pesos de cada métrica de acordo com as indicações da SEFIC. Isso garante que o escore geral de complexidade seja mais preciso e condizente com a realidade.
 
-A título de referência, dos mais de 28 mil projetos disponíveis no banco de dados, apenas 659 tem uma nota acima de 5. Vale lembrar que a escala é de 0 a 10, onde 10 indica um projeto altamente complexo para análise. 
-
 Ao final do período a que se refere este relatório, ainda restava a estabilização do relatório em um ambiente de testes interno para que, em seguida, fosse discutida a criação de um ambiente de testes nas dependências da Secretaria Especial.
 
 XXXXXX Print do relatório XXXXXXX
