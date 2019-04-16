@@ -22,3 +22,25 @@ A equipe Lappis também recalibrou os pesos de cada métrica de acordo com as in
 A título de referência, dos mais de 28 mil projetos disponíveis no banco de dados, apenas 659 tem uma nota acima de 5. Vale lembrar que a escala é de 0 a 10, onde 10 indica um projeto altamente complexo para análise. 
 
 Ao final do período a que se refere este relatório, ainda restava a estabilização do relatório em um ambiente de testes interno para que, em seguida, fosse discutida a criação de um ambiente de testes nas dependências da Secretaria Especial.
+
+XXXXXX Print do relatório XXXXXXX
+
+### Exploração de relações de CPF e CNPJ
+
+Pra quê serve (1 frase)
+Exploração inicial e capacitação da equipe
+Identificação de “ciclos" de CPFs e CNPJs
+Identificação de quebras de regras básicas: incentivador + proponente, proponente + fornecedor
+Explorações visuais
+Visita do Jackson
+Dificuldades por causa do BD incompleto
+(Mostrar exemplos de notebooks)
+Quê mais????????????????????????????
+
+### Melhoria de performance da geração de métricas
+
+Motivação: demora no cálculo, complexidade da arquitetura
+Estudos para identificação de gargalos
+Refatoração da arquitetura
+Ganho de performance e precisão
+Benefícios inesperados???
