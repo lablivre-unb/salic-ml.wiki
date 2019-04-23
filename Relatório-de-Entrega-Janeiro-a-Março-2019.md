@@ -35,9 +35,19 @@ O passo seguinte foi explorar os dados reais da Lei de Incentivo para entendê-l
 1. visualização do fluxo financeiro em um projeto, onde se identificam os incentivadores, os proponentes e todos os fornecedores;
 1. identificação de “ciclos” de pessoas relacionadas seja por sociedade ou seja por participação no mesmo projeto.
 
+![Relação de pessoas em um quadro societário de proponente](https://images.zenhubusercontent.com/5a8b078c4b5806bc2bc7840d/c4f018bf-cbc2-4b94-9906-6e5385496af0)
+
+**Relação de pessoas em um quadro societário de proponente**
+
+![O maior "ciclo" de pessoas que conseguimos renderizar](https://images.zenhubusercontent.com/5a8b078c4b5806bc2bc7840d/310de4b8-a4ff-418b-be5b-1e11d6eb0fa9)
+
+**O maior "ciclo" de pessoas que conseguimos renderizar**
+
 Ao mesmo tempo, fizemos algumas explorações propositivas. Isso foi uma tentativa de atacar o mesmo problema a partir de uma abordagem oposta: ao invés de começar com os dados e com cálculos, começamos criando representações visuais para quebra de regras de negócios. Por exemplo, um proponente que também é sócio de uma empresa incentivadora.
 
-(EXEMPLOS DE PROPOSIÇÃO)
+![Exemplo de representação propositiva](https://user-images.githubusercontent.com/38992510/55029711-85117980-4fe9-11e9-87ac-676af291d7ac.png)
+
+**Exemplo de representação propositiva**
 
 Todo esse trabalho foi uma primeiro contato com a identificação e representação entre pessoas no contexto da Lei de Incentivo. Se por um lado, não possível identificar problemas flagrantes como o caso Bellini, por outro lado conseguimos identificar outras situações curiosas como alguém que fez um incentivo de R$1,00 e foi contratado pelo projeto para preparar a proposta; ou uma empresa de mídia que incentivou uma série de projetos e forneceu serviços de impressão.
 
