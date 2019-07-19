@@ -1,1 +1,0 @@
-# Relatório de Entrega Abril a Julho 2019
