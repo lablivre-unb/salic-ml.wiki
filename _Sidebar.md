@@ -28,7 +28,7 @@
 - [Documentação dos Endpoints](Documentacao-dos-endpoints-da-API-do-Salic-ML)
 
 **Outros**
-- [Estimação de métricas de Complexidade Financeira](Estimacaoo-de-Metricas-de-Complexidade-Financeira)
+- [Estimação de métricas de Complexidade Financeira](Estimacao-de-Metricas-de-Complexidade-Financeira)
 - [Estratégias para disponibilizar grandes datasets para a comunidade](Estrategias-para-disponibilizar-grandes-datasets-para-a-comunidade)
 - [Implementando algoritmos de ML em prod](Implementando-algoritmos-de-ml-em-prod)
 - [Itens para o relatório 4 - Frente ML Pesquisa](Itens-para-o-relatorio-4---Frente-SALIC-ML-Pesquisa)
