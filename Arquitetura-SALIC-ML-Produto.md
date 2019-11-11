@@ -3,7 +3,7 @@
 ## Histórico e Estudos
 Dada a arquitetura monolítica produzida na primeira etapa de desenvolvimento, temos o seguinte diagrama:
 
-![Arquitetura Monolítica](https://github.com/lappis-unb/salic-ml/blob/master/reports/figures/arq_monolitica.jpg?raw=true)
+![Arquitetura Monolítica](https://github.com/lappis-unb/salic-ml/blob/master/docs/figures/arq_monolitica.jpg?raw=true)
 
 O produto final, apesar de ser construído por três times diferentes (ml, backend e frontend), possui como saída apenas um serviço, chamado na imagem de "Product Stack". Os diferentes componentes são:
 
@@ -36,7 +36,7 @@ O primeiro passo foi desacoplar o backend do frontend. Tal transição incluiu m
 
 Nesta mudança arquitetural, mitigou-se alguns problemas de implementação que afetavam a performance, mas ainda existem pontos a serem corrigidos. A arquitetura resultante pode ser observada na imagem abaixo:
 
-![Frontend desacoplado](https://github.com/lappis-unb/salic-ml/blob/master/reports/figures/arq_front_separado.jpg?raw=true)
+![Frontend desacoplado](https://github.com/lappis-unb/salic-ml/blob/master/docs/figures/arq_front_separado.jpg?raw=true)
 
 
 ***
@@ -123,7 +123,7 @@ Este espaço está reservado para a documentação das propostas de arquitetura 
 ***
 
 ### 16/09/2018 - Versão 1 (Homologação)
-![Versão 1 (Homologação)](https://github.com/lappis-unb/salic-ml/blob/master/reports/figures/arq_ml-as-service.jpg?raw=true)
+![Versão 1 (Homologação)](https://github.com/lappis-unb/salic-ml/blob/master/docs/figures/arq_ml-as-service.jpg?raw=true)
 
 Serviços:
 - **Frontend**: Permite a visualização dos indicadores num browser
@@ -137,7 +137,7 @@ Serviços:
 ***
 
 ### 16/09/2018 - Versão 1 com processamento como serviço (Homologação)
-![Versão 1 (Homologação)](https://github.com/lappis-unb/salic-ml/blob/master/reports/figures/arq_ml-as-service+pu.jpg?raw=true)
+![Versão 1 (Homologação)](https://github.com/lappis-unb/salic-ml/blob/master/docs/figures/arq_ml-as-service+pu.jpg?raw=true)
 
 Serviços:
 - **Frontend**: Permite a visualização dos indicadores num browser
@@ -152,7 +152,7 @@ Serviços:
 ***
 
 ### 16/09/2018 - Versão 1 com processamento como serviço + Integração com SALIC-API (Homologação)
-![Versão 1 (Homologação)](https://github.com/lappis-unb/salic-ml/blob/master/reports/figures/arq_ml-as-service+pu+salicapi.jpg?raw=true)
+![Versão 1 (Homologação)](https://github.com/lappis-unb/salic-ml/blob/master/docs/figures/arq_ml-as-service+pu+salicapi.jpg?raw=true)
 
 Serviços:
 - **Frontend**: Permite a visualização dos indicadores num browser
@@ -167,7 +167,7 @@ Serviços:
 ***
 
 ### 16/09/2018 - Versão 1 com processamento como serviço + Integração com SALIC (Produto Final)
-![Versão 1 (Homologação)](https://github.com/lappis-unb/salic-ml/blob/master/reports/figures/arq_ml-as-service+pu+salic.jpg?raw=true)
+![Versão 1 (Homologação)](https://github.com/lappis-unb/salic-ml/blob/master/docs/figures/arq_ml-as-service+pu+salic.jpg?raw=true)
 
 Serviços:
 - **API Gateway**: Expõe os resultados dos indicadores para serviços externos
